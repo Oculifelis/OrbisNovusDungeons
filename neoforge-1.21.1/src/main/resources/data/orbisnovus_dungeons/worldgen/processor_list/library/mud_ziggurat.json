@@ -1,0 +1,282 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:cut_granite_brick_slab",
+      "minecraft:mud_brick_stairs": "create:cut_granite_brick_stairs",
+      "minecraft:mud_bricks": "create:cut_granite_bricks"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:cut_dripstone_brick_slab",
+      "minecraft:mud_brick_stairs": "create:cut_dripstone_brick_stairs",
+      "minecraft:mud_bricks": "create:cut_dripstone_bricks"
+     },
+     "weight": 0.901
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:dean_bricks"
+     },
+     "weight": 0.766
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:long_dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:long_dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:long_dean_bricks"
+     },
+     "weight": 0.726
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:short_dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:short_dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:short_dean_bricks"
+     },
+     "weight": 0.712
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:tiled_dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:tiled_dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:tiled_dean_bricks"
+     },
+     "weight": 0.708
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:corner_dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:corner_dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:corner_dean_bricks"
+     },
+     "weight": 0.708
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:mud_brick_slab": "quark:dripstone_bricks_slab",
+      "minecraft:mud_brick_stairs": "quark:dripstone_bricks_stairs",
+      "minecraft:mud_bricks": "quark:dripstone_bricks"
+     },
+     "weight": 0.686
+    },
+    {
+     "requires": "seafarer",
+     "swap": {
+      "minecraft:mud_brick_slab": "seafarer:pyramid_shell_bricks_slab",
+      "minecraft:mud_brick_stairs": "seafarer:pyramid_shell_bricks_stairs",
+      "minecraft:mud_bricks": "seafarer:pyramid_shell_bricks"
+     },
+     "weight": 0.673
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:cut_dripstone_slab",
+      "minecraft:mud_brick_stairs": "create:cut_dripstone_stairs",
+      "minecraft:mud_bricks": "create:cut_dripstone"
+     },
+     "weight": 0.672
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:small_granite_brick_slab",
+      "minecraft:mud_brick_stairs": "create:small_granite_brick_stairs",
+      "minecraft:mud_bricks": "create:small_granite_bricks"
+     },
+     "weight": 0.646
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:mud_brick_slab": "quark:granite_bricks_slab",
+      "minecraft:mud_brick_stairs": "quark:granite_bricks_stairs",
+      "minecraft:mud_bricks": "quark:granite_bricks"
+     },
+     "weight": 0.631
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:small_dripstone_brick_slab",
+      "minecraft:mud_brick_stairs": "create:small_dripstone_brick_stairs",
+      "minecraft:mud_bricks": "create:small_dripstone_bricks"
+     },
+     "weight": 0.613
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:tiled_umber_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:tiled_umber_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:tiled_umber_bricks"
+     },
+     "weight": 0.592
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:short_umber_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:short_umber_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:short_umber_bricks"
+     },
+     "weight": 0.591
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:cut_granite_slab",
+      "minecraft:mud_brick_stairs": "create:cut_granite_stairs",
+      "minecraft:mud_bricks": "create:cut_granite"
+     },
+     "weight": 0.576
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:umber_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:umber_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:umber_bricks"
+     },
+     "weight": 0.571
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:cracked_dean_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:cracked_dean_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:cracked_dean_bricks"
+     },
+     "weight": 0.555
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:mud_brick_slab": "embers:caminite_large_bricks_slab",
+      "minecraft:mud_brick_stairs": "embers:caminite_large_bricks_stairs",
+      "minecraft:mud_bricks": "embers:caminite_large_bricks"
+     },
+     "weight": 0.548
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:long_umber_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:long_umber_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:long_umber_bricks"
+     },
+     "weight": 0.546
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:tiled_red_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:tiled_red_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:tiled_red_bricks"
+     },
+     "weight": 0.539
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:mud_brick_slab": "createdeco:corner_umber_brick_slab",
+      "minecraft:mud_brick_stairs": "createdeco:corner_umber_brick_stairs",
+      "minecraft:mud_bricks": "createdeco:corner_umber_bricks"
+     },
+     "weight": 0.53
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:mud_brick_slab": "rechiseled:granite_rotated_bricks_slab",
+      "minecraft:mud_brick_stairs": "rechiseled:granite_rotated_bricks_stairs",
+      "minecraft:mud_bricks": "rechiseled:granite_rotated_bricks"
+     },
+     "weight": 0.505
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:polished_cut_granite_slab",
+      "minecraft:mud_brick_stairs": "create:polished_cut_granite_stairs",
+      "minecraft:mud_bricks": "create:polished_cut_granite"
+     },
+     "weight": 0.452
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:mud_brick_slab": "create:polished_cut_dripstone_slab",
+      "minecraft:mud_brick_stairs": "create:polished_cut_dripstone_stairs",
+      "minecraft:mud_bricks": "create:polished_cut_dripstone"
+     },
+     "weight": 0.446
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:mud_brick_slab": "embers:caminite_tiles_slab",
+      "minecraft:mud_brick_stairs": "embers:caminite_tiles_stairs",
+      "minecraft:mud_bricks": "embers:caminite_tiles"
+     },
+     "weight": 0.374
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:mud_brick_slab": "quark:polished_dripstone_slab",
+      "minecraft:mud_brick_stairs": "quark:polished_dripstone_stairs",
+      "minecraft:mud_bricks": "quark:polished_dripstone"
+     },
+     "weight": 0.331
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:mud_brick_slab": "embers:caminite_large_tile_slab",
+      "minecraft:mud_brick_stairs": "embers:caminite_large_tile_stairs",
+      "minecraft:mud_bricks": "embers:caminite_large_tile"
+     },
+     "weight": 0.32
+    },
+    {
+     "requires": "cinchcraft",
+     "swap": {
+      "minecraft:mud_brick_slab": "cinchcraft:polished_dripstone_slab",
+      "minecraft:mud_brick_stairs": "cinchcraft:polished_dripstone_stairs",
+      "minecraft:mud_bricks": "cinchcraft:polished_dripstone_block"
+     },
+     "weight": 0.289
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

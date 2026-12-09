@@ -1,0 +1,33 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:clockwork_labyrinth/clockwork_labyrinth_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:clockwork_labyrinth/clockwork_labyrinth_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:clockwork_labyrinth/clockwork_labyrinth_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

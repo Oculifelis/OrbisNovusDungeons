@@ -1,0 +1,39 @@
+{
+ "name": "orbisnovus_settlements:exploration/prospector_claim",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:exploration/prospector_claim/0",
+    "projection": "rigid",
+    "processors": {
+     "processors": []
+    }
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:exploration/prospector_claim/1",
+    "projection": "rigid",
+    "processors": {
+     "processors": []
+    }
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:exploration/prospector_claim/2",
+    "projection": "rigid",
+    "processors": {
+     "processors": []
+    }
+   }
+  }
+ ]
+}

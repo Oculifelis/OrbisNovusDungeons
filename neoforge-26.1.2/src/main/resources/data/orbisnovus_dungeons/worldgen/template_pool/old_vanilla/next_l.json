@@ -1,0 +1,230 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_turn",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_tee",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/hall_cross",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 10,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_chamber_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 10,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_chamber_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 10,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_chamber_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_tomb_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_tomb_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_tomb_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_hall_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_hall_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_hall_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_cells_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_cells_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_cells_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_vault_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_vault_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_vault_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_ambush_0",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_ambush_1",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:old_vanilla/room_ambush_2",
+    "processors": "orbisnovus_dungeons:library/old_vanilla",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:arenas/banner_lists",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_turn",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_tee",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_cross",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_pit",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:sunken_ruin/trap_poison",
+    "processors": "orbisnovus_dungeons:library/sunken_ruin",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

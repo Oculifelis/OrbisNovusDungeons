@@ -1,0 +1,61 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sunken_temple/sunken_temple_0",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sunken_temple/sunken_temple_1",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sunken_temple/sunken_temple_2",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sunken_temple/sunken_temple_3",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sunken_temple/sunken_temple_4",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

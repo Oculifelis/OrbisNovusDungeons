@@ -1,0 +1,24 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:bottled_ship/bottled_ship_0",
+    "processors": "orbisnovus_dungeons:library/desert_tomb",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:bottled_ship/bottled_ship_1",
+    "processors": "orbisnovus_dungeons:library/desert_tomb",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:mausoleum/mausoleum_0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:mausoleum/mausoleum_1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:mausoleum/mausoleum_2",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

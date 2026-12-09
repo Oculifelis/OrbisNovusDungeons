@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:desert",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_beach",
+   "required": false
+  },
+  {
+   "id": "#c:is_desert",
+   "required": false
+  }
+ ]
+}

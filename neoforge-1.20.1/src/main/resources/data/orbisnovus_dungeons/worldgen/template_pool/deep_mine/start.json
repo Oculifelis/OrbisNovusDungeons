@@ -1,0 +1,23 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/start_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/start_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

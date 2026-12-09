@@ -1,0 +1,311 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_turn",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_tee",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_cross",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/trap_pit",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_tomb_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_tomb_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_tomb_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_vault_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_vault_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_vault_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_hall_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_hall_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_hall_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_shrine_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_shrine_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_shrine_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_library_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_library_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_library_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_chamber_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_chamber_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_chamber_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_ambush_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_ambush_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/room_ambush_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

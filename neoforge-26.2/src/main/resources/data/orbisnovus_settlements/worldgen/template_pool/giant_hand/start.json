@@ -1,0 +1,39 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:giant_hand/giant_hand_0",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:giant_hand/giant_hand_1",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:giant_hand/giant_hand_2",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

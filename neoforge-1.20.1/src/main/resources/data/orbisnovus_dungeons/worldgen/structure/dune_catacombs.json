@@ -1,0 +1,126 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/dune_catacombs",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "size": 20,
+ "max_distance_from_center": 256,
+ "start_height": {
+  "absolute": 0
+ },
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:desert_tomb/start",
+   "weight": 1
+  }
+ ],
+ "large": {
+  "cell": 80,
+  "chance": 0.1,
+  "salt": 181485648
+ },
+ "mega": [
+  {
+   "layout": "hub",
+   "spoke": 288,
+   "shaft": 4,
+   "wall": {
+    "Name": "minecraft:cut_sandstone"
+   },
+   "floor": {
+    "Name": "minecraft:smooth_sandstone"
+   },
+   "wings": [
+    {
+     "start_pool": "orbisnovus_dungeons:desert_tomb/start",
+     "size": 20,
+     "depth": 20
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:badlands_tomb/start",
+     "size": 20,
+     "depth": 44
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:soul_crypt/start",
+     "size": 20,
+     "depth": 68
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+     "size": 20,
+     "depth": 92
+    }
+   ]
+  },
+  {
+   "layout": "quarters",
+   "spoke": 240,
+   "shaft": 4,
+   "wall": {
+    "Name": "minecraft:cut_sandstone"
+   },
+   "floor": {
+    "Name": "minecraft:smooth_sandstone"
+   },
+   "wings": [
+    {
+     "start_pool": "orbisnovus_dungeons:desert_tomb/start",
+     "size": 20,
+     "depth": 20
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:badlands_tomb/start",
+     "size": 20,
+     "depth": 44
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:soul_crypt/start",
+     "size": 20,
+     "depth": 68
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+     "size": 20,
+     "depth": 92
+    }
+   ]
+  },
+  {
+   "layout": "hub",
+   "spoke": 48,
+   "shaft": 4,
+   "wall": {
+    "Name": "minecraft:cut_sandstone"
+   },
+   "floor": {
+    "Name": "minecraft:smooth_sandstone"
+   },
+   "wings": [
+    {
+     "start_pool": "orbisnovus_dungeons:desert_tomb/start",
+     "size": 20,
+     "depth": 20
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:badlands_tomb/start",
+     "size": 20,
+     "depth": 52
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:soul_crypt/start",
+     "size": 20,
+     "depth": 84
+    },
+    {
+     "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+     "size": 20,
+     "depth": 116
+    }
+   ]
+  }
+ ],
+ "drain": "all"
+}

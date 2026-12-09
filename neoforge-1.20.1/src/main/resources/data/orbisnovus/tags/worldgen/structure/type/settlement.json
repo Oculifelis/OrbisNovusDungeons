@@ -1,0 +1,31 @@
+{
+ "values": [
+  "orbisnovus_settlements:abstract_temple",
+  "orbisnovus_settlements:alien_temple",
+  "orbisnovus_settlements:arch",
+  "orbisnovus_settlements:barn",
+  "orbisnovus_settlements:castle_ruin",
+  "orbisnovus_settlements:courtyard_keep",
+  "orbisnovus_settlements:fantasy_temple",
+  "orbisnovus_settlements:forest_shrine",
+  "orbisnovus_settlements:giant_hand",
+  "orbisnovus_settlements:giant_head",
+  "orbisnovus_settlements:hill_fort",
+  "orbisnovus_settlements:jungle_pyramid",
+  "orbisnovus_settlements:lighthouse",
+  "orbisnovus_settlements:mausoleum",
+  "orbisnovus_settlements:monastery",
+  "orbisnovus_settlements:monolith",
+  "orbisnovus_settlements:motte",
+  "orbisnovus_settlements:nether_temple",
+  "orbisnovus_settlements:obelisk",
+  "orbisnovus_settlements:ruin_field",
+  "orbisnovus_settlements:ruin_house",
+  "orbisnovus_settlements:ruin_tower",
+  "orbisnovus_settlements:statue",
+  "orbisnovus_settlements:stone_circle",
+  "orbisnovus_settlements:sun_temple",
+  "orbisnovus_settlements:sunken_temple",
+  "orbisnovus_settlements:windmill"
+ ]
+}

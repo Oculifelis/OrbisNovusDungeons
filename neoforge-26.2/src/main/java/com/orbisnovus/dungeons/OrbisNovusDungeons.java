@@ -1,0 +1,55 @@
+package com.orbisnovus.dungeons;
+
+import com.mojang.serialization.MapCodec;
+import java.util.function.Supplier;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.levelgen.structure.StructureType;
+import net.minecraft.world.level.levelgen.structure.pieces.StructurePieceType;
+import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessor;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.config.ModConfig;
+import net.neoforged.neoforge.common.NeoForge;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+/**
+ * Registers the variants and citadel structure types, the citadel piece, the castles' block_swap and the spawner_mobs processors and the config. The dungeons themselves are data: jigsaw pieces in
+ * data/orbisnovus_dungeons/structure/, pools, structures, structure sets and biome tags in data/orbisnovus_dungeons/.
+ * The settlements (castles, farms, temples, monuments, ruins, village houses) are data too, under
+ * data/orbisnovus_settlements/; VillageAdditions puts the village houses into the vanilla village pools.
+ */
+@Mod(OrbisNovusDungeons.MOD_ID)
+public class OrbisNovusDungeons {
+    public static final String MOD_ID = "orbisnovus_dungeons";
+    private static final DeferredRegister<StructureType<?>> TYPES = DeferredRegister.create(Registries.STRUCTURE_TYPE, MOD_ID);
+    public static final Supplier<StructureType<VariantStructure>> VARIANTS =
+            TYPES.register("variants", () -> () -> VariantStructure.CODEC);
+    public static final Supplier<StructureType<CitadelStructure>> CITADEL =
+            TYPES.register("citadel", () -> () -> CitadelStructure.CODEC);
+    private static final DeferredRegister<StructurePieceType> PIECES = DeferredRegister.create(Registries.STRUCTURE_PIECE, MOD_ID);
+    public static final Supplier<StructurePieceType> CITADEL_PIECE =
+            PIECES.register("citadel_piece", () -> (StructurePieceType.StructureTemplateType) CitadelPiece::new);
+    public static final Supplier<StructurePieceType> ENTRANCE_PIECE =
+            PIECES.register("entrance", () -> (StructurePieceType) EntrancePiece::new);
+    public static final Supplier<StructurePieceType> MEGA_PIECE =
+            PIECES.register("mega", () -> (StructurePieceType) MegaPiece::new);
+    private static final DeferredRegister<MapCodec<? extends StructureProcessor>> PROCESSORS =
+            DeferredRegister.create(Registries.STRUCTURE_PROCESSOR, MOD_ID);
+    static {
+        PROCESSORS.register("block_swap", () -> BlockSwap.CODEC);
+        PROCESSORS.register("spawner_mobs", () -> SpawnerMobs.CODEC);
+    }
+
+    public OrbisNovusDungeons(IEventBus modBus, ModContainer container) {
+        TYPES.register(modBus);
+        PROCESSORS.register(modBus);
+        PIECES.register(modBus);
+        container.registerConfig(ModConfig.Type.COMMON, DungeonsConfig.SPEC);
+        NeoForge.EVENT_BUS.addListener(VillageAdditions::onServerAboutToStart);
+        NeoForge.EVENT_BUS.addListener(TrialChamberSites::onServerAboutToStart);
+        NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST, SpawnerLimits::onFinalizeSpawn);
+        NeoForge.EVENT_BUS.addListener(SpawnerLimits::onServerStarted);
+        NeoForge.EVENT_BUS.addListener(ArenaBell::onRing);
+    }
+}

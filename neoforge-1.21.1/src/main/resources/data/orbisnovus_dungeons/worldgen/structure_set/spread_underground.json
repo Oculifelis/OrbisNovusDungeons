@@ -1,0 +1,110 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:amethyst_grotto",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_dungeons:arcane_vault",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:badlands_tomb",
+   "weight": 38
+  },
+  {
+   "structure": "orbisnovus_dungeons:calcite_cloister",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_dungeons:copper_works",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_dungeons:crypt",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:deep_mine",
+   "weight": 28
+  },
+  {
+   "structure": "orbisnovus_dungeons:desert_tomb",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:dwarven_forge",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_dungeons:flooded_cistern",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_dungeons:frost_hall",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_dungeons:frozen_tomb",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:mud_ziggurat",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_dungeons:old_vanilla",
+   "weight": 131
+  },
+  {
+   "structure": "orbisnovus_dungeons:overgrown",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:sculk_sanctum",
+   "weight": 20
+  },
+  {
+   "structure": "orbisnovus_dungeons:spider_den",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_dungeons:sunken_ruin",
+   "weight": 53
+  },
+  {
+   "structure": "orbisnovus_dungeons:tuff_barrow",
+   "weight": 38
+  },
+  {
+   "structure": "orbisnovus_dungeons:witch_hollow",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_wonders:bottled_ship",
+   "weight": 79
+  },
+  {
+   "structure": "orbisnovus_wonders:clockwork_labyrinth",
+   "weight": 79
+  },
+  {
+   "structure": "orbisnovus_wonders:hall_of_echoes",
+   "weight": 256
+  },
+  {
+   "structure": "orbisnovus_wonders:living_barrow",
+   "weight": 100
+  },
+  {
+   "structure": "orbisnovus_wonders:upside_down_village",
+   "weight": 53
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 24,
+  "separation": 8,
+  "salt": 902117463
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:hall_of_echoes/hall_of_echoes_0",
+    "processors": "orbisnovus_dungeons:library/sculk_sanctum",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:hall_of_echoes/hall_of_echoes_1",
+    "processors": "orbisnovus_dungeons:library/sculk_sanctum",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:hall_of_echoes/hall_of_echoes_2",
+    "processors": "orbisnovus_dungeons:library/sculk_sanctum",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:hall_of_echoes/hall_of_echoes_3",
+    "processors": "orbisnovus_dungeons:library/sculk_sanctum",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

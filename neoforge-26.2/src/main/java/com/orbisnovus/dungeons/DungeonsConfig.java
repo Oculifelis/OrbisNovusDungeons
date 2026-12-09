@@ -1,0 +1,99 @@
+package com.orbisnovus.dungeons;
+
+import java.util.List;
+import net.neoforged.neoforge.common.ModConfigSpec;
+
+/** config/orbisnovus_dungeons-common.toml: which block sets the dungeons may use, and the village houses. */
+public final class DungeonsConfig {
+    public static final ModConfigSpec SPEC;
+    private static final ModConfigSpec.BooleanValue MOD_SETS;
+    private static final ModConfigSpec.ConfigValue<List<? extends String>> DISABLED;
+    private static final ModConfigSpec.ConfigValue<String> VILLAGE_HOUSES;
+    private static final ModConfigSpec.IntValue VILLAGE_WEIGHT;
+    private static final ModConfigSpec.BooleanValue CASTLE_SWAPS;
+    private static final ModConfigSpec.BooleanValue CITADELS;
+    private static final ModConfigSpec.BooleanValue GIANTS_DESK;
+    private static final ModConfigSpec.ConfigValue<String> SPAWNER_MOBS;
+    private static final ModConfigSpec.IntValue SPAWNER_MAX_HEALTH;
+    private static final ModConfigSpec.DoubleValue SPAWNER_MAX_DAMAGE;
+    /** The spawner_mobs default: "mods", "vanilla" or "fixed". */
+    static final String SPAWNER_MOBS_DEFAULT = "mods";
+
+    static {
+        ModConfigSpec.Builder b = new ModConfigSpec.Builder();
+        MOD_SETS = b.comment("Build dungeons from installed building mods' blocks: each material (wall, floor, trim, ...) takes",
+                        "the best-fitting block of any installed mod, so one dungeon can mix several mods.",
+                        "Off: dungeons stay vanilla.")
+                .define("mod_sets", true);
+        DISABLED = b.comment("Mods whose blocks the dungeons and castles never use, by mod id (e.g. \"twilightforest\"), or \"vanilla\".",
+                        "A dungeon whose every set is off doesn't generate.")
+                .defineListAllowEmpty("disabled_sets", List.of(), () -> "", o -> o instanceof String);
+        VILLAGE_HOUSES = b.comment("Orbis Novus houses in vanilla villages: \"add\" beside the vanilla houses, \"replace\" them, or \"off\".")
+                .define("village_houses", "add", o -> o instanceof String s && List.of("add", "replace", "off").contains(s));
+        VILLAGE_WEIGHT = b.comment("How much more often the added houses are picked (multiplies their pool weights).")
+                .defineInRange("village_weight", 1, 1, 20);
+        CASTLE_SWAPS = b.comment("Castles built from a loaded building mod's stone and wood (the first of its sets that is on above).",
+                        "Off: castles stay vanilla.")
+                .define("castle_block_swaps", true);
+        CITADELS = b.comment("Walled citadels (a castle with its town, about 180 blocks across) in the world. Rare: about one per 1,200 blocks.")
+                .define("citadels", true);
+        GIANTS_DESK = b.comment("The Giant's Desk wonder, off unless turned on.")
+                .define("giants_desk", false);
+        SPAWNER_MOBS = b.comment("Which mobs the structure spawners spawn.",
+                        "\"mods\": a mob picked per spawner from its entity tag (orbisnovus:spawner/...), monsters of installed mob mods included.",
+                        "\"vanilla\": the same tags, vanilla mobs only.",
+                        "\"fixed\": every spawner keeps the vanilla mob it was built with, the same in every copy of a structure,",
+                        "so Just Enough Structures or a datapack's structure files can change it. Tags are not used.",
+                        "Applies to new chunks only. Spawners already in the world stay as they are.")
+                .define("spawner_mobs", SPAWNER_MOBS_DEFAULT, o -> o instanceof String s && List.of("mods", "vanilla", "fixed").contains(s));
+        SPAWNER_MAX_HEALTH = b.comment("Highest max health a structure spawner mob may have. Stronger mobs are not picked. 0 turns the limit off.",
+                        "A zombie has 20, an iron golem 100. Mini-bosses in #orbisnovus:spawner_blocked and the bosses tag are never picked.",
+                        "Applies to every spawner_mobs setting, in new chunks only.")
+                .defineInRange("spawner_max_health", 40, 0, 1024);
+        SPAWNER_MAX_DAMAGE = b.comment("Highest attack damage a structure spawner mob may have. Stronger mobs are not picked. 0 turns the limit off.",
+                        "A zombie deals 3, a vindicator 5. Applies to every spawner_mobs setting, in new chunks only.")
+                .defineInRange("spawner_max_damage", 10.0, 0.0, 1024.0);
+        SPEC = b.build();
+    }
+
+    private DungeonsConfig() {
+    }
+
+    static String villageHouses() {
+        return SPEC.isLoaded() ? VILLAGE_HOUSES.get() : "add";
+    }
+
+    static int villageWeight() {
+        return SPEC.isLoaded() ? VILLAGE_WEIGHT.get() : 1;
+    }
+
+    static boolean castleBlockSwaps() {
+        return !SPEC.isLoaded() || CASTLE_SWAPS.get();
+    }
+
+    static boolean citadels() {
+        return !SPEC.isLoaded() || CITADELS.get();
+    }
+
+    static String spawnerMobs() {
+        return SPEC.isLoaded() ? SPAWNER_MOBS.get() : SPAWNER_MOBS_DEFAULT;
+    }
+
+    static int spawnerMaxHealth() {
+        return SPEC.isLoaded() ? SPAWNER_MAX_HEALTH.get() : 40;
+    }
+
+    static double spawnerMaxDamage() {
+        return SPEC.isLoaded() ? SPAWNER_MAX_DAMAGE.get() : 10.0;
+    }
+
+    static boolean giantsDesk() {
+        return SPEC.isLoaded() && GIANTS_DESK.get();
+    }
+
+    static boolean setEnabled(String set) {
+        if (!SPEC.isLoaded()) return true;
+        if (!"vanilla".equals(set) && !MOD_SETS.get()) return false;
+        return !DISABLED.get().contains(set);
+    }
+}

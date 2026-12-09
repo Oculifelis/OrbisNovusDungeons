@@ -1,0 +1,39 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:hill_fort/hill_fort_0",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:hill_fort/hill_fort_1",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:hill_fort/hill_fort_2",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

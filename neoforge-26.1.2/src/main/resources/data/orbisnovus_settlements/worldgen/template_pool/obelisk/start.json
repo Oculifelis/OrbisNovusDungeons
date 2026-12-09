@@ -1,0 +1,83 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_0",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_1",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_2",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_3",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_4",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_5",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:obelisk/obelisk_6",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

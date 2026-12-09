@@ -1,0 +1,45 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:cobblestone": "rechiseled:cobblestone_stripes",
+      "minecraft:cobblestone_slab": "rechiseled:cobblestone_stripes_slab",
+      "minecraft:cobblestone_stairs": "rechiseled:cobblestone_stripes_stairs",
+      "minecraft:mossy_cobblestone": "rechiseled:mossy_cobblestone_stripes",
+      "minecraft:mossy_cobblestone_slab": "rechiseled:mossy_cobblestone_stripes_slab",
+      "minecraft:mossy_cobblestone_stairs": "rechiseled:mossy_cobblestone_stripes_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:cobblestone": "quark:cobblestone_bricks",
+      "minecraft:cobblestone_slab": "quark:cobblestone_bricks_slab",
+      "minecraft:cobblestone_stairs": "quark:cobblestone_bricks_stairs",
+      "minecraft:mossy_cobblestone": "quark:mossy_cobblestone_bricks",
+      "minecraft:mossy_cobblestone_slab": "quark:mossy_cobblestone_bricks_slab",
+      "minecraft:mossy_cobblestone_stairs": "quark:mossy_cobblestone_bricks_stairs"
+     },
+     "weight": 0.816
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sun_temple/sun_temple_0",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sun_temple/sun_temple_1",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:sun_temple/sun_temple_2",
+    "processors": {
+     "processors": []
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

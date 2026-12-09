@@ -1,0 +1,365 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_straight_5",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_straight_7",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_straight_9",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_turn",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_tee",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_cross",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_dip_13",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/hall_alcove_11",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_arrows",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_tripwire",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_tnt",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_lava",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_pit",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_silverfish",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/trap_poison",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_tomb_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_tomb_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_tomb_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_hall_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_hall_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_hall_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ossuary_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ossuary_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ossuary_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_vault_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_vault_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_vault_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_chamber_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_chamber_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_chamber_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_shrine_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_shrine_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_shrine_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ambush_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ambush_1",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_ambush_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_tomb/room_guard_0",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 25,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:frozen_depths/stair_2",
+        "processors": "orbisnovus_dungeons:library/frozen_tomb",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:side_chambers/glacier_larder",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "orbisnovus_dungeons:arenas/undertow_wheelhouse",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

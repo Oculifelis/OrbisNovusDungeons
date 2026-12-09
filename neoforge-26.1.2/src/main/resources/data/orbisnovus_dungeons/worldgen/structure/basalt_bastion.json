@@ -1,0 +1,65 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/basalt_bastion",
+ "step": "underground_decoration",
+ "spawn_overrides": {},
+ "terrain_adaptation": "encapsulate",
+ "size": 7,
+ "max_distance_from_center": 80,
+ "start_height": {
+  "type": "minecraft:uniform",
+  "min_inclusive": {
+   "absolute": 24
+  },
+  "max_inclusive": {
+   "absolute": 64
+  }
+ },
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+   "weight": 3,
+   "size": 4,
+   "max_distance_from_center": 48
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+   "weight": 2,
+   "size": 7,
+   "max_distance_from_center": 80,
+   "pool_aliases": [
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:basalt_bastion/halls",
+     "target": "orbisnovus_dungeons:basalt_bastion/halls_m"
+    },
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:basalt_bastion/next",
+     "target": "orbisnovus_dungeons:basalt_bastion/next_m"
+    }
+   ]
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:basalt_bastion/start",
+   "weight": 1,
+   "size": 10,
+   "max_distance_from_center": 112,
+   "pool_aliases": [
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:basalt_bastion/halls",
+     "target": "orbisnovus_dungeons:basalt_bastion/halls_l"
+    },
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:basalt_bastion/next",
+     "target": "orbisnovus_dungeons:basalt_bastion/next_l"
+    }
+   ]
+  }
+ ]
+}

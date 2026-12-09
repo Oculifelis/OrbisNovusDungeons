@@ -1,0 +1,7 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

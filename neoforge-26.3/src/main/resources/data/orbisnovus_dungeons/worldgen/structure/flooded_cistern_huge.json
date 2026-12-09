@@ -1,0 +1,45 @@
+{
+  "type": "orbisnovus_dungeons:variants",
+  "biomes": "#orbisnovus_dungeons:has_structure/flooded_cistern_huge",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "size": 22,
+  "max_distance_from_center": 256,
+  "start_height": {
+    "absolute": -19
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "variants": [
+    {
+      "set": "vanilla",
+      "start_pool": "orbisnovus_dungeons:flooded_cistern/start",
+      "weight": 1,
+      "size": 22,
+      "max_distance_from_center": 256,
+      "pool_aliases": [
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:flooded_cistern/halls",
+          "target": "orbisnovus_dungeons:flooded_cistern/halls_l"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:flooded_cistern/next",
+          "target": "orbisnovus_dungeons:flooded_cistern/next_l"
+        }
+      ],
+      "entrance": {
+        "pool": "orbisnovus_dungeons:flooded_cistern/entrance",
+        "shaft": false,
+        "ocean": false
+      }
+    }
+  ],
+  "cover": 6,
+  "large": {
+    "cell": 40,
+    "chance": 0.05,
+    "salt": 953111273
+  }
+}

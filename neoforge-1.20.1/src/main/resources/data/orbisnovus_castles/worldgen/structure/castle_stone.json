@@ -1,0 +1,54 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_castles:has_structure/castle_stone",
+ "step": "surface_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_castles:castle_stone/start",
+   "weight": 1
+  }
+ ],
+ "size": 2,
+ "start_height": {
+  "absolute": -7
+ },
+ "project_start_to_heightmap": "WORLD_SURFACE_WG",
+ "max_distance_from_center": 80,
+ "site": {
+  "ground": 6,
+  "apron": 14,
+  "footing": [
+   {
+    "Name": "minecraft:cobblestone"
+   },
+   {
+    "Name": "minecraft:mossy_cobblestone"
+   },
+   {
+    "Name": "minecraft:stone_bricks"
+   },
+   {
+    "Name": "minecraft:mossy_stone_bricks"
+   },
+   {
+    "Name": "minecraft:cobblestone"
+   }
+  ]
+ },
+ "below": {
+  "start_pool": "orbisnovus_dungeons:crypt/start",
+  "size": 7,
+  "depth": 24,
+  "distance": 48,
+  "wall": {
+   "Name": "minecraft:stone_bricks"
+  },
+  "floor": {
+   "Name": "minecraft:polished_andesite"
+  }
+ },
+ "drain": "below"
+}

@@ -1,0 +1,149 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_turn",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_tee",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_cross",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_lava",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_pit",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_magma",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_webs",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:calcite_cloister/trap_poison",
+    "processors": "orbisnovus_dungeons:library/calcite_cloister",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:frozen_depths",
+   "weight": 11
+  },
+  {
+   "structure": "orbisnovus_dungeons:rootdeep",
+   "weight": 11
+  },
+  {
+   "structure": "orbisnovus_dungeons:sand_deeps",
+   "weight": 11
+  },
+  {
+   "structure": "orbisnovus_dungeons:the_abyss",
+   "weight": 11
+  },
+  {
+   "structure": "orbisnovus_dungeons:the_descent",
+   "weight": 11
+  },
+  {
+   "structure": "orbisnovus_dungeons:witch_warren",
+   "weight": 11
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 64,
+  "separation": 20,
+  "salt": 1388205179
+ }
+}

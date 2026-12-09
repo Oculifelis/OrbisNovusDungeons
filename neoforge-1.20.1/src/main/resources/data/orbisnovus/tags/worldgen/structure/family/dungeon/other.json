@@ -1,0 +1,28 @@
+{
+ "values": [
+  {
+   "id": "orbisnovus_dungeons:frozen_depths",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:rootdeep",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:sand_deeps",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:the_abyss",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:the_descent",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:witch_warren",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_turn",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_tee",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_cross",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_lava",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_pit",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_silverfish",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:dwarven_forge/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/dwarven_forge",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

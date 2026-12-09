@@ -1,0 +1,320 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_turn",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_tee",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_cross",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/trap_pit",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_forge_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_forge_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_forge_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_hall_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_hall_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_hall_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_vault_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_vault_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_vault_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_library_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_library_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_library_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_chamber_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_chamber_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_chamber_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_cells_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_cells_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_cells_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_ambush_0",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_ambush_1",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:deep_mine/room_ambush_2",
+    "processors": "orbisnovus_dungeons:library/deep_mine",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:side_chambers/assay_office",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

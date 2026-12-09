@@ -1,0 +1,92 @@
+{
+  "values": [
+    {
+      "id": "minecraft:elder_guardian",
+      "required": false
+    },
+    {
+      "id": "minecraft:warden",
+      "required": false
+    },
+    {
+      "id": "cataclysm:elite_draugr",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignited_revenant",
+      "required": false
+    },
+    {
+      "id": "mechafauna:heavy_mech",
+      "required": false
+    },
+    {
+      "id": "mocreatures:caveogre",
+      "required": false
+    },
+    {
+      "id": "mocreatures:fireogre",
+      "required": false
+    },
+    {
+      "id": "mocreatures:greenogre",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_creeper",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_zombie",
+      "required": false
+    },
+    {
+      "id": "mutantmore:mutant_frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "mutantmore:mutant_husk",
+      "required": false
+    },
+    {
+      "id": "mutantmore:mutant_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "royalvariations:royal_skeleton",
+      "required": false
+    },
+    {
+      "id": "royalvariations:royal_zombie",
+      "required": false
+    },
+    {
+      "id": "threateningly_mobs:elite_zombie_warrior",
+      "required": false
+    },
+    {
+      "id": "treasures_of_the_dead:captain_skeleton",
+      "required": false
+    },
+    {
+      "id": "twilightforest:king_spider",
+      "required": false
+    },
+    {
+      "id": "twilightforest:minotaur",
+      "required": false
+    },
+    {
+      "id": "twilightforest:yeti",
+      "required": false
+    }
+  ]
+}

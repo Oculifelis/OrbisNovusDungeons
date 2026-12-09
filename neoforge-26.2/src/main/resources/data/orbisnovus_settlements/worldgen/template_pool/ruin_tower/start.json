@@ -1,0 +1,36 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:ruin_tower/ruin_tower_0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:ruin_tower/ruin_tower_1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

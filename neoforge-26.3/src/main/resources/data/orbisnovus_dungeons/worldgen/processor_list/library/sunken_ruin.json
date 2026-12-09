@@ -1,0 +1,583 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:prismarine_brick_slab": "rechiseled:prismarine_bricks_tiles_slab",
+      "minecraft:prismarine_brick_stairs": "rechiseled:prismarine_bricks_tiles_stairs",
+      "minecraft:prismarine_bricks": "rechiseled:prismarine_bricks_tiles"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:dark_prismarine": "rechiseled:dark_prismarine_bricks",
+      "minecraft:dark_prismarine_slab": "rechiseled:dark_prismarine_bricks_slab",
+      "minecraft:dark_prismarine_stairs": "rechiseled:dark_prismarine_bricks_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:dark_prismarine": "create:small_veridium_bricks",
+      "minecraft:dark_prismarine_slab": "create:small_veridium_brick_slab",
+      "minecraft:dark_prismarine_stairs": "create:small_veridium_brick_stairs"
+     },
+     "weight": 0.167
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:dark_prismarine": "create:cut_veridium_bricks",
+      "minecraft:dark_prismarine_slab": "create:cut_veridium_brick_slab",
+      "minecraft:dark_prismarine_stairs": "create:cut_veridium_brick_stairs"
+     },
+     "weight": 0.113
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:dark_prismarine": "create:cut_veridium",
+      "minecraft:dark_prismarine_slab": "create:cut_veridium_slab",
+      "minecraft:dark_prismarine_stairs": "create:cut_veridium_stairs"
+     },
+     "weight": 0.076
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:dark_prismarine": "create:polished_cut_veridium",
+      "minecraft:dark_prismarine_slab": "create:polished_cut_veridium_slab",
+      "minecraft:dark_prismarine_stairs": "create:polished_cut_veridium_stairs"
+     },
+     "weight": 0.076
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "cinchcraft",
+     "swap": {
+      "minecraft:prismarine": "cinchcraft:cracked_prismarine_bricks",
+      "minecraft:prismarine_slab": "cinchcraft:cracked_prismarine_brick_slab",
+      "minecraft:prismarine_stairs": "cinchcraft:cracked_prismarine_brick_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:prismarine": "rechiseled:prismarine_bricks_wavy",
+      "minecraft:prismarine_slab": "rechiseled:prismarine_bricks_wavy_slab",
+      "minecraft:prismarine_stairs": "rechiseled:prismarine_bricks_wavy_stairs"
+     },
+     "weight": 0.991
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:small_diorite_bricks"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "hexxit_additions",
+     "swap": {
+      "minecraft:polished_diorite": "hexxit_additions:marble_bricks"
+     },
+     "weight": 0.99
+    },
+    {
+     "requires": "regions_unexplored",
+     "swap": {
+      "minecraft:polished_diorite": "regions_unexplored:chalk_bricks"
+     },
+     "weight": 0.923
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:diorite_bricks"
+     },
+     "weight": 0.918
+    },
+    {
+     "requires": "regions_unexplored",
+     "swap": {
+      "minecraft:polished_diorite": "regions_unexplored:polished_chalk"
+     },
+     "weight": 0.908
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_diorite": "dndecor:small_dolomite_bricks"
+     },
+     "weight": 0.875
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:polished_myalite"
+     },
+     "weight": 0.789
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:polished_diorite": "rechiseled:diorite_bricks"
+     },
+     "weight": 0.746
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:ash_marble_bricks"
+     },
+     "weight": 0.73
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:otherstone_bricks"
+     },
+     "weight": 0.725
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:myalite_bricks"
+     },
+     "weight": 0.712
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:faded_holystone_bricks"
+     },
+     "weight": 0.712
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:faded_holystone_base_bricks"
+     },
+     "weight": 0.693
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:chiseled_diorite_bricks"
+     },
+     "weight": 0.687
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:cut_diorite_bricks"
+     },
+     "weight": 0.682
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_diorite": "cave_stuff:polishednovaculite"
+     },
+     "weight": 0.665
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:holystone"
+     },
+     "weight": 0.663
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_diorite": "cave_stuff:novaculite"
+     },
+     "weight": 0.662
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:chiseled_otherstone_bricks"
+     },
+     "weight": 0.661
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:faded_holystone_capstone_bricks"
+     },
+     "weight": 0.657
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:polished_cut_diorite"
+     },
+     "weight": 0.648
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:polished_otherstone"
+     },
+     "weight": 0.64
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:layered_diorite"
+     },
+     "weight": 0.64
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_diorite": "createdeco:corner_pearl_bricks"
+     },
+     "weight": 0.631
+    },
+    {
+     "requires": "hexxit_additions",
+     "swap": {
+      "minecraft:polished_diorite": "hexxit_additions:marble"
+     },
+     "weight": 0.601
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:myalite"
+     },
+     "weight": 0.587
+    },
+    {
+     "requires": "regions_unexplored",
+     "swap": {
+      "minecraft:polished_diorite": "regions_unexplored:chalk"
+     },
+     "weight": 0.585
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:polished_ash_marble"
+     },
+     "weight": 0.585
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_diorite": "createdeco:long_pearl_bricks"
+     },
+     "weight": 0.579
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:small_limestone_bricks"
+     },
+     "weight": 0.563
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:holystone_bricks"
+     },
+     "weight": 0.559
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_diorite": "dndecor:cut_dolomite_bricks"
+     },
+     "weight": 0.557
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:cracked_otherstone_bricks"
+     },
+     "weight": 0.55
+    },
+    {
+     "requires": "cinchcraft",
+     "swap": {
+      "minecraft:polished_diorite": "cinchcraft:polished_calcite"
+     },
+     "weight": 0.549
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:polished_alabaster"
+     },
+     "weight": 0.534
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:holystone_base_bricks"
+     },
+     "weight": 0.532
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:calcite_bricks"
+     },
+     "weight": 0.528
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_diorite": "createdeco:pearl_bricks"
+     },
+     "weight": 0.525
+    },
+    {
+     "requires": "upgrade_aquatic",
+     "swap": {
+      "minecraft:polished_diorite": "upgrade_aquatic:tooth_bricks"
+     },
+     "weight": 0.514
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:small_calcite_bricks"
+     },
+     "weight": 0.512
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_diorite": "dndecor:polished_cut_dolomite"
+     },
+     "weight": 0.512
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:othercobblestone"
+     },
+     "weight": 0.51
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_diorite": "dndecor:layered_dolomite"
+     },
+     "weight": 0.502
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:natrum"
+     },
+     "weight": 0.499
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:polished_calcite"
+     },
+     "weight": 0.488
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:chiseled_myalite_bricks"
+     },
+     "weight": 0.484
+    },
+    {
+     "requires": "regions_unexplored",
+     "swap": {
+      "minecraft:polished_diorite": "regions_unexplored:chalk_pillar"
+     },
+     "weight": 0.477
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:nacre_tiles"
+     },
+     "weight": 0.471
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:holystone_capstone_bricks"
+     },
+     "weight": 0.467
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_diorite": "createdeco:tiled_pearl_bricks"
+     },
+     "weight": 0.463
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_diorite": "cave_stuff:calcitebricks"
+     },
+     "weight": 0.458
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_diorite": "createdeco:short_pearl_bricks"
+     },
+     "weight": 0.455
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:ash_marble_frieze"
+     },
+     "weight": 0.454
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:cut_diorite"
+     },
+     "weight": 0.45
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:ash_marble_column"
+     },
+     "weight": 0.441
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:polished_cut_limestone"
+     },
+     "weight": 0.434
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:limestone"
+     },
+     "weight": 0.431
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_diorite": "create:cut_limestone_bricks"
+     },
+     "weight": 0.431
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:polished_diorite": "occultism:otherstone"
+     },
+     "weight": 0.429
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_diorite": "arsmoriendi:ash_marble"
+     },
+     "weight": 0.427
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_diorite": "aether_ii:faded_holystone_flagstones"
+     },
+     "weight": 0.422
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_diorite": "twilightforest:bold_castle_brick_tile"
+     },
+     "weight": 0.421
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_diorite": "twilightforest:bold_castle_brick_pillar"
+     },
+     "weight": 0.414
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_diorite": "quark:diorite_pillar"
+     },
+     "weight": 0.411
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

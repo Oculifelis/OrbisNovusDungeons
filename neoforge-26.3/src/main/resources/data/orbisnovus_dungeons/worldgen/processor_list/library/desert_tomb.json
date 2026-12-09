@@ -1,0 +1,264 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:smooth_sandstone": "quark:sandstone_bricks",
+      "minecraft:smooth_sandstone_slab": "quark:sandstone_bricks_slab",
+      "minecraft:smooth_sandstone_stairs": "quark:sandstone_bricks_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:smooth_sandstone": "rechiseled:sandstone_bricks",
+      "minecraft:smooth_sandstone_slab": "rechiseled:sandstone_bricks_slab",
+      "minecraft:smooth_sandstone_stairs": "rechiseled:sandstone_bricks_stairs"
+     },
+     "weight": 0.902
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:smooth_sandstone": "aether_ii:ichorite_bricks",
+      "minecraft:smooth_sandstone_slab": "aether_ii:ichorite_brick_slab",
+      "minecraft:smooth_sandstone_stairs": "aether_ii:ichorite_brick_stairs"
+     },
+     "weight": 0.29
+    },
+    {
+     "requires": "seafarer",
+     "swap": {
+      "minecraft:smooth_sandstone": "seafarer:clam_shell_bricks",
+      "minecraft:smooth_sandstone_slab": "seafarer:clam_shell_bricks_slab",
+      "minecraft:smooth_sandstone_stairs": "seafarer:clam_shell_bricks_stairs"
+     },
+     "weight": 0.288
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:smooth_sandstone": "embers:caminite_large_bricks",
+      "minecraft:smooth_sandstone_slab": "embers:caminite_large_bricks_slab",
+      "minecraft:smooth_sandstone_stairs": "embers:caminite_large_bricks_stairs"
+     },
+     "weight": 0.118
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:terracotta": "quark:shingles"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:sandstone": "rechiseled:sandstone_large_tiles",
+      "minecraft:sandstone_slab": "rechiseled:sandstone_large_tiles_slab",
+      "minecraft:sandstone_stairs": "rechiseled:sandstone_large_tiles_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:sandstone": "aether_ii:smooth_ichorite",
+      "minecraft:sandstone_slab": "aether_ii:smooth_ichorite_slab",
+      "minecraft:sandstone_stairs": "aether_ii:smooth_ichorite_stairs",
+      "minecraft:sandstone_wall": "aether_ii:smooth_ichorite_wall"
+     },
+     "weight": 0.421
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:sandstone": "embers:caminite_large_tile",
+      "minecraft:sandstone_slab": "embers:caminite_large_tile_slab",
+      "minecraft:sandstone_stairs": "embers:caminite_large_tile_stairs"
+     },
+     "weight": 0.138
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:sandstone": "embers:caminite_tiles",
+      "minecraft:sandstone_slab": "embers:caminite_tiles_slab",
+      "minecraft:sandstone_stairs": "embers:caminite_tiles_stairs"
+     },
+     "weight": 0.133
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:cut_sandstone": "hybrid_aquatic:shorestone"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:cut_sandstone": "cave_stuff:smootholigocenelimestone"
+     },
+     "weight": 0.256
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:chiseled_sandstone": "hybrid_aquatic:coralstone"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "seafarer",
+     "swap": {
+      "minecraft:chiseled_sandstone": "seafarer:clam_shell_pillar"
+     },
+     "weight": 0.789
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether_ii:ichorite_flagstones"
+     },
+     "weight": 0.463
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether_ii:ichorite_capstone_bricks"
+     },
+     "weight": 0.455
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether_ii:ichorite_base_bricks"
+     },
+     "weight": 0.442
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether_ii:ichorite_runestone"
+     },
+     "weight": 0.403
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether_ii:ichorite_keystone"
+     },
+     "weight": 0.36
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:chiseled_sandstone": "cave_stuff:oligocenelimestone"
+     },
+     "weight": 0.333
+    },
+    {
+     "requires": "aether",
+     "swap": {
+      "minecraft:chiseled_sandstone": "aether:angelic_stone"
+     },
+     "weight": 0.333
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:chiseled_sandstone": "cave_stuff:cobbledoligocenelimestone"
+     },
+     "weight": 0.291
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:chiseled_sandstone": "cave_stuff:crackedoligocenelimestone"
+     },
+     "weight": 0.277
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:chiseled_sandstone": "cave_stuff:oligocenelimestonecopperore"
+     },
+     "weight": 0.259
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

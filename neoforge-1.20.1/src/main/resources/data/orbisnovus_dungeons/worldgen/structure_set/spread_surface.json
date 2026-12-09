@@ -1,0 +1,162 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_castles:castle_dark",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_castles:castle_sand",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_castles:castle_stone",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_citadels:citadel_dark",
+   "weight": 7
+  },
+  {
+   "structure": "orbisnovus_citadels:citadel_sand",
+   "weight": 7
+  },
+  {
+   "structure": "orbisnovus_citadels:citadel_stone",
+   "weight": 7
+  },
+  {
+   "structure": "orbisnovus_settlements:abstract_temple",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_settlements:alien_temple",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_settlements:arch",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_settlements:barn",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_settlements:castle_ruin",
+   "weight": 28
+  },
+  {
+   "structure": "orbisnovus_settlements:courtyard_keep",
+   "weight": 20
+  },
+  {
+   "structure": "orbisnovus_settlements:fantasy_temple",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_settlements:forest_shrine",
+   "weight": 131
+  },
+  {
+   "structure": "orbisnovus_settlements:fossil_bed",
+   "weight": 107
+  },
+  {
+   "structure": "orbisnovus_settlements:giant_hand",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_settlements:giant_head",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_settlements:hill_fort",
+   "weight": 28
+  },
+  {
+   "structure": "orbisnovus_settlements:jungle_pyramid",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_settlements:lighthouse",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_settlements:mausoleum",
+   "weight": 53
+  },
+  {
+   "structure": "orbisnovus_settlements:monastery",
+   "weight": 20
+  },
+  {
+   "structure": "orbisnovus_settlements:monolith",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_settlements:motte",
+   "weight": 25
+  },
+  {
+   "structure": "orbisnovus_settlements:obelisk",
+   "weight": 79
+  },
+  {
+   "structure": "orbisnovus_settlements:old_river_town",
+   "weight": 28
+  },
+  {
+   "structure": "orbisnovus_settlements:prospector_claim",
+   "weight": 89
+  },
+  {
+   "structure": "orbisnovus_settlements:ruin_field",
+   "weight": 33
+  },
+  {
+   "structure": "orbisnovus_settlements:ruin_house",
+   "weight": 114
+  },
+  {
+   "structure": "orbisnovus_settlements:ruin_tower",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_settlements:statue",
+   "weight": 53
+  },
+  {
+   "structure": "orbisnovus_settlements:stone_circle",
+   "weight": 53
+  },
+  {
+   "structure": "orbisnovus_settlements:sun_temple",
+   "weight": 38
+  },
+  {
+   "structure": "orbisnovus_settlements:sunken_temple",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_settlements:windmill",
+   "weight": 44
+  },
+  {
+   "structure": "orbisnovus_wonders:giants_desk",
+   "weight": 131
+  },
+  {
+   "structure": "orbisnovus_wonders:inverted_spire",
+   "weight": 64
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 28,
+  "separation": 10,
+  "salt": 1740212331,
+  "exclusion_zone": {
+   "other_set": "minecraft:villages",
+   "chunk_count": 6
+  }
+ }
+}

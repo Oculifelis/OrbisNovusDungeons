@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:soul_crypt_huge",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 1370508172
+ }
+}

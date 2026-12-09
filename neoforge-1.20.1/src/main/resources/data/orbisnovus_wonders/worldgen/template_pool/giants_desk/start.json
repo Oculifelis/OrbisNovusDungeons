@@ -1,0 +1,24 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:giants_desk/giants_desk_0",
+    "processors": "orbisnovus_dungeons:library/witch_hollow",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:giants_desk/giants_desk_1",
+    "processors": "orbisnovus_dungeons:library/witch_hollow",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

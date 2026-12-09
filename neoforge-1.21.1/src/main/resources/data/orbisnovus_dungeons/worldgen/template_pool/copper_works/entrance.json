@@ -1,0 +1,32 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/entrance_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/entrance_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/entrance_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "values": [
+  "minecraft:blaze",
+  "minecraft:magma_cube",
+  "minecraft:wither_skeleton",
+  {
+   "id": "specialmobs:brutewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:gatlingwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:ninjawitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:sniperwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spitfirewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bouncingmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hardenedmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:stickymagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:volatilemagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:plaguezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:vampirezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:basalt_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:charred_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crimson_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crying_obby_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:netherborn_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:warped_skeleton",
+   "required": false
+  },
+  {
+   "id": "mocreatures:hellrat",
+   "required": false
+  },
+  {
+   "id": "mocreatures:firescorpion",
+   "required": false
+  },
+  {
+   "id": "quark:wraith",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:revenant_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:piglin_cultist",
+   "required": false
+  },
+  {
+   "id": "evilcraft:netherfish",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:nether_scorpion",
+   "required": false
+  },
+  {
+   "id": "bygonenether:wither_skeleton_knight",
+   "required": false
+  }
+ ]
+}

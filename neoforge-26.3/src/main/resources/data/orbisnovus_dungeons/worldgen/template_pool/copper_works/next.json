@@ -1,0 +1,329 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_turn",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_tee",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_cross",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_lava",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_pit",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/trap_poison",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_forge_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_forge_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_forge_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_hall_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_hall_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_hall_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_vault_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_vault_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_vault_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_library_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_library_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_library_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_chamber_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_chamber_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_chamber_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_cells_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_cells_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_cells_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_ambush_0",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_ambush_1",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:copper_works/room_ambush_2",
+    "processors": "orbisnovus_dungeons:library/copper_works",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:side_chambers/assay_office",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

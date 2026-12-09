@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:basalt_bastion_huge",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 1400187790
+ }
+}

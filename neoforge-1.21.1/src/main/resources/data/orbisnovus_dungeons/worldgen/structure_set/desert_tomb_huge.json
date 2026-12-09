@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:desert_tomb_huge",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 828607345
+ }
+}

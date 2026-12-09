@@ -1,0 +1,20 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_settlements:has_structure/ruin_field",
+ "step": "surface_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "beard_thin",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_settlements:ruin_field/start",
+   "weight": 1
+  }
+ ],
+ "size": 1,
+ "start_height": {
+  "absolute": -2
+ },
+ "max_distance_from_center": 80,
+ "project_start_to_heightmap": "WORLD_SURFACE_WG"
+}

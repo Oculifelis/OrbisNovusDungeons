@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "orbisnovus_dungeons:calcite_cloister_huge",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 1,
+    "separation": 0,
+    "salt": 52093800
+  }
+}

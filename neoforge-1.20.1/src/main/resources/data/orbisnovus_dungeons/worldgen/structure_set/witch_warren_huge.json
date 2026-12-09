@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:witch_warren_huge",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 1016267965
+ }
+}

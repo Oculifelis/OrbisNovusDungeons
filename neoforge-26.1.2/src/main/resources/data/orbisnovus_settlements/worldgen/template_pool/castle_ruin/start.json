@@ -1,0 +1,51 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:castle_ruin/castle_ruin_0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:castle_ruin/castle_ruin_1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_settlements:castle_ruin/castle_ruin_2",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:spawner_mobs"
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

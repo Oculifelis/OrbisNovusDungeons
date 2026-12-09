@@ -1,0 +1,98 @@
+{
+ "values": [
+  "minecraft:vindicator",
+  "minecraft:skeleton",
+  {
+   "id": "specialmobs:giantzombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:giantskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bruteskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutezombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightskeleton",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_zombie",
+   "required": false
+  },
+  {
+   "id": "mutantmonsters:mutant_skeleton",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:undead_paladin",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:elite_zombie_warrior",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:skeleton_thrasher",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:zombie_bruiser",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:skeleton_vanguard",
+   "required": false
+  },
+  {
+   "id": "quark:forgotten",
+   "required": false
+  },
+  {
+   "id": "twilightforest:minotaur",
+   "required": false
+  },
+  {
+   "id": "mocreatures:caveogre",
+   "required": false
+  },
+  {
+   "id": "graveyard:revenant",
+   "required": false
+  },
+  {
+   "id": "specialmobs:giantspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:motherspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:mothercavespider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:king_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap_sapper",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
+   "required": false
+  }
+ ]
+}

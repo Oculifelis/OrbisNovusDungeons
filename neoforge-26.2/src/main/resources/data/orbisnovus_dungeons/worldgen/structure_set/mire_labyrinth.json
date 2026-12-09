@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "orbisnovus_dungeons:mire_labyrinth",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 1,
+    "separation": 0,
+    "salt": 1531626771
+  }
+}

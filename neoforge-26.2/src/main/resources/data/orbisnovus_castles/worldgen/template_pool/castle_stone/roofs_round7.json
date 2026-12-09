@@ -1,0 +1,236 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 5,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_stone/roofs_round7_spire",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:cracked_stone_bricks": "rechiseled:stone_slated",
+          "minecraft:mossy_cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:mossy_cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:mossy_cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:mossy_stone_brick_slab": "rechiseled:andesite_dotted_slab",
+          "minecraft:mossy_stone_brick_stairs": "rechiseled:andesite_dotted_stairs",
+          "minecraft:mossy_stone_bricks": "rechiseled:andesite_dotted",
+          "minecraft:polished_andesite": "rechiseled:andesite_bricks",
+          "minecraft:stone_brick_slab": "rechiseled:stone_slated_slab",
+          "minecraft:stone_brick_stairs": "rechiseled:stone_slated_stairs",
+          "minecraft:stone_bricks": "rechiseled:stone_slated"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:polished_andesite": "twilightforest:encased_castle_brick_pillar"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "biomesoplenty",
+         "swap": {
+          "minecraft:spruce_planks": "biomesoplenty:maple_planks"
+         }
+        },
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:spruce_planks": "regions_unexplored:kapok_planks"
+         }
+        },
+        {
+         "requires": "ecologics",
+         "swap": {
+          "minecraft:spruce_planks": "ecologics:walnut_planks"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:dark_oak_fence": "twilightforest:canopy_fence",
+          "minecraft:dark_oak_planks": "twilightforest:canopy_planks",
+          "minecraft:dark_oak_slab": "twilightforest:canopy_slab",
+          "minecraft:dark_oak_stairs": "twilightforest:canopy_stairs",
+          "minecraft:spruce_planks": "twilightforest:dark_planks"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_stone/roofs_round7_turret",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:cracked_stone_bricks": "rechiseled:stone_slated",
+          "minecraft:mossy_cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:mossy_cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:mossy_cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:mossy_stone_brick_slab": "rechiseled:andesite_dotted_slab",
+          "minecraft:mossy_stone_brick_stairs": "rechiseled:andesite_dotted_stairs",
+          "minecraft:mossy_stone_bricks": "rechiseled:andesite_dotted",
+          "minecraft:polished_andesite": "rechiseled:andesite_bricks",
+          "minecraft:stone_brick_slab": "rechiseled:stone_slated_slab",
+          "minecraft:stone_brick_stairs": "rechiseled:stone_slated_stairs",
+          "minecraft:stone_bricks": "rechiseled:stone_slated"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:polished_andesite": "twilightforest:encased_castle_brick_pillar"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "biomesoplenty",
+         "swap": {
+          "minecraft:spruce_planks": "biomesoplenty:maple_planks"
+         }
+        },
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:spruce_planks": "regions_unexplored:kapok_planks"
+         }
+        },
+        {
+         "requires": "ecologics",
+         "swap": {
+          "minecraft:spruce_planks": "ecologics:walnut_planks"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:dark_oak_fence": "twilightforest:canopy_fence",
+          "minecraft:dark_oak_planks": "twilightforest:canopy_planks",
+          "minecraft:dark_oak_slab": "twilightforest:canopy_slab",
+          "minecraft:dark_oak_stairs": "twilightforest:canopy_stairs",
+          "minecraft:spruce_planks": "twilightforest:dark_planks"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_stone/roofs_round7_flag",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:cracked_stone_bricks": "rechiseled:stone_slated",
+          "minecraft:mossy_cobblestone": "rechiseled:stone_brick_pattern",
+          "minecraft:mossy_cobblestone_slab": "rechiseled:stone_brick_pattern_slab",
+          "minecraft:mossy_cobblestone_stairs": "rechiseled:stone_brick_pattern_stairs",
+          "minecraft:mossy_stone_brick_slab": "rechiseled:andesite_dotted_slab",
+          "minecraft:mossy_stone_brick_stairs": "rechiseled:andesite_dotted_stairs",
+          "minecraft:mossy_stone_bricks": "rechiseled:andesite_dotted",
+          "minecraft:polished_andesite": "rechiseled:andesite_bricks",
+          "minecraft:stone_brick_slab": "rechiseled:stone_slated_slab",
+          "minecraft:stone_brick_stairs": "rechiseled:stone_slated_stairs",
+          "minecraft:stone_bricks": "rechiseled:stone_slated"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:polished_andesite": "twilightforest:encased_castle_brick_pillar"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "biomesoplenty",
+         "swap": {
+          "minecraft:spruce_planks": "biomesoplenty:maple_planks"
+         }
+        },
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:spruce_planks": "regions_unexplored:kapok_planks"
+         }
+        },
+        {
+         "requires": "ecologics",
+         "swap": {
+          "minecraft:spruce_planks": "ecologics:walnut_planks"
+         }
+        },
+        {
+         "requires": "twilightforest",
+         "swap": {
+          "minecraft:dark_oak_fence": "twilightforest:canopy_fence",
+          "minecraft:dark_oak_planks": "twilightforest:canopy_planks",
+          "minecraft:dark_oak_slab": "twilightforest:canopy_slab",
+          "minecraft:dark_oak_stairs": "twilightforest:canopy_stairs",
+          "minecraft:spruce_planks": "twilightforest:dark_planks"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:empty_pool_element"
+   }
+  }
+ ]
+}

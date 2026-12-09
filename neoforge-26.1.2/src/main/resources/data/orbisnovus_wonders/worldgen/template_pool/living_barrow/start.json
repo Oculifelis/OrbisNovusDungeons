@@ -1,0 +1,33 @@
+{
+ "name": "",
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:living_barrow/living_barrow_0",
+    "processors": "orbisnovus_dungeons:library/tuff_barrow",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:living_barrow/living_barrow_1",
+    "processors": "orbisnovus_dungeons:library/tuff_barrow",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_wonders:living_barrow/living_barrow_2",
+    "processors": "orbisnovus_dungeons:library/tuff_barrow",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

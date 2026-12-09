@@ -1,0 +1,57 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/old_vanilla",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "encapsulate",
+ "size": 7,
+ "max_distance_from_center": 80,
+ "start_height": {
+  "type": "minecraft:uniform",
+  "min_inclusive": {
+   "absolute": -40
+  },
+  "max_inclusive": {
+   "absolute": -10
+  }
+ },
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:old_vanilla/start",
+   "weight": 3,
+   "size": 4,
+   "max_distance_from_center": 48,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:old_vanilla/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:old_vanilla/start",
+   "weight": 2,
+   "size": 7,
+   "max_distance_from_center": 80,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:old_vanilla/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:old_vanilla/start",
+   "weight": 1,
+   "size": 10,
+   "max_distance_from_center": 112,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:old_vanilla/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  }
+ ],
+ "drain": "all"
+}

@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "#c:is_magical",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_barrens",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice_spikes",
+   "required": false
+  },
+  {
+   "id": "minecraft:badlands",
+   "required": false
+  }
+ ]
+}

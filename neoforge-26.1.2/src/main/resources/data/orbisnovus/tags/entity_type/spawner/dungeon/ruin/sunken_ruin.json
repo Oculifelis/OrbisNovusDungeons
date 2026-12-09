@@ -1,0 +1,85 @@
+{
+ "values": [
+  "minecraft:drowned",
+  {
+   "id": "specialmobs:abyssaldrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutedrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:fishingdrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:frozendrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungrydrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightdrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:plaguedrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:tropicaldrowned",
+   "required": false
+  },
+  {
+   "id": "specialmobs:pirateskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:fishingzombie",
+   "required": false
+  },
+  {
+   "id": "treasures_of_the_dead:golden_skeleton",
+   "required": false
+  },
+  {
+   "id": "treasures_of_the_dead:shadow_skeleton",
+   "required": false
+  },
+  {
+   "id": "treasures_of_the_dead:blooming_skeleton",
+   "required": false
+  },
+  {
+   "id": "cave_stuff:zombieangler",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:sunken_skeleton",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:armored_sunken_skeleton",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:lobber_drowned",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:bouldering_drowned",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:crossbow_pirate",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:pirate_rook",
+   "required": false
+  }
+ ]
+}

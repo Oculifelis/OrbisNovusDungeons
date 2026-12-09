@@ -1,0 +1,33 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "#minecraft:is_forest",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  },
+  {
+   "id": "minecraft:swamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_forest",
+   "required": false
+  },
+  {
+   "id": "#c:is_plains",
+   "required": false
+  }
+ ]
+}

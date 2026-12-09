@@ -1,0 +1,374 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_s0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_s1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_m0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_m1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_m2",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 3,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_m3",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_l0",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_l1",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_castles:castle_sand/ring_l2",
+    "processors": {
+     "processors": [
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "rechiseled",
+         "swap": {
+          "minecraft:cut_sandstone": "rechiseled:sandstone_rotated_bricks",
+          "minecraft:mud_brick_slab": "rechiseled:granite_squares_slab",
+          "minecraft:mud_brick_stairs": "rechiseled:granite_squares_stairs",
+          "minecraft:mud_bricks": "rechiseled:granite_squares",
+          "minecraft:smooth_sandstone": "rechiseled:sandstone_tiles"
+         }
+        }
+       ]
+      },
+      {
+       "processor_type": "orbisnovus_dungeons:block_swap",
+       "sets": [
+        {
+         "requires": "regions_unexplored",
+         "swap": {
+          "minecraft:acacia_fence": "regions_unexplored:redwood_fence",
+          "minecraft:acacia_planks": "regions_unexplored:redwood_planks",
+          "minecraft:acacia_slab": "regions_unexplored:redwood_slab",
+          "minecraft:acacia_stairs": "regions_unexplored:redwood_stairs"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "projection": "rigid"
+   }
+  }
+ ]
+}

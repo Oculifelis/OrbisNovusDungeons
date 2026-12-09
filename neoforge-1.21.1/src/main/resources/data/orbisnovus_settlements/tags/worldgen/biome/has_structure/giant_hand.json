@@ -1,0 +1,41 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:desert",
+   "required": false
+  },
+  {
+   "id": "#c:is_desert",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_badlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:sunflower_plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:meadow",
+   "required": false
+  },
+  {
+   "id": "#c:is_plains",
+   "required": false
+  },
+  {
+   "id": "#c:is_swamp",
+   "required": false
+  },
+  {
+   "id": "minecraft:dark_forest",
+   "required": false
+  }
+ ]
+}

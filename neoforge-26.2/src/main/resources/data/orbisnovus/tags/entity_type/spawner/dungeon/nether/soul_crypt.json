@@ -1,0 +1,378 @@
+{
+ "values": [
+  "minecraft:skeleton",
+  "minecraft:wither_skeleton",
+  {
+   "id": "specialmobs:brutezombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bruteskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firezombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:fireskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:gatlingskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryzombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:madscientistzombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:ninjaskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:sniperskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spitfireskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:weatheredskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:skeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:zombie",
+   "required": false
+  },
+  {
+   "id": "twilightforest:skeleton_druid",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:catacombs_zombie",
+   "required": false
+  },
+  {
+   "id": "cave_stuff:stoneskeleton",
+   "required": false
+  },
+  {
+   "id": "mocreatures:silverskeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_zombie",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_skeleton",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:brainy_zombie",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:inhabited_zombie",
+   "required": false
+  },
+  {
+   "id": "quark:forgotten",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:phantom_skeleton",
+   "required": false
+  },
+  {
+   "id": "arcananaturae:revenant",
+   "required": false
+  },
+  {
+   "id": "undergarden:rotling",
+   "required": false
+  },
+  {
+   "id": "undergarden:rotwalker",
+   "required": false
+  },
+  {
+   "id": "treasures_of_the_dead:totd_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:decaying_zombie",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:decrepit_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:barrel_zombie",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:door_knight",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:skeleton_vanguard",
+   "required": false
+  },
+  {
+   "id": "graveyard:ghoul",
+   "required": false
+  },
+  {
+   "id": "graveyard:revenant",
+   "required": false
+  },
+  {
+   "id": "grimoireofgaia:bone_knight",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:skeleton_lackey",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:zombie_lackey",
+   "required": false
+  },
+  {
+   "id": "monsterplus:glow_skeleton",
+   "required": false
+  },
+  {
+   "id": "monsterplus:spectral_skeleton",
+   "required": false
+  },
+  {
+   "id": "royalvariations:royal_skeleton",
+   "required": false
+  },
+  {
+   "id": "royalvariations:royal_zombie",
+   "required": false
+  },
+  {
+   "id": "goety:wight",
+   "required": false
+  },
+  {
+   "id": "goety:bone_spider",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:bone_spider",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:bouldering_zombie",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:lobber_zombie",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:skeleton_wolf",
+   "required": false
+  },
+  {
+   "id": "more_critters:ancient_skeleton",
+   "required": false
+  },
+  {
+   "id": "unseen_world:dark_skeleton",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:silver_skeleton",
+   "required": false
+  },
+  {
+   "id": "valoria:draugr",
+   "required": false
+  },
+  {
+   "id": "valoria:undead",
+   "required": false
+  },
+  {
+   "id": "species:ghoul",
+   "required": false
+  },
+  {
+   "id": "sow:zombie",
+   "required": false
+  },
+  {
+   "id": "confluence:zombie",
+   "required": false
+  },
+  {
+   "id": "confluence:ghoul",
+   "required": false
+  },
+  {
+   "id": "landsoficaria:soldier_revenant",
+   "required": false
+  },
+  {
+   "id": "landsoficaria:crawler_revenant",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:skeleton_predator",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:gatlingwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:ninjawitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:sniperwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spitfirewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bouncingmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hardenedmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:stickymagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:volatilemagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:plaguezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:vampirezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:basalt_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:charred_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crimson_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crying_obby_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:netherborn_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:warped_skeleton",
+   "required": false
+  },
+  {
+   "id": "mocreatures:hellrat",
+   "required": false
+  },
+  {
+   "id": "mocreatures:firescorpion",
+   "required": false
+  },
+  {
+   "id": "quark:wraith",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:revenant_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:piglin_cultist",
+   "required": false
+  },
+  {
+   "id": "evilcraft:netherfish",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:nether_scorpion",
+   "required": false
+  },
+  {
+   "id": "bygonenether:wither_skeleton_knight",
+   "required": false
+  }
+ ]
+}

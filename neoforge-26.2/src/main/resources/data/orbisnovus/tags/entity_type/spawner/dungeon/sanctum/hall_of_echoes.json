@@ -1,0 +1,250 @@
+{
+ "values": [
+  "minecraft:cave_spider",
+  "minecraft:silverfish",
+  {
+   "id": "specialmobs:babyspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:palespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:waterspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:webspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witchspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:cavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:babycavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:palecavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:webcavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firecavespider",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:centipede_head",
+   "required": false
+  },
+  {
+   "id": "cave_stuff:europeancavespider",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:tarantula",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:huntsman",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hedge_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swarm_spider",
+   "required": false
+  },
+  {
+   "id": "mocreatures:cavescorpion",
+   "required": false
+  },
+  {
+   "id": "zeldamod:skulltula",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:cavern_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:mushroom_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:jungle_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:swamp_spider",
+   "required": false
+  },
+  {
+   "id": "nebulus_spiders_plus:dead_spider",
+   "required": false
+  },
+  {
+   "id": "nebulus_spiders_plus:deep_dark_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:hanging_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:pale_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:umber_spider",
+   "required": false
+  },
+  {
+   "id": "hole:pale_spider",
+   "required": false
+  },
+  {
+   "id": "hole:umber_spider",
+   "required": false
+  },
+  {
+   "id": "blue_skies:venom_spider",
+   "required": false
+  },
+  {
+   "id": "goety:web_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "insects_recrafted:whip_spider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:toughsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:blindingsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firesilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:puffersilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:albinosilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:silverfish",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap",
+   "required": false
+  },
+  {
+   "id": "twilightforest:kobold",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:undead_miner",
+   "required": false
+  },
+  {
+   "id": "ancient_elements:undead_miner",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:cave_zombie",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:dripstone_zombie",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_skeleton",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_zombie",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:goblin",
+   "required": false
+  },
+  {
+   "id": "zeldamod:bokoblin",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_warrior",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_archer",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_peon",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
+   "required": false
+  },
+  {
+   "id": "mocreatures:rat",
+   "required": false
+  }
+ ]
+}

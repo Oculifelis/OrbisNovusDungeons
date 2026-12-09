@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:minibosses",
+      "required": false
+    },
+    {
+      "id": "#forge:minibosses",
+      "required": false
+    }
+  ]
+}

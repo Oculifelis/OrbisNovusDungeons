@@ -1,0 +1,1119 @@
+{
+ "processors": [
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "stellaris",
+     "swap": {
+      "minecraft:cracked_deepslate_bricks": "stellaris:moon_cracked_stone_bricks",
+      "minecraft:deepslate_brick_slab": "stellaris:moon_stone_brick_slab",
+      "minecraft:deepslate_brick_stairs": "stellaris:moon_stone_brick_stairs",
+      "minecraft:deepslate_bricks": "stellaris:moon_stone_bricks"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:cracked_deepslate_bricks": "undergarden:cracked_sediment_stone_bricks",
+      "minecraft:deepslate_brick_slab": "undergarden:sediment_stone_brick_slab",
+      "minecraft:deepslate_brick_stairs": "undergarden:sediment_stone_brick_stairs",
+      "minecraft:deepslate_bricks": "undergarden:sediment_stone_bricks"
+     },
+     "weight": 0.741
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:cracked_deepslate_bricks": "createdeco:cracked_dusk_bricks",
+      "minecraft:deepslate_brick_slab": "createdeco:dusk_brick_slab",
+      "minecraft:deepslate_brick_stairs": "createdeco:dusk_brick_stairs",
+      "minecraft:deepslate_bricks": "createdeco:dusk_bricks"
+     },
+     "weight": 0.657
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:cracked_deepslate_bricks": "undergarden:cracked_shiverstone_bricks",
+      "minecraft:deepslate_brick_slab": "undergarden:shiverstone_brick_slab",
+      "minecraft:deepslate_brick_stairs": "undergarden:shiverstone_brick_stairs",
+      "minecraft:deepslate_bricks": "undergarden:shiverstone_bricks"
+     },
+     "weight": 0.573
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:cracked_deepslate_bricks": "undergarden:cracked_tremblecrust_bricks",
+      "minecraft:deepslate_brick_slab": "undergarden:tremblecrust_brick_slab",
+      "minecraft:deepslate_brick_stairs": "undergarden:tremblecrust_brick_stairs",
+      "minecraft:deepslate_bricks": "undergarden:tremblecrust_bricks"
+     },
+     "weight": 0.429
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:chiseled_deepslate": "occultism:polished_otherrock"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:chiseled_deepslate": "create:polished_cut_scorchia"
+     },
+     "weight": 0.684
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:chiseled_deepslate": "dndecor:polished_cut_blackstone"
+     },
+     "weight": 0.576
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_deepslate": "createdeco:tiled_dusk_bricks",
+      "minecraft:polished_deepslate_stairs": "createdeco:tiled_dusk_brick_stairs"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_deepslate": "createdeco:short_dusk_bricks",
+      "minecraft:polished_deepslate_stairs": "createdeco:short_dusk_brick_stairs"
+     },
+     "weight": 0.981
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_deepslate": "dndecor:small_basalt_bricks",
+      "minecraft:polished_deepslate_stairs": "dndecor:small_basalt_brick_stairs"
+     },
+     "weight": 0.902
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_deepslate": "createdeco:long_dusk_bricks",
+      "minecraft:polished_deepslate_stairs": "createdeco:long_dusk_brick_stairs"
+     },
+     "weight": 0.877
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_deepslate": "createdeco:corner_dusk_bricks",
+      "minecraft:polished_deepslate_stairs": "createdeco:corner_dusk_brick_stairs"
+     },
+     "weight": 0.843
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:polished_deepslate": "hybrid_aquatic:polished_schist",
+      "minecraft:polished_deepslate_stairs": "hybrid_aquatic:polished_schist_stairs"
+     },
+     "weight": 0.825
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:polished_deepslate": "hybrid_aquatic:schist_bricks",
+      "minecraft:polished_deepslate_stairs": "hybrid_aquatic:schist_brick_stairs"
+     },
+     "weight": 0.822
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_deepslate": "create:small_deepslate_bricks",
+      "minecraft:polished_deepslate_stairs": "create:small_deepslate_brick_stairs"
+     },
+     "weight": 0.766
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:polished_deepslate": "rechiseled:basalt_bricks",
+      "minecraft:polished_deepslate_stairs": "rechiseled:basalt_bricks_stairs"
+     },
+     "weight": 0.756
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:polished_deepslate": "embers:archaic_bricks",
+      "minecraft:polished_deepslate_stairs": "embers:archaic_bricks_stairs"
+     },
+     "weight": 0.675
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_deepslate": "dndecor:cut_basalt_bricks",
+      "minecraft:polished_deepslate_stairs": "dndecor:cut_basalt_brick_stairs"
+     },
+     "weight": 0.655
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:polished_deepslate": "embers:archaic_large_bricks",
+      "minecraft:polished_deepslate_stairs": "embers:archaic_large_bricks_stairs"
+     },
+     "weight": 0.654
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_deepslate": "undergarden:polished_sediment_stone",
+      "minecraft:polished_deepslate_stairs": "undergarden:polished_sediment_stone_stairs"
+     },
+     "weight": 0.646
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_deepslate": "dndecor:polished_cut_basalt",
+      "minecraft:polished_deepslate_stairs": "dndecor:polished_cut_basalt_stairs"
+     },
+     "weight": 0.643
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_deepslate": "createdeco:cracked_dusk_bricks",
+      "minecraft:polished_deepslate_stairs": "createdeco:cracked_dusk_brick_stairs"
+     },
+     "weight": 0.623
+    },
+    {
+     "requires": "stellaris",
+     "swap": {
+      "minecraft:polished_deepslate": "stellaris:moon_stone",
+      "minecraft:polished_deepslate_stairs": "stellaris:moon_stone_stairs"
+     },
+     "weight": 0.616
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_deepslate": "create:cut_deepslate_bricks",
+      "minecraft:polished_deepslate_stairs": "create:cut_deepslate_brick_stairs"
+     },
+     "weight": 0.567
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_deepslate": "create:polished_cut_deepslate",
+      "minecraft:polished_deepslate_stairs": "create:polished_cut_deepslate_stairs"
+     },
+     "weight": 0.551
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_deepslate": "undergarden:shiverstone",
+      "minecraft:polished_deepslate_stairs": "undergarden:shiverstone_stairs"
+     },
+     "weight": 0.501
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_deepslate": "undergarden:sediment_stone",
+      "minecraft:polished_deepslate_stairs": "undergarden:sediment_stone_stairs"
+     },
+     "weight": 0.446
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:polished_deepslate": "embers:archaic_tile",
+      "minecraft:polished_deepslate_stairs": "embers:archaic_tile_stairs"
+     },
+     "weight": 0.444
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:polished_deepslate": "terrestria:smooth_volcanic_rock",
+      "minecraft:polished_deepslate_stairs": "terrestria:smooth_volcanic_rock_stairs"
+     },
+     "weight": 0.413
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_deepslate": "dndecor:cut_basalt",
+      "minecraft:polished_deepslate_stairs": "dndecor:cut_basalt_stairs"
+     },
+     "weight": 0.413
+    },
+    {
+     "requires": "aerialhell",
+     "swap": {
+      "minecraft:polished_deepslate": "aerialhell:stellar_stone",
+      "minecraft:polished_deepslate_stairs": "aerialhell:stellar_stone_stairs"
+     },
+     "weight": 0.39
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:polished_deepslate": "hybrid_aquatic:chimneystone",
+      "minecraft:polished_deepslate_stairs": "hybrid_aquatic:chimneystone_stairs"
+     },
+     "weight": 0.344
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_deepslate": "undergarden:smooth_sediment_stone",
+      "minecraft:polished_deepslate_stairs": "undergarden:smooth_sediment_stone_stairs"
+     },
+     "weight": 0.29
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "stellaris",
+     "swap": {
+      "minecraft:polished_basalt": "stellaris:moon_pillar"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_basalt": "undergarden:chiseled_tremblecrust_bricks"
+     },
+     "weight": 0.965
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:tomb_flagstones"
+     },
+     "weight": 0.836
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:polished_tuff"
+     },
+     "weight": 0.816
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:shale_pillar"
+     },
+     "weight": 0.814
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:tuff_pillar"
+     },
+     "weight": 0.793
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:polished_shale"
+     },
+     "weight": 0.777
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:chiseled_shale_bricks"
+     },
+     "weight": 0.77
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_basalt": "create:layered_deepslate"
+     },
+     "weight": 0.732
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:bold_stone_pillar"
+     },
+     "weight": 0.696
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_basalt": "cave_stuff:charnockite"
+     },
+     "weight": 0.658
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_basalt": "aether_ii:undershale_tile"
+     },
+     "weight": 0.628
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_basalt": "undergarden:loose_tremblecrust"
+     },
+     "weight": 0.62
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:chiseled_tuff_bricks"
+     },
+     "weight": 0.615
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_basalt": "cave_stuff:blueandredtiles"
+     },
+     "weight": 0.614
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:light_gray_small_deepslate_tiles"
+     },
+     "weight": 0.597
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_basalt": "aether_ii:undershale_flagstones"
+     },
+     "weight": 0.597
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_basalt": "aether_ii:undershale_capstone_bricks"
+     },
+     "weight": 0.597
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:polished_lethe_granite"
+     },
+     "weight": 0.594
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_basalt": "aether_ii:undershale_base_bricks"
+     },
+     "weight": 0.581
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:deadrock"
+     },
+     "weight": 0.578
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:polished_basalt": "cave_stuff:polishedcharnockite"
+     },
+     "weight": 0.567
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:cobblestone_bricks"
+     },
+     "weight": 0.555
+    },
+    {
+     "requires": "aether_ii",
+     "swap": {
+      "minecraft:polished_basalt": "aether_ii:undershale_bricks"
+     },
+     "weight": 0.551
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:lethe_granite_bricks"
+     },
+     "weight": 0.549
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:sturdy_stone"
+     },
+     "weight": 0.54
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:polished_basalt": "rechiseled:cobblestone_pillar"
+     },
+     "weight": 0.528
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:lethe_granite"
+     },
+     "weight": 0.52
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:andesite_floor"
+     },
+     "weight": 0.513
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:encased_castle_brick_pillar"
+     },
+     "weight": 0.489
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:polished_basalt": "quark:tuff_bricks"
+     },
+     "weight": 0.471
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:terrorcotta_arcs"
+     },
+     "weight": 0.465
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:corner_blue_bricks"
+     },
+     "weight": 0.454
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:polished_basalt": "undergarden:cracked_tremblecrust_bricks"
+     },
+     "weight": 0.448
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:tomb_ashlar"
+     },
+     "weight": 0.438
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:encased_castle_brick_tile"
+     },
+     "weight": 0.436
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:long_blue_bricks"
+     },
+     "weight": 0.43
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:blue_bricks"
+     },
+     "weight": 0.41
+    },
+    {
+     "requires": "aether",
+     "swap": {
+      "minecraft:polished_basalt": "aether:carved_stone"
+     },
+     "weight": 0.399
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:twisted_stone"
+     },
+     "weight": 0.367
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:polished_cut_stone"
+     },
+     "weight": 0.349
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:short_blue_bricks"
+     },
+     "weight": 0.338
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:tiled_blue_bricks"
+     },
+     "weight": 0.337
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:polished_basalt": "arsmoriendi:ossuary_bricks"
+     },
+     "weight": 0.33
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:layered_stone"
+     },
+     "weight": 0.322
+    },
+    {
+     "requires": "createdeco",
+     "swap": {
+      "minecraft:polished_basalt": "createdeco:cracked_blue_bricks"
+     },
+     "weight": 0.319
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:small_stone_bricks"
+     },
+     "weight": 0.313
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:cracked_deadrock"
+     },
+     "weight": 0.286
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:polished_basalt": "create:cut_tuff_bricks"
+     },
+     "weight": 0.278
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:polished_basalt": "twilightforest:weathered_deadrock"
+     },
+     "weight": 0.235
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:cut_stone_bricks"
+     },
+     "weight": 0.231
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:polished_basalt": "dndecor:cut_stone"
+     },
+     "weight": 0.218
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:deepslate_tiles": "undergarden:dirty_sediment_stone_bricks"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "aerialhell",
+     "swap": {
+      "minecraft:deepslate_tiles": "aerialhell:stellar_stone_bricks"
+     },
+     "weight": 0.999
+    },
+    {
+     "requires": "stellaris",
+     "swap": {
+      "minecraft:deepslate_tiles": "stellaris:ash_stone"
+     },
+     "weight": 0.911
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:deepslate_tiles": "dndecor:black_small_deepslate_tiles"
+     },
+     "weight": 0.902
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:small_scorchia_bricks"
+     },
+     "weight": 0.897
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:deepslate_tiles": "terrestria:volcanic_rock_bricks"
+     },
+     "weight": 0.816
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:deepslate_tiles": "dndecor:small_blackstone_bricks"
+     },
+     "weight": 0.795
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:deepslate_tiles": "arsmoriendi:cinder_bricks"
+     },
+     "weight": 0.72
+    },
+    {
+     "requires": "rechiseled",
+     "swap": {
+      "minecraft:deepslate_tiles": "rechiseled:blackstone_rotated_bricks"
+     },
+     "weight": 0.701
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:deepslate_tiles": "occultism:otherrock_bricks"
+     },
+     "weight": 0.688
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:deepslate_tiles": "quark:blackstone_bricks"
+     },
+     "weight": 0.682
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:deepslate_tiles": "undergarden:cracked_sediment_stone_bricks"
+     },
+     "weight": 0.661
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:polishedsculkerite"
+     },
+     "weight": 0.649
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:cut_scorchia_bricks"
+     },
+     "weight": 0.637
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:sculkeritetiles"
+     },
+     "weight": 0.625
+    },
+    {
+     "requires": "twilightforest",
+     "swap": {
+      "minecraft:deepslate_tiles": "twilightforest:castle_roof_tile"
+     },
+     "weight": 0.623
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:scorchia"
+     },
+     "weight": 0.617
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:deepslate_tiles": "hybrid_aquatic:black_pearl_block"
+     },
+     "weight": 0.609
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:sculkeritebricks"
+     },
+     "weight": 0.606
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:layered_scorchia"
+     },
+     "weight": 0.594
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:deepslate_tiles": "occultism:othercobblerock"
+     },
+     "weight": 0.59
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:deepslate_tiles": "occultism:otherrock"
+     },
+     "weight": 0.589
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:crackedsculkeritetiles"
+     },
+     "weight": 0.586
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:deepslate_tiles": "hybrid_aquatic:schist"
+     },
+     "weight": 0.578
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:deepslate_tiles": "terrestria:chiseled_volcanic_rock_bricks"
+     },
+     "weight": 0.568
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:deepslate_tiles": "terrestria:volcanic_rock_cobblestone"
+     },
+     "weight": 0.568
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:deepslate_tiles": "dndecor:cut_blackstone_bricks"
+     },
+     "weight": 0.557
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:deepslate_tiles": "terrestria:cracked_volcanic_rock_bricks"
+     },
+     "weight": 0.552
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:sculkerite"
+     },
+     "weight": 0.549
+    },
+    {
+     "requires": "cave_stuff",
+     "swap": {
+      "minecraft:deepslate_tiles": "cave_stuff:crackedsculkeritebricks"
+     },
+     "weight": 0.539
+    },
+    {
+     "requires": "terrestria",
+     "swap": {
+      "minecraft:deepslate_tiles": "terrestria:volcanic_rock"
+     },
+     "weight": 0.534
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:deepslate_tiles": "embers:ashen_stone"
+     },
+     "weight": 0.505
+    },
+    {
+     "requires": "arsmoriendi",
+     "swap": {
+      "minecraft:deepslate_tiles": "arsmoriendi:cinder_flagstones"
+     },
+     "weight": 0.501
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:deepslate_tiles": "dndecor:layered_blackstone"
+     },
+     "weight": 0.5
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:deepslate_tiles": "occultism:cracked_otherrock_bricks"
+     },
+     "weight": 0.477
+    },
+    {
+     "requires": "occultism",
+     "swap": {
+      "minecraft:deepslate_tiles": "occultism:chiseled_otherrock_bricks"
+     },
+     "weight": 0.447
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:cut_scorchia"
+     },
+     "weight": 0.443
+    },
+    {
+     "requires": "tconstruct",
+     "swap": {
+      "minecraft:deepslate_tiles": "tconstruct:nahuatl"
+     },
+     "weight": 0.431
+    },
+    {
+     "requires": "evilcraft",
+     "swap": {
+      "minecraft:deepslate_tiles": "evilcraft:dark_brick"
+     },
+     "weight": 0.416
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:deepslate_tiles": "hybrid_aquatic:chiseled_schist"
+     },
+     "weight": 0.414
+    },
+    {
+     "requires": "aerialhell",
+     "swap": {
+      "minecraft:deepslate_tiles": "aerialhell:stellar_cobblestone"
+     },
+     "weight": 0.403
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:deepslate_tiles": "undergarden:sediment"
+     },
+     "weight": 0.389
+    },
+    {
+     "requires": "dndecor",
+     "swap": {
+      "minecraft:deepslate_tiles": "dndecor:cut_blackstone"
+     },
+     "weight": 0.388
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:deepslate_tiles": "undergarden:chiseled_sediment_stone"
+     },
+     "weight": 0.383
+    },
+    {
+     "requires": "embers",
+     "swap": {
+      "minecraft:deepslate_tiles": "embers:ashen_brick"
+     },
+     "weight": 0.347
+    },
+    {
+     "requires": "hybrid_aquatic",
+     "swap": {
+      "minecraft:deepslate_tiles": "hybrid_aquatic:chiseled_chimneystone"
+     },
+     "weight": 0.266
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:deepslate_tiles": "create:polished_cut_scoria"
+     },
+     "weight": 0.254
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:deepslate_tiles": "undergarden:dreadrock"
+     },
+     "weight": 0.253
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:block_swap",
+   "config": "mod_sets",
+   "whole": true,
+   "mode": "random",
+   "mix": 0.3,
+   "sets": [
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:cobbled_deepslate": "quark:shale_bricks",
+      "minecraft:cobbled_deepslate_slab": "quark:shale_bricks_slab",
+      "minecraft:cobbled_deepslate_stairs": "quark:shale_bricks_stairs",
+      "minecraft:cobbled_deepslate_wall": "quark:shale_bricks_wall"
+     },
+     "weight": 1.0
+    },
+    {
+     "requires": "ars_nouveau",
+     "swap": {
+      "minecraft:cobbled_deepslate": "ars_nouveau:gilded_sourcestone_alternating",
+      "minecraft:cobbled_deepslate_slab": "ars_nouveau:gilded_sourcestone_alternating_slab",
+      "minecraft:cobbled_deepslate_stairs": "ars_nouveau:gilded_sourcestone_alternating_stairs"
+     },
+     "weight": 0.818
+    },
+    {
+     "requires": "undergarden",
+     "swap": {
+      "minecraft:cobbled_deepslate": "undergarden:tremblecrust",
+      "minecraft:cobbled_deepslate_slab": "undergarden:tremblecrust_slab",
+      "minecraft:cobbled_deepslate_stairs": "undergarden:tremblecrust_stairs",
+      "minecraft:cobbled_deepslate_wall": "undergarden:tremblecrust_wall"
+     },
+     "weight": 0.788
+    },
+    {
+     "requires": "create",
+     "swap": {
+      "minecraft:cobbled_deepslate": "create:cut_deepslate",
+      "minecraft:cobbled_deepslate_slab": "create:cut_deepslate_slab",
+      "minecraft:cobbled_deepslate_stairs": "create:cut_deepslate_stairs",
+      "minecraft:cobbled_deepslate_wall": "create:cut_deepslate_wall"
+     },
+     "weight": 0.705
+    },
+    {
+     "requires": "quark",
+     "swap": {
+      "minecraft:cobbled_deepslate": "quark:shale",
+      "minecraft:cobbled_deepslate_slab": "quark:shale_slab",
+      "minecraft:cobbled_deepslate_stairs": "quark:shale_stairs",
+      "minecraft:cobbled_deepslate_wall": "quark:shale_wall"
+     },
+     "weight": 0.653
+    },
+    {
+     "requires": "minecraft",
+     "swap": {},
+     "weight": 1.0
+    }
+   ]
+  },
+  {
+   "processor_type": "orbisnovus_dungeons:spawner_mobs"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_wonders:has_structure/hall_of_echoes",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_wonders:hall_of_echoes/start",
+   "weight": 1
+  }
+ ],
+ "size": 1,
+ "start_height": {
+  "absolute": -46
+ },
+ "max_distance_from_center": 116,
+ "drain": "all"
+}

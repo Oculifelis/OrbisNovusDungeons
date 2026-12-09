@@ -1,0 +1,382 @@
+{
+ "values": [
+  "minecraft:skeleton",
+  "minecraft:witch",
+  {
+   "id": "specialmobs:brutezombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bruteskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firezombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:fireskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:gatlingskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryzombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:madscientistzombie",
+   "required": false
+  },
+  {
+   "id": "specialmobs:ninjaskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:sniperskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spitfireskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:weatheredskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:skeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:zombie",
+   "required": false
+  },
+  {
+   "id": "twilightforest:skeleton_druid",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:catacombs_zombie",
+   "required": false
+  },
+  {
+   "id": "cave_stuff:stoneskeleton",
+   "required": false
+  },
+  {
+   "id": "mocreatures:silverskeleton",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_zombie",
+   "required": false
+  },
+  {
+   "id": "occultism:wild_skeleton",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:brainy_zombie",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:inhabited_zombie",
+   "required": false
+  },
+  {
+   "id": "quark:forgotten",
+   "required": false
+  },
+  {
+   "id": "rootsclassic:phantom_skeleton",
+   "required": false
+  },
+  {
+   "id": "arcananaturae:revenant",
+   "required": false
+  },
+  {
+   "id": "undergarden:rotling",
+   "required": false
+  },
+  {
+   "id": "undergarden:rotwalker",
+   "required": false
+  },
+  {
+   "id": "treasures_of_the_dead:totd_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:decaying_zombie",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:decrepit_skeleton",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:barrel_zombie",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:door_knight",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:skeleton_vanguard",
+   "required": false
+  },
+  {
+   "id": "graveyard:ghoul",
+   "required": false
+  },
+  {
+   "id": "graveyard:revenant",
+   "required": false
+  },
+  {
+   "id": "grimoireofgaia:bone_knight",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:skeleton_lackey",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:zombie_lackey",
+   "required": false
+  },
+  {
+   "id": "monsterplus:glow_skeleton",
+   "required": false
+  },
+  {
+   "id": "monsterplus:spectral_skeleton",
+   "required": false
+  },
+  {
+   "id": "royalvariations:royal_skeleton",
+   "required": false
+  },
+  {
+   "id": "royalvariations:royal_zombie",
+   "required": false
+  },
+  {
+   "id": "goety:wight",
+   "required": false
+  },
+  {
+   "id": "goety:bone_spider",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:bone_spider",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:bouldering_zombie",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:lobber_zombie",
+   "required": false
+  },
+  {
+   "id": "earthmobsmod:skeleton_wolf",
+   "required": false
+  },
+  {
+   "id": "more_critters:ancient_skeleton",
+   "required": false
+  },
+  {
+   "id": "unseen_world:dark_skeleton",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:silver_skeleton",
+   "required": false
+  },
+  {
+   "id": "valoria:draugr",
+   "required": false
+  },
+  {
+   "id": "valoria:undead",
+   "required": false
+  },
+  {
+   "id": "species:ghoul",
+   "required": false
+  },
+  {
+   "id": "sow:zombie",
+   "required": false
+  },
+  {
+   "id": "confluence:zombie",
+   "required": false
+  },
+  {
+   "id": "confluence:ghoul",
+   "required": false
+  },
+  {
+   "id": "landsoficaria:soldier_revenant",
+   "required": false
+  },
+  {
+   "id": "landsoficaria:crawler_revenant",
+   "required": false
+  },
+  {
+   "id": "threateningly_mobs:skeleton_predator",
+   "required": false
+  },
+  {
+   "id": "specialmobs:dominationwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:shadowswitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:undeadwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:windwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:wildswitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:icewitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witch",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:apothecarist",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:magehunter_vindicator",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_knight",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_cleric",
+   "required": false
+  },
+  {
+   "id": "thaumaturgicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "thaumaturgicconcilium:crimson_archer",
+   "required": false
+  },
+  {
+   "id": "thaumaturgicconcilium:crimson_ranger",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:wilden_hunter",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:water_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_mage",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "conjurer_illager:conjurer",
+   "required": false
+  },
+  {
+   "id": "thaumaturgicconcilium:cultist_archer",
+   "required": false
+  },
+  {
+   "id": "sanguinerevelations:cultist_archer",
+   "required": false
+  },
+  {
+   "id": "crimsonrevelations:cultist_archer",
+   "required": false
+  },
+  {
+   "id": "irons_artifice:illificer",
+   "required": false
+  },
+  {
+   "id": "wind_spellbooks:aeromancer",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
+   "required": false
+  },
+  {
+   "id": "difficultraids:necromancer_illager",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:necromancer",
+   "required": false
+  }
+ ]
+}

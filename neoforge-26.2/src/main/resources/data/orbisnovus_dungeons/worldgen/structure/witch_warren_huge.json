@@ -1,0 +1,65 @@
+{
+  "type": "orbisnovus_dungeons:variants",
+  "biomes": "#orbisnovus_dungeons:has_structure/witch_warren_huge",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "size": 22,
+  "max_distance_from_center": 256,
+  "start_height": {
+    "absolute": -19
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+  "variants": [
+    {
+      "set": "vanilla",
+      "start_pool": "orbisnovus_dungeons:witch_hollow/start",
+      "weight": 1,
+      "size": 22,
+      "max_distance_from_center": 256,
+      "pool_aliases": [
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:witch_hollow/halls",
+          "target": "orbisnovus_dungeons:witch_warren/l1_halls"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:witch_hollow/next",
+          "target": "orbisnovus_dungeons:witch_warren/l1_next"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:spider_den/halls",
+          "target": "orbisnovus_dungeons:witch_warren/l2_halls"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:spider_den/next",
+          "target": "orbisnovus_dungeons:witch_warren/l2_next"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:soul_crypt/halls",
+          "target": "orbisnovus_dungeons:witch_warren/l3_halls"
+        },
+        {
+          "type": "minecraft:direct",
+          "alias": "orbisnovus_dungeons:soul_crypt/next",
+          "target": "orbisnovus_dungeons:witch_warren/l3_next"
+        }
+      ],
+      "entrance": {
+        "pool": "orbisnovus_dungeons:witch_hollow/entrance",
+        "shaft": false,
+        "ocean": false
+      }
+    }
+  ],
+  "cover": 6,
+  "large": {
+    "cell": 40,
+    "chance": 0.05,
+    "salt": 1016267965
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:basalt_bastion",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_dungeons:infernal_keep",
+   "weight": 100
+  },
+  {
+   "structure": "orbisnovus_dungeons:soul_crypt",
+   "weight": 64
+  },
+  {
+   "structure": "orbisnovus_settlements:nether_temple",
+   "weight": 64
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 28,
+  "separation": 10,
+  "salt": 617733041
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_turn",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_tee",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_cross",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_pit",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_silverfish",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/trap_webs",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+issueTrackerURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-dungeons/comments"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-dungeons"
+authors="Oculifelis"
+description='''
+Dungeons, settlements, castles and walled citadels that generate in new chunks. 23 dungeon kinds (crypts,
+arcane vaults, desert tombs, dwarven forges, sculk sanctums, spider dens and more) are jigsaw dungeons the game
+assembles anew at every spot, in three sizes. Building mods that are installed lend their blocks through a shared
+block library, picked per structure to fit each theme. Loot tables, loot barrels and spawner mobs are datapack tags
+and tables (Lootr-ready), and everything is datapack JSON, so packs can tune, replace or add to it.
+'''
+
+[[mixins]]
+config="orbisnovus_dungeons.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="structure_layout_optimizer"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"

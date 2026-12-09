@@ -1,0 +1,23 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/start_0",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:flooded_cistern/start_1",
+    "processors": "orbisnovus_dungeons:library/flooded_cistern",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

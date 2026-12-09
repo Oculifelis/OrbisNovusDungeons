@@ -1,0 +1,401 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_turn",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_tee",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_cross",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_lava",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_pit",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_webs",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/trap_poison",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_tomb_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_tomb_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 6,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_tomb_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ossuary_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ossuary_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ossuary_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_hall_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_hall_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_hall_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_cells_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_cells_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_cells_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_library_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_library_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_library_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_shrine_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_shrine_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_shrine_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_vault_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_vault_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_vault_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_chamber_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_chamber_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_chamber_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ambush_0",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ambush_1",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:soul_crypt/room_ambush_2",
+    "processors": "orbisnovus_dungeons:library/soul_crypt",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:hypogeum/ash_landing",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:side_chambers/ash_garden",
+    "processors": "minecraft:empty",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

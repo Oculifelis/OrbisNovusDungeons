@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "#c:is_magical",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_highlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:end_midlands",
+   "required": false
+  },
+  {
+   "id": "minecraft:mushroom_fields",
+   "required": false
+  },
+  {
+   "id": "minecraft:crimson_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:warped_forest",
+   "required": false
+  }
+ ]
+}

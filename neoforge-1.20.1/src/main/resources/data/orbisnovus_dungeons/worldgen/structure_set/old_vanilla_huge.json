@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "orbisnovus_dungeons:old_vanilla_huge",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 1,
+  "separation": 0,
+  "salt": 199674665
+ }
+}

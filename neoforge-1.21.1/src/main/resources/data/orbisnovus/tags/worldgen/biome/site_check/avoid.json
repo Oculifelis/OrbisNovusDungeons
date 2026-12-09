@@ -1,0 +1,18 @@
+{
+ "values": [
+  {
+   "id": "#minecraft:is_river",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_ocean",
+   "required": false
+  },
+  {
+   "id": "#minecraft:is_beach",
+   "required": false
+  },
+  "minecraft:swamp",
+  "minecraft:mangrove_swamp"
+ ]
+}

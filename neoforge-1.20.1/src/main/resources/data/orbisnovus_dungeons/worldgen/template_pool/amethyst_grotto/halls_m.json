@@ -1,0 +1,140 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_straight_5",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_straight_7",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 4,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_straight_9",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_turn",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_tee",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_cross",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_dip_13",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/hall_alcove_11",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_arrows",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_tripwire",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_tnt",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_lava",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_pit",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_gravel",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 2,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:amethyst_grotto/trap_magma",
+    "processors": "orbisnovus_dungeons:library/amethyst_grotto",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

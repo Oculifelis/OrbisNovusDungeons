@@ -1,0 +1,81 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/dwarven_forge",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "encapsulate",
+ "size": 7,
+ "max_distance_from_center": 80,
+ "start_height": {
+  "type": "minecraft:uniform",
+  "min_inclusive": {
+   "absolute": -40
+  },
+  "max_inclusive": {
+   "absolute": -10
+  }
+ },
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:dwarven_forge/start",
+   "weight": 3,
+   "size": 4,
+   "max_distance_from_center": 48,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:dwarven_forge/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:dwarven_forge/start",
+   "weight": 2,
+   "size": 7,
+   "max_distance_from_center": 80,
+   "pool_aliases": [
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:dwarven_forge/halls",
+     "target": "orbisnovus_dungeons:dwarven_forge/halls_m"
+    },
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:dwarven_forge/next",
+     "target": "orbisnovus_dungeons:dwarven_forge/next_m"
+    }
+   ],
+   "entrance": {
+    "pool": "orbisnovus_dungeons:dwarven_forge/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:dwarven_forge/start",
+   "weight": 1,
+   "size": 10,
+   "max_distance_from_center": 112,
+   "pool_aliases": [
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:dwarven_forge/halls",
+     "target": "orbisnovus_dungeons:dwarven_forge/halls_l"
+    },
+    {
+     "type": "minecraft:direct",
+     "alias": "orbisnovus_dungeons:dwarven_forge/next",
+     "target": "orbisnovus_dungeons:dwarven_forge/next_l"
+    }
+   ],
+   "entrance": {
+    "pool": "orbisnovus_dungeons:dwarven_forge/entrance",
+    "shaft": true,
+    "ocean": false
+   }
+  }
+ ],
+ "drain": "all"
+}

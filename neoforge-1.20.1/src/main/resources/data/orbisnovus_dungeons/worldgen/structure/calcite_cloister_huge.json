@@ -1,0 +1,33 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/calcite_cloister_huge",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "size": 22,
+ "max_distance_from_center": 256,
+ "start_height": {
+  "absolute": -19
+ },
+ "project_start_to_heightmap": "WORLD_SURFACE_WG",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:calcite_cloister/start",
+   "weight": 1,
+   "size": 22,
+   "max_distance_from_center": 256,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:calcite_cloister/entrance",
+    "shaft": false,
+    "ocean": false
+   }
+  }
+ ],
+ "cover": 6,
+ "large": {
+  "cell": 40,
+  "chance": 0.05,
+  "salt": 52093800
+ }
+}

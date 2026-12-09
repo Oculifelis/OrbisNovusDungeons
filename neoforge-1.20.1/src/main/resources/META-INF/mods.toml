@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="${mod_license}"
+issueTrackerURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-dungeons/comments"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-dungeons"
+authors="Oculifelis"
+description='''
+Dungeons that generate in new chunks: crypts, arcane vaults, desert tombs, dwarven forges, frozen barrows, cinder
+keeps, sunken choirs, overgrown halls and old mossy dungeons. The game assembles a new layout from jigsaw pieces at
+every spot. Each dungeon ships a vanilla block set, plus sets for other mods that switch on by themselves when those
+mods are installed. Everything is datapack JSON, so packs can tune, replace or add dungeons and sets.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="structure_layout_optimizer"
+    mandatory=false
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"

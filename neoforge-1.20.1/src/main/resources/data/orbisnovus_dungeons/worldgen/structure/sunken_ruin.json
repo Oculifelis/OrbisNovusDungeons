@@ -1,0 +1,52 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_dungeons:has_structure/sunken_ruin",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "size": 7,
+ "max_distance_from_center": 80,
+ "start_height": {
+  "absolute": -19
+ },
+ "project_start_to_heightmap": "OCEAN_FLOOR_WG",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:sunken_ruin/start",
+   "weight": 3,
+   "size": 4,
+   "max_distance_from_center": 48,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:sunken_ruin/entrance",
+    "shaft": false,
+    "ocean": true
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:sunken_ruin/start",
+   "weight": 2,
+   "size": 7,
+   "max_distance_from_center": 80,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:sunken_ruin/entrance",
+    "shaft": false,
+    "ocean": true
+   }
+  },
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_dungeons:sunken_ruin/start",
+   "weight": 1,
+   "size": 10,
+   "max_distance_from_center": 112,
+   "entrance": {
+    "pool": "orbisnovus_dungeons:sunken_ruin/entrance",
+    "shaft": false,
+    "ocean": true
+   }
+  }
+ ],
+ "cover": 6
+}

@@ -1,0 +1,32 @@
+{
+ "fallback": "minecraft:empty",
+ "elements": [
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/entrance_0",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/entrance_1",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  },
+  {
+   "weight": 1,
+   "element": {
+    "element_type": "minecraft:single_pool_element",
+    "location": "orbisnovus_dungeons:mud_ziggurat/entrance_2",
+    "processors": "orbisnovus_dungeons:library/mud_ziggurat",
+    "projection": "rigid"
+   }
+  }
+ ]
+}

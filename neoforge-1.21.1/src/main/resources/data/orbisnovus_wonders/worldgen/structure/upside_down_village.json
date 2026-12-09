@@ -1,0 +1,20 @@
+{
+ "type": "orbisnovus_dungeons:variants",
+ "biomes": "#orbisnovus_wonders:has_structure/upside_down_village",
+ "step": "underground_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "none",
+ "variants": [
+  {
+   "set": "vanilla",
+   "start_pool": "orbisnovus_wonders:upside_down_village/start",
+   "weight": 1
+  }
+ ],
+ "size": 1,
+ "start_height": {
+  "absolute": -22
+ },
+ "max_distance_from_center": 116,
+ "drain": "all"
+}

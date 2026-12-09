@@ -1,0 +1,61 @@
+{
+ "values": [
+  "orbisnovus_dungeons:amethyst_grotto",
+  "orbisnovus_dungeons:arcane_vault",
+  "orbisnovus_dungeons:badlands_tomb",
+  "orbisnovus_dungeons:basalt_bastion",
+  "orbisnovus_dungeons:calcite_cloister",
+  "orbisnovus_dungeons:copper_works",
+  "orbisnovus_dungeons:crypt",
+  "orbisnovus_dungeons:deep_mine",
+  "orbisnovus_dungeons:desert_tomb",
+  "orbisnovus_dungeons:dwarven_forge",
+  "orbisnovus_dungeons:flooded_cistern",
+  "orbisnovus_dungeons:frost_hall",
+  {
+   "id": "orbisnovus_dungeons:frozen_depths",
+   "required": false
+  },
+  "orbisnovus_dungeons:frozen_tomb",
+  "orbisnovus_dungeons:infernal_keep",
+  "orbisnovus_dungeons:mud_ziggurat",
+  "orbisnovus_dungeons:old_vanilla",
+  "orbisnovus_dungeons:overgrown",
+  {
+   "id": "orbisnovus_dungeons:rootdeep",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:sand_deeps",
+   "required": false
+  },
+  "orbisnovus_dungeons:sculk_sanctum",
+  "orbisnovus_dungeons:soul_crypt",
+  "orbisnovus_dungeons:spider_den",
+  "orbisnovus_dungeons:sunken_ruin",
+  {
+   "id": "orbisnovus_dungeons:the_abyss",
+   "required": false
+  },
+  {
+   "id": "orbisnovus_dungeons:the_descent",
+   "required": false
+  },
+  "orbisnovus_dungeons:tuff_barrow",
+  "orbisnovus_dungeons:witch_hollow",
+  {
+   "id": "orbisnovus_dungeons:witch_warren",
+   "required": false
+  },
+  "orbisnovus_wonders:bottled_ship",
+  {
+   "id": "orbisnovus_wonders:clockwork_labyrinth",
+   "required": false
+  },
+  "orbisnovus_wonders:giants_desk",
+  "orbisnovus_wonders:hall_of_echoes",
+  "orbisnovus_wonders:inverted_spire",
+  "orbisnovus_wonders:living_barrow",
+  "orbisnovus_wonders:upside_down_village"
+ ]
+}
