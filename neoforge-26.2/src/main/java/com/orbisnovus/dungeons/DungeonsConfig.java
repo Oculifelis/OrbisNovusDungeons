@@ -14,10 +14,11 @@ public final class DungeonsConfig {
     private static final ModConfigSpec.BooleanValue CITADELS;
     private static final ModConfigSpec.BooleanValue GIANTS_DESK;
     private static final ModConfigSpec.ConfigValue<String> SPAWNER_MOBS;
+    private static final ModConfigSpec.BooleanValue GUARD_ROOM_ELITES;
     private static final ModConfigSpec.IntValue SPAWNER_MAX_HEALTH;
     private static final ModConfigSpec.DoubleValue SPAWNER_MAX_DAMAGE;
-    /** The spawner_mobs default: "mods", "vanilla" or "fixed". */
-    static final String SPAWNER_MOBS_DEFAULT = "mods";
+    /** The spawner_mobs default: "regular", "mods", "vanilla" or "fixed". */
+    static final String SPAWNER_MOBS_DEFAULT = "regular";
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
@@ -39,15 +40,23 @@ public final class DungeonsConfig {
                 .define("citadels", true);
         GIANTS_DESK = b.comment("The Giant's Desk wonder, off unless turned on.")
                 .define("giants_desk", false);
-        SPAWNER_MOBS = b.comment("Which mobs the structure spawners spawn.",
-                        "\"mods\": a mob picked per spawner from its entity tag (orbisnovus:spawner/...), monsters of installed mob mods included.",
-                        "\"vanilla\": the same tags, vanilla mobs only.",
+        SPAWNER_MOBS = b.comment("Which mobs the structure spawners spawn. Default: \"regular\".",
+                        "\"regular\" (the default): regular vanilla mobs, one picked per spawner from its entity tag (orbisnovus:spawner/...).",
+                        "Only guard rooms, a few rooms in the bigger dungeons, may hold a champion or mini-boss (see guard_room_elites).",
+                        "\"mods\": a mob picked per spawner from its entity tag, monsters of installed mob mods included.",
+                        "\"vanilla\": the same tags, vanilla mobs only, guard rooms included.",
                         "\"fixed\": every spawner keeps the vanilla mob it was built with, the same in every copy of a structure,",
                         "so Just Enough Structures or a datapack's structure files can change it. Tags are not used.",
+                        "Bosses never come from a structure spawner, whatever the setting.",
                         "Applies to new chunks only. Spawners already in the world stay as they are.")
-                .define("spawner_mobs", SPAWNER_MOBS_DEFAULT, o -> o instanceof String s && List.of("mods", "vanilla", "fixed").contains(s));
+                .define("spawner_mobs", SPAWNER_MOBS_DEFAULT, o -> o instanceof String s && List.of("regular", "mods", "vanilla", "fixed").contains(s));
+        GUARD_ROOM_ELITES = b.comment("Guard-room spawners may hold a champion or mini-boss from their elite tag (orbisnovus:spawner/elite/...),",
+                        "above the health and damage limits below. Bosses never. Default: true.",
+                        "Used by the regular, mods and vanilla settings. Off: guard rooms keep to the same limits as every other spawner.")
+                .define("guard_room_elites", true);
         SPAWNER_MAX_HEALTH = b.comment("Highest max health a structure spawner mob may have. Stronger mobs are not picked. 0 turns the limit off.",
-                        "A zombie has 20, an iron golem 100. Mini-bosses in #orbisnovus:spawner_blocked and the bosses tag are never picked.",
+                        "A zombie has 20, an iron golem 100. Mini-bosses in #orbisnovus:spawner_blocked are picked only in guard rooms (guard_room_elites),",
+                        "and the bosses tag never.",
                         "Applies to every spawner_mobs setting, in new chunks only.")
                 .defineInRange("spawner_max_health", 40, 0, 1024);
         SPAWNER_MAX_DAMAGE = b.comment("Highest attack damage a structure spawner mob may have. Stronger mobs are not picked. 0 turns the limit off.",
@@ -77,6 +86,10 @@ public final class DungeonsConfig {
 
     static String spawnerMobs() {
         return SPEC.isLoaded() ? SPAWNER_MOBS.get() : SPAWNER_MOBS_DEFAULT;
+    }
+
+    static boolean guardRoomElites() {
+        return !SPEC.isLoaded() || GUARD_ROOM_ELITES.get();
     }
 
     static int spawnerMaxHealth() {

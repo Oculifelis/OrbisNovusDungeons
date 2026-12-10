@@ -31,12 +31,16 @@ import org.jspecify.annotations.Nullable;
  * exists is used, a mob picked from it per spawner. A tag that exists but is empty takes the spawner out. No tag at
  * all keeps the mob the template has.
  *
- * <p>Config {@code spawner_mobs}: "mods" picks from the whole tag, "vanilla" only its minecraft: mobs, "fixed"
- * skips the tags and keeps the vanilla mob each template spawner was built with.
+ * <p>Config {@code spawner_mobs}: "regular" (the default) picks only a tag's minecraft: mobs, except in guard rooms
+ * (an elite tag, {@code orbisnovus:spawner/elite/...}), which pick from the whole tag; "mods" picks from the whole
+ * tag, "vanilla" only its minecraft: mobs, "fixed" skips the tags and keeps the vanilla mob each template spawner
+ * was built with. With {@code guard_room_elites} on, a guard room may hold a champion or mini-boss over the
+ * limits below; bosses never.
  *
- * <p>In every mode {@link SpawnerLimits} leaves out mini-bosses and mobs over the health and damage limits: the
- * pick is from the rest of the tag, then the template's own mob; a spawner whose mobs are all over the limits is
- * taken out. Every spawner placed here is marked, so its mobs stay out of champion and elite upgrades.
+ * <p>In every mode {@link SpawnerLimits} leaves out bosses, and outside guard rooms mini-bosses and mobs over the
+ * health and damage limits: the pick is from the rest of the tag, then the template's own mob; a spawner whose
+ * mobs are all left out is taken out. Every spawner placed here is marked, so its mobs stay out of champion and
+ * elite upgrades.
  */
 public class SpawnerMobs extends StructureProcessor {
     public static final SpawnerMobs INSTANCE = new SpawnerMobs();
@@ -55,15 +59,17 @@ public class SpawnerMobs extends StructureProcessor {
                 if (id == null) continue;
                 Optional<HolderSet.Named<EntityType<?>>> set = BuiltInRegistries.ENTITY_TYPE.get(TagKey.create(Registries.ENTITY_TYPE, id));
                 if (set.isEmpty()) continue;
+                boolean guard = id.getPath().startsWith("spawner/elite/") && DungeonsConfig.guardRoomElites();
+                boolean vanillaOnly = "vanilla".equals(mode) || ("regular".equals(mode) && !guard);
                 if (set.get().size() == 0) return new StructureTemplate.StructureBlockInfo(current.pos(), Blocks.AIR.defaultBlockState(), null);
                 List<Holder<EntityType<?>>> pool = new ArrayList<>();
                 for (Holder<EntityType<?>> h : set.get()) {
-                    if ((!"vanilla".equals(mode) || "minecraft".equals(BuiltInRegistries.ENTITY_TYPE.getKey(h.value()).getNamespace()))
-                            && SpawnerLimits.allowed(h.value())) {
+                    if ((!vanillaOnly || "minecraft".equals(BuiltInRegistries.ENTITY_TYPE.getKey(h.value()).getNamespace()))
+                            && SpawnerLimits.allowed(h.value(), guard)) {
                         pool.add(h);
                     }
                 }
-                if (pool.isEmpty()) break;            // "vanilla" and a tag of mod mobs only, or all over the limits: the template's own mob
+                if (pool.isEmpty()) break;            // vanilla only and a tag of mod mobs only, or all over the limits: the template's own mob
                 RandomSource r = settings.getRandom(current.pos());
                 Holder<EntityType<?>> mob = pool.get(r.nextInt(pool.size()));
                 CompoundTag nbt = current.nbt().copy();
@@ -85,7 +91,9 @@ public class SpawnerMobs extends StructureProcessor {
         CompoundTag nbt = current.nbt();
         CompoundTag data = nbt.getCompoundOrEmpty("SpawnData");
         EntityType<?> own = EntityType.byString(data.getCompoundOrEmpty("entity").getStringOr("id", "")).orElse(null);
-        if (own != null && !SpawnerLimits.allowed(own)) {
+        // a guard room's own mob may go over the limits too, except in fixed mode, where the limits stay as they were
+        boolean guardRoom = !"fixed".equals(mode) && nbt.getBooleanOr("wf_elite", false) && DungeonsConfig.guardRoomElites();
+        if (own != null && !SpawnerLimits.allowed(own, guardRoom)) {
             return new StructureTemplate.StructureBlockInfo(current.pos(), Blocks.AIR.defaultBlockState(), null);
         }
         return "fixed".equals(mode) ? current : markTemplateSpawner(current);

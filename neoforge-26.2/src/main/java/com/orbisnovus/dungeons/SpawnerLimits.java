@@ -45,6 +45,9 @@ import org.slf4j.Logger;
 final class SpawnerLimits {
     static final TagKey<EntityType<?>> BLOCKED = TagKey.create(Registries.ENTITY_TYPE, Identifier.parse("orbisnovus:spawner_blocked"));
     static final String MARK = "orbisnovus_spawner";
+    /** vanilla boss-like mobs outside the bosses tag, never in any spawner */
+    private static final java.util.Set<String> NEVER = java.util.Set.of("minecraft:warden", "minecraft:elder_guardian",
+            "minecraft:wither", "minecraft:ender_dragon");
     private static final String DATA = "NeoForgeData";
     /** champion mods that upgrade spawner mobs whatever the spawn reason, and are stopped by skipping the spawn hooks */
     private static final String[] CHAMPIONS = {"champions"};
@@ -57,7 +60,17 @@ final class SpawnerLimits {
 
     /** whether a spawner may hold this mob */
     static boolean allowed(EntityType<?> type) {
-        if (type.builtInRegistryHolder().is(BLOCKED) || type.builtInRegistryHolder().is(Tags.EntityTypes.BOSSES)) return false;
+        return allowed(type, false);
+    }
+
+    /**
+     * whether a spawner may hold this mob; a guard room's (config guard_room_elites) may hold a champion or
+     * mini-boss, past {@code #orbisnovus:spawner_blocked} and the health and damage limits, never a boss
+     */
+    static boolean allowed(EntityType<?> type, boolean guard) {
+        if (type.builtInRegistryHolder().is(Tags.EntityTypes.BOSSES) || NEVER.contains(BuiltInRegistries.ENTITY_TYPE.getKey(type).toString())) return false;
+        if (guard) return true;
+        if (type.builtInRegistryHolder().is(BLOCKED)) return false;
         int health = DungeonsConfig.spawnerMaxHealth();
         double damage = DungeonsConfig.spawnerMaxDamage();
         if (health <= 0 && damage <= 0) return true;
