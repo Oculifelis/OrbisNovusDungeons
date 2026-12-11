@@ -178,6 +178,7 @@ public final class Entrances {
             if (p instanceof PoolElementStructurePiece pe && pe.getElement().toString().contains("/entrance")) ent = pe;
         }
         if (ent == null || !(list.get(0) instanceof PoolElementStructurePiece start)) return;
+        if (level.getServer() == null) return;
         StructureTemplateManager mgr = level.getServer().getStructureManager();
         Rotation rot = ent.getRotation();
         BlockPos anchor = marker(mgr, ent.getElement(), ent.getPosition(), rot, ANCHOR);
@@ -269,6 +270,8 @@ public final class Entrances {
                     boolean back = cx + ox == mark.getX() && cz + oz == mark.getZ();    // the wall the ladder hangs on
                     if (back ? !s.isCollisionShapeFullBlock(level, p) : open(s) && outside(list, ent, p)) {
                         level.setBlock(p, lining, 2);
+                    } else if (!s.getFluidState().isEmpty()) {   // water inside the start or another piece: sealed too
+                        level.setBlock(p, dry(s, lining), 2);
                     }
                 }
             }

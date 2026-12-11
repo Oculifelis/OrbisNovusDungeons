@@ -45,10 +45,22 @@ public class OrbisNovusDungeons {
         PIECES.register(modBus);
         PROCESSORS.register(modBus);
         container.registerConfig(ModConfig.Type.COMMON, DungeonsConfig.SPEC);
+        modBus.addListener((net.neoforged.fml.event.config.ModConfigEvent.Reloading e) -> DungeonsConfig.reloaded());
         NeoForge.EVENT_BUS.addListener(VillageAdditions::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(TrialChamberSites::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST, SpawnerLimits::onFinalizeSpawn);
         NeoForge.EVENT_BUS.addListener(SpawnerLimits::onServerStarted);
+        SpawnerLimits.hookChampions(NeoForge.EVENT_BUS);
+        // optional spawner mob weights, from data/<namespace>/spawner_weights/
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.AddReloadListenerEvent e) -> e.addListener(SpawnerWeights.INSTANCE));
         NeoForge.EVENT_BUS.addListener(ArenaBell::onRing);
+        NeoForge.EVENT_BUS.addListener(ArenaBell::onDeath);
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> {
+            LargeSites.clear();
+            SiteCheck.clear();
+        });
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.level.LevelEvent.Unload e) -> {
+            if (!e.getLevel().isClientSide()) LargeSites.clear();
+        });
     }
 }

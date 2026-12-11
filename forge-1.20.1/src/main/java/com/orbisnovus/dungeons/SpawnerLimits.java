@@ -1,15 +1,18 @@
 package com.orbisnovus.dungeons;
 
 import com.mojang.logging.LogUtils;
+import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -18,9 +21,14 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.DefaultAttributes;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import java.util.function.Consumer;
 import net.minecraftforge.common.Tags;
 import net.minecraftforge.event.entity.living.MobSpawnEvent;
 import net.minecraftforge.event.server.ServerStartedEvent;
+import net.minecraftforge.eventbus.api.Event;
+import net.minecraftforge.eventbus.api.EventPriority;
+import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.ModList;
 import org.slf4j.Logger;
 
 /**
@@ -35,9 +43,9 @@ import org.slf4j.Logger;
  *     tag is taken out.</li>
  * <li>{@link #mark}: every spawner {@link SpawnerMobs} places carries {@code orbisnovus_spawner} in its block entity's
  *     persistent data. {@link #onFinalizeSpawn} then gives each mob it spawns Infernal Mobs' "not infernal" marker and
- *     the {@code orbisnovus_spawner} entity tag, and where a champion mod that upgrades spawner mobs is installed
- *     (Champions on NeoForge), runs the mob's own spawn setup without the other mods' spawn hooks. No hard
- *     dependency: plain ids, tags and persistent data.</li>
+ *     the {@code orbisnovus_spawner} entity tag. Other mods' spawn hooks still run; where Champions is installed,
+ *     {@link #hookChampions} turns down its champion roll for a mob carrying the tag. No hard dependency: plain
+ *     ids, tags, persistent data and a listener found by name.</li>
  * </ul>
  * Spawners placed before this (old chunks) carry no mark and keep their mobs.
  */
@@ -48,10 +56,32 @@ final class SpawnerLimits {
     private static final java.util.Set<String> NEVER = java.util.Set.of("minecraft:warden", "minecraft:elder_guardian",
             "minecraft:wither", "minecraft:ender_dragon");
     private static final String DATA = "ForgeData";
+    /** Champions' event, fired before it turns a mob into a champion; cancelling it keeps the mob plain */
+    private static final String CHAMPION_ATTEMPT = "top.theillusivec4.champions.common.event.customEvent.SpawnChampionEvent$Attempt";
     private static final Logger LOGGER = LogUtils.getLogger();
     private static final Map<EntityType<?>, double[]> STATS = new ConcurrentHashMap<>();
 
     private SpawnerLimits() {
+    }
+
+    /** why a spawner may not hold this mob ("a boss", "a mini-boss", "over spawner_max_health 40", ...), null if it may */
+    static String refusal(EntityType<?> type, boolean guard) {
+        if (type.is(Tags.EntityTypes.BOSSES) || NEVER.contains(BuiltInRegistries.ENTITY_TYPE.getKey(type).toString())) return "a boss";
+        if (guard) return null;
+        if (type.is(BLOCKED)) return "a mini-boss (#orbisnovus:spawner_blocked)";
+        int health = DungeonsConfig.spawnerMaxHealth();
+        double damage = DungeonsConfig.spawnerMaxDamage();
+        double[] s = stats(type);
+        if (health > 0 && s[0] > health) return "over spawner_max_health " + health + " (" + s[0] + ")";
+        if (damage > 0 && s[1] > damage) return "over spawner_max_damage " + damage + " (" + s[1] + ")";
+        return null;
+    }
+
+    /** one log line for a structure spawner taken out because its mob may not be in a spawner */
+    static void logRemoved(EntityType<?> type, boolean guard, net.minecraft.core.BlockPos pos) {
+        String why = refusal(type, guard);
+        LOGGER.info("Structure spawner at {} {} {} removed: {} is {}", pos.getX(), pos.getY(), pos.getZ(),
+                BuiltInRegistries.ENTITY_TYPE.getKey(type), why == null ? "not allowed" : why);
     }
 
     /** whether a spawner may hold this mob */
@@ -119,5 +149,31 @@ final class SpawnerLimits {
             out.add(BuiltInRegistries.ENTITY_TYPE.getKey(type) + " (" + why + ")");
         }
         if (!out.isEmpty()) LOGGER.info("Structure spawners leave out {} mobs: {}", out.size(), String.join(", ", out));
+    }
+
+
+    /** Where Champions is installed, cancels its champion roll for a mob from a marked spawner. */
+    @SuppressWarnings({"unchecked", "rawtypes"})
+    static void hookChampions(IEventBus bus) {
+        if (!ModList.get().isLoaded("champions")) return;
+        try {
+            Class<Event> attempt = (Class) Class.forName(CHAMPION_ATTEMPT);
+            Method champion = attempt.getMethod("getChampion");
+            Method living = champion.getReturnType().getMethod("getLivingEntity");
+            Consumer<Event> cancel = event -> {
+                try {
+                    Object e = living.invoke(champion.invoke(event));
+                    if (e instanceof Optional<?> o) e = o.orElse(null);
+                    if (e instanceof Entity entity && entity.getTags().contains(MARK) && event.isCancelable()) {
+                        event.setCanceled(true);
+                    }
+                } catch (ReflectiveOperationException ignored) {
+                    // a Champions version without these methods: its roll goes ahead
+                }
+            };
+            bus.addListener(EventPriority.HIGHEST, false, attempt, cancel);
+        } catch (ReflectiveOperationException | LinkageError e) {
+            LOGGER.warn("Champions is installed but its spawn event wasn't found; spawner mobs may become champions");
+        }
     }
 }

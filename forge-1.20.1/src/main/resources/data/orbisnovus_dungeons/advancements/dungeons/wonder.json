@@ -1,0 +1,126 @@
+{
+ "parent": "orbisnovus_dungeons:dungeons/root",
+ "display": {
+  "icon": {
+   "item": "minecraft:spyglass"
+  },
+  "title": {
+   "text": "A Wonder of the World"
+  },
+  "description": {
+   "text": "Discover one of the wonders"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "bottled_ship": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:bottled_ship"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "giants_desk": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:giants_desk"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "hall_of_echoes": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:hall_of_echoes"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "inverted_spire": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:inverted_spire"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "living_barrow": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:living_barrow"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "upside_down_village": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:upside_down_village"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "bottled_ship",
+   "giants_desk",
+   "hall_of_echoes",
+   "inverted_spire",
+   "living_barrow",
+   "upside_down_village"
+  ]
+ ]
+}

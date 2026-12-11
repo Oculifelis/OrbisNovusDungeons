@@ -82,19 +82,19 @@
   },
   {
    "structure": "orbisnovus_wonders:bottled_ship",
-   "weight": 79
+   "weight": 64
   },
   {
    "structure": "orbisnovus_wonders:hall_of_echoes",
-   "weight": 256
+   "weight": 64
   },
   {
    "structure": "orbisnovus_wonders:living_barrow",
-   "weight": 100
+   "weight": 64
   },
   {
    "structure": "orbisnovus_wonders:upside_down_village",
-   "weight": 53
+   "weight": 64
   }
  ],
  "placement": {

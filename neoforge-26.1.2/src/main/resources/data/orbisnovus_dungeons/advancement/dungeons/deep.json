@@ -1,0 +1,41 @@
+{
+ "parent": "orbisnovus_dungeons:dungeons/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:deepslate_bricks"
+  },
+  "title": {
+   "text": "Deeper and Down"
+  },
+  "description": {
+   "text": "Reach a deep dungeon, many levels below the world"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "deep": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structures": "#orbisnovus:family/dungeon/other"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "deep"
+  ]
+ ]
+}

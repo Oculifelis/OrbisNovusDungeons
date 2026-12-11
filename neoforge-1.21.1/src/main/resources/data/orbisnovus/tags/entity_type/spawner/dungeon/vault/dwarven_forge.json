@@ -1,7 +1,385 @@
 {
  "values": [
+  "minecraft:cave_spider",
+  "minecraft:magma_cube",
+  "minecraft:silverfish",
   "minecraft:skeleton",
+  "minecraft:spider",
+  "minecraft:witch",
   "minecraft:zombie",
+  "minecraft:zombie_villager",
+  {
+   "id": "specialmobs:babyspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:palespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:waterspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:webspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witchspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:cavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:babycavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:palecavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:webcavespider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firecavespider",
+   "required": false
+  },
+  {
+   "id": "alexsmobs:centipede_head",
+   "required": false
+  },
+  {
+   "id": "cave_stuff:europeancavespider",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:tarantula",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:huntsman",
+   "required": false
+  },
+  {
+   "id": "twilightforest:hedge_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:swarm_spider",
+   "required": false
+  },
+  {
+   "id": "mocreatures:cavescorpion",
+   "required": false
+  },
+  {
+   "id": "zeldamod:skulltula",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:cavern_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:mushroom_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:jungle_spider",
+   "required": false
+  },
+  {
+   "id": "spider_overhaul:swamp_spider",
+   "required": false
+  },
+  {
+   "id": "nebulus_spiders_plus:dead_spider",
+   "required": false
+  },
+  {
+   "id": "nebulus_spiders_plus:deep_dark_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:hanging_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:pale_spider",
+   "required": false
+  },
+  {
+   "id": "opposing_force:umber_spider",
+   "required": false
+  },
+  {
+   "id": "hole:pale_spider",
+   "required": false
+  },
+  {
+   "id": "hole:umber_spider",
+   "required": false
+  },
+  {
+   "id": "blue_skies:venom_spider",
+   "required": false
+  },
+  {
+   "id": "goety:web_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "insects_recrafted:whip_spider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:gatlingwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:ninjawitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:sniperwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:spitfirewitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:bouncingmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hardenedmagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:stickymagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:volatilemagmacube",
+   "required": false
+  },
+  {
+   "id": "specialmobs:brutezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:knightzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:plaguezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:vampirezombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "specialmobs:hungryzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:basalt_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:charred_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crimson_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:crying_obby_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:netherborn_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "netherskeletons:warped_skeleton",
+   "required": false
+  },
+  {
+   "id": "mocreatures:hellrat",
+   "required": false
+  },
+  {
+   "id": "mocreatures:firescorpion",
+   "required": false
+  },
+  {
+   "id": "quark:wraith",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:soul_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:revenant_skeleton",
+   "required": false
+  },
+  {
+   "id": "luminous_nether:piglin_cultist",
+   "required": false
+  },
+  {
+   "id": "evilcraft:netherfish",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:nether_scorpion",
+   "required": false
+  },
+  {
+   "id": "bygonenether:wither_skeleton_knight",
+   "required": false
+  },
+  {
+   "id": "specialmobs:toughsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:blindingsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firesilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:puffersilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:albinosilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:silverfish",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap",
+   "required": false
+  },
+  {
+   "id": "twilightforest:kobold",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:undead_miner",
+   "required": false
+  },
+  {
+   "id": "ancient_elements:undead_miner",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:cave_zombie",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:dripstone_zombie",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_skeleton",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_zombie",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:goblin",
+   "required": false
+  },
+  {
+   "id": "zeldamod:bokoblin",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_warrior",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_archer",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_peon",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
+   "required": false
+  },
+  {
+   "id": "mocreatures:rat",
+   "required": false
+  },
   {
    "id": "specialmobs:brutezombie",
    "required": false
@@ -103,7 +481,7 @@
    "required": false
   },
   {
-   "id": "arcananaturae:revenant",
+   "id": "magianaturalis:revenant",
    "required": false
   },
   {
@@ -247,99 +625,127 @@
    "required": false
   },
   {
-   "id": "specialmobs:toughsilverfish",
+   "id": "specialmobs:dominationwitch",
    "required": false
   },
   {
-   "id": "specialmobs:blindingsilverfish",
+   "id": "specialmobs:shadowswitch",
    "required": false
   },
   {
-   "id": "specialmobs:firesilverfish",
+   "id": "specialmobs:undeadwitch",
    "required": false
   },
   {
-   "id": "specialmobs:poisonsilverfish",
+   "id": "specialmobs:windwitch",
    "required": false
   },
   {
-   "id": "specialmobs:puffersilverfish",
+   "id": "specialmobs:wildswitch",
    "required": false
   },
   {
-   "id": "specialmobs:albinosilverfish",
+   "id": "specialmobs:icewitch",
    "required": false
   },
   {
-   "id": "specialmobs:silverfish",
+   "id": "specialmobs:witch",
    "required": false
   },
   {
-   "id": "twilightforest:redcap",
+   "id": "irons_spellbooks:cultist",
    "required": false
   },
   {
-   "id": "twilightforest:kobold",
+   "id": "irons_spellbooks:necromancer",
    "required": false
   },
   {
-   "id": "rottencreatures:undead_miner",
+   "id": "irons_spellbooks:pyromancer",
    "required": false
   },
   {
-   "id": "ancient_elements:undead_miner",
+   "id": "irons_spellbooks:cryomancer",
    "required": false
   },
   {
-   "id": "zombie_variants:cave_zombie",
+   "id": "irons_spellbooks:apothecarist",
    "required": false
   },
   {
-   "id": "zombie_variants:dripstone_zombie",
+   "id": "irons_spellbooks:magehunter_vindicator",
    "required": false
   },
   {
-   "id": "kobolds:kobold_skeleton",
+   "id": "thaumaturge:cultist_knight",
    "required": false
   },
   {
-   "id": "kobolds:kobold_zombie",
+   "id": "thaumaturge:cultist_cleric",
    "required": false
   },
   {
-   "id": "enemyexpansion:goblin",
+   "id": "thaumicconcilium:crimson_paladin",
    "required": false
   },
   {
-   "id": "zeldamod:bokoblin",
+   "id": "thaumicconcilium:crimson_archer",
    "required": false
   },
   {
-   "id": "confluence:goblin_warrior",
+   "id": "thaumicconcilium:crimson_ranger",
    "required": false
   },
   {
-   "id": "confluence:goblin_archer",
+   "id": "ars_nouveau:wilden_hunter",
    "required": false
   },
   {
-   "id": "confluence:goblin_peon",
+   "id": "ars_elemental:fire_mage",
    "required": false
   },
   {
-   "id": "fangs_n_claws:goblin",
+   "id": "ars_elemental:water_mage",
    "required": false
   },
   {
-   "id": "primitivemobs:goblin",
+   "id": "ars_elemental:air_mage",
    "required": false
   },
   {
-   "id": "primitivemobs:skeleton_warrior",
+   "id": "ars_elemental:earth_mage",
    "required": false
   },
   {
-   "id": "mocreatures:rat",
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "conjurer_illager:conjurer",
+   "required": false
+  },
+  {
+   "id": "crimsonrevelations:cultist_archer",
+   "required": false
+  },
+  {
+   "id": "irons_artifice:illificer",
+   "required": false
+  },
+  {
+   "id": "wind_spellbooks:aeromancer",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
+   "required": false
+  },
+  {
+   "id": "difficultraids:necromancer_illager",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:necromancer",
    "required": false
   }
  ]

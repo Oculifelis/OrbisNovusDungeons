@@ -38,7 +38,7 @@ public final class VillageAdditions {
         for (Map.Entry<ResourceKey<StructureTemplatePool>, StructureTemplatePool> e : pools.entrySet()) {
             ResourceLocation id = e.getKey().location();
             if (!NS.equals(id.getNamespace()) || !id.getPath().startsWith("village/")) continue;
-            StructureTemplatePool target = pools.get(ResourceLocation.withDefaultNamespace(id.getPath()));
+            StructureTemplatePool target = pools.get(new ResourceLocation("minecraft", id.getPath()));
             if (target == null) continue;
             try {
                 int added = merge(target, e.getValue(), "replace".equals(mode), mult);

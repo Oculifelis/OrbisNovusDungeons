@@ -23,23 +23,15 @@
    "required": false
   },
   {
-   "id": "irons_spellbooks:archevoker",
+   "id": "specialmobs:giantdrowned",
    "required": false
   },
   {
-   "id": "irons_spellbooks:necromancer",
+   "id": "specialmobs:brutedrowned",
    "required": false
   },
   {
-   "id": "friendsandfoes:illusioner",
-   "required": false
-  },
-  {
-   "id": "thaumaturgicconcilium:crimson_paladin",
-   "required": false
-  },
-  {
-   "id": "illagerinvasion:necromancer",
+   "id": "treasures_of_the_dead:captain_skeleton",
    "required": false
   },
   {
@@ -104,6 +96,26 @@
   },
   {
    "id": "graveyard:revenant",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
    "required": false
   },
   {

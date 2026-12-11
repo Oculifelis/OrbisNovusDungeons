@@ -1,7 +1,27 @@
 {
  "values": [
   "minecraft:vindicator",
-  "minecraft:zombie",
+  "minecraft:witch",
+  {
+   "id": "specialmobs:giantspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:motherspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:mothercavespider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:king_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
   {
    "id": "specialmobs:giantdrowned",
    "required": false
@@ -76,6 +96,26 @@
   },
   {
    "id": "graveyard:revenant",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
    "required": false
   }
  ]

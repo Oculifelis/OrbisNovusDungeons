@@ -1,6 +1,10 @@
 {
  "values": [
+  "minecraft:cave_spider",
   "minecraft:skeleton",
-  "minecraft:spider"
+  "minecraft:spider",
+  "minecraft:witch",
+  "minecraft:zombie",
+  "minecraft:zombie_villager"
  ]
 }

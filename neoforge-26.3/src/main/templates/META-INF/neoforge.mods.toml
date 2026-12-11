@@ -23,7 +23,7 @@ config="orbisnovus_dungeons.mixins.json"
 [[dependencies.${mod_id}]]
     modId="neoforge"
     type="required"
-    versionRange="[26.1.2,)"
+    versionRange="[26.3.0,)"
     ordering="NONE"
     side="BOTH"
 

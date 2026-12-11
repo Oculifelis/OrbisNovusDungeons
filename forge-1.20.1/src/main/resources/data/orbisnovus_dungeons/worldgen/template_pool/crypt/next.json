@@ -405,15 +405,6 @@
     "processors": "minecraft:empty",
     "projection": "rigid"
    }
-  },
-  {
-   "weight": 1,
-   "element": {
-    "element_type": "minecraft:single_pool_element",
-    "location": "orbisnovus_dungeons:arenas/banner_lists",
-    "processors": "minecraft:empty",
-    "projection": "rigid"
-   }
   }
  ]
 }

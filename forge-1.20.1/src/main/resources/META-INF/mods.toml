@@ -10,10 +10,11 @@ displayName="${mod_name}"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/orbis-novus-dungeons"
 authors="Oculifelis"
 description='''
-Dungeons that generate in new chunks: crypts, arcane vaults, desert tombs, dwarven forges, frozen barrows, cinder
-keeps, sunken choirs, overgrown halls and old mossy dungeons. The game assembles a new layout from jigsaw pieces at
-every spot. Each dungeon ships a vanilla block set, plus sets for other mods that switch on by themselves when those
-mods are installed. Everything is datapack JSON, so packs can tune, replace or add dungeons and sets.
+Dungeons, settlements, castles and walled citadels that generate in new chunks. 23 dungeon kinds (crypts,
+arcane vaults, desert tombs, dwarven forges, sculk sanctums, spider dens and more) are jigsaw dungeons the game
+assembles anew at every spot, in three sizes. Building mods that are installed lend their blocks through a shared
+block library, picked per structure to fit each theme. Loot tables, loot barrels and spawner mobs are datapack tags
+and tables (Lootr-ready), and everything is datapack JSON, so packs can tune, replace or add to it.
 '''
 
 [[dependencies.${mod_id}]]

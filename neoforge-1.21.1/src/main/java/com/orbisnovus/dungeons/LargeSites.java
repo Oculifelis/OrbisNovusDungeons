@@ -15,6 +15,7 @@ import net.minecraft.core.QuartPos;
 import net.minecraft.core.SectionPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.levelgen.LegacyRandomSource;
 import net.minecraft.world.level.levelgen.WorldgenRandom;
 import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
@@ -52,7 +53,8 @@ final class LargeSites {
         StructurePiece anchor();
     }
 
-    private record Key(long seed, Structure structure, int cx, int cz) {
+    /** the generator tells dimensions (and worlds) apart; the cache is cleared when a server stops */
+    private record Key(long seed, Structure structure, ChunkGenerator generator, int cx, int cz) {
     }
 
     private static final class Slot {
@@ -60,13 +62,30 @@ final class LargeSites {
     }
 
     private static final Logger LOGGER = LogUtils.getLogger();
-    private static final int MAX = 1024;   // 29 huge kinds share it; an empty cell costs one small entry
-    private static final Map<Key, Slot> CACHE = new LinkedHashMap<>(16, 0.75f, true) {
-        @Override
-        protected boolean removeEldestEntry(Map.Entry<Key, Slot> eldest) {
-            return size() > MAX;
+    private static final int STRIPES = 16;
+    private static final int MAX = 256;   // per stripe, 4096 in all; 33+ huge kinds share it, an empty cell is one small entry
+    @SuppressWarnings("unchecked")
+    private static final Map<Key, Slot>[] CACHE = new Map[STRIPES];
+
+    static {
+        for (int i = 0; i < STRIPES; i++) {
+            CACHE[i] = new LinkedHashMap<>(16, 0.75f, true) {
+                @Override
+                protected boolean removeEldestEntry(Map.Entry<Key, Slot> eldest) {
+                    return size() > MAX;
+                }
+            };
         }
-    };
+    }
+
+    /** Drops every cached layout (a stopped server or unloaded level lets its templates go). */
+    static void clear() {
+        for (Map<Key, Slot> stripe : CACHE) {
+            synchronized (stripe) {
+                stripe.clear();
+            }
+        }
+    }
 
     private LargeSites() {
     }
@@ -81,10 +100,11 @@ final class LargeSites {
                                                         Function<Structure.GenerationContext, Optional<Structure.GenerationStub>> place) {
         ChunkPos chunk = ctx.chunkPos();
         int cx = Math.floorDiv(chunk.x, large.cell()), cz = Math.floorDiv(chunk.z, large.cell());
-        Key key = new Key(ctx.seed(), structure, cx, cz);
+        Key key = new Key(ctx.seed(), structure, ctx.chunkGenerator(), cx, cz);
+        Map<Key, Slot> stripe = CACHE[Math.floorMod(key.hashCode(), STRIPES)];
         Slot slot;
-        synchronized (CACHE) {
-            slot = CACHE.computeIfAbsent(key, k -> new Slot());
+        synchronized (stripe) {
+            slot = stripe.computeIfAbsent(key, k -> new Slot());
         }
         Layout layout;
         synchronized (slot) {
@@ -126,7 +146,7 @@ final class LargeSites {
             StructurePiece a = p instanceof Anchored an ? an.anchor() : null;
             byChunk.computeIfAbsent(entrance ? home : a != null ? corner(a) : corner(p), k -> new ArrayList<>()).add(p);
         }
-        LOGGER.info("Large site {} at {} {}: {} pieces over {} chunks, laid out in {} ms", ctx.registryAccess().registryOrThrow(Registries.STRUCTURE).getKey(structure),
+        LOGGER.debug("Large site {} at {} {}: {} pieces over {} chunks, laid out in {} ms", ctx.registryAccess().registryOrThrow(Registries.STRUCTURE).getKey(structure),
                 center.getX(), center.getZ(), pieces.size(), byChunk.size(), (System.nanoTime() - t0) / 1_000_000);
         return new Layout(center, byChunk);
     }

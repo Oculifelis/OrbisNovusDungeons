@@ -1,8 +1,13 @@
 {
  "values": [
+  "minecraft:cave_spider",
+  "minecraft:drowned",
+  "minecraft:skeleton",
+  "minecraft:slime",
   "minecraft:spider",
   "minecraft:witch",
   "minecraft:zombie",
+  "minecraft:zombie_villager",
   {
    "id": "specialmobs:babyspider",
    "required": false
@@ -152,135 +157,83 @@
    "required": false
   },
   {
-   "id": "specialmobs:dominationwitch",
+   "id": "specialmobs:abyssaldrowned",
    "required": false
   },
   {
-   "id": "specialmobs:shadowswitch",
+   "id": "specialmobs:brutedrowned",
    "required": false
   },
   {
-   "id": "specialmobs:undeadwitch",
+   "id": "specialmobs:fishingdrowned",
    "required": false
   },
   {
-   "id": "specialmobs:windwitch",
+   "id": "specialmobs:frozendrowned",
    "required": false
   },
   {
-   "id": "specialmobs:wildswitch",
+   "id": "specialmobs:hungrydrowned",
    "required": false
   },
   {
-   "id": "specialmobs:icewitch",
+   "id": "specialmobs:knightdrowned",
    "required": false
   },
   {
-   "id": "specialmobs:witch",
+   "id": "specialmobs:plaguedrowned",
    "required": false
   },
   {
-   "id": "irons_spellbooks:cultist",
+   "id": "specialmobs:tropicaldrowned",
    "required": false
   },
   {
-   "id": "irons_spellbooks:necromancer",
+   "id": "specialmobs:pirateskeleton",
    "required": false
   },
   {
-   "id": "irons_spellbooks:pyromancer",
+   "id": "specialmobs:fishingzombie",
    "required": false
   },
   {
-   "id": "irons_spellbooks:cryomancer",
+   "id": "treasures_of_the_dead:golden_skeleton",
    "required": false
   },
   {
-   "id": "irons_spellbooks:apothecarist",
+   "id": "treasures_of_the_dead:shadow_skeleton",
    "required": false
   },
   {
-   "id": "irons_spellbooks:magehunter_vindicator",
+   "id": "treasures_of_the_dead:blooming_skeleton",
    "required": false
   },
   {
-   "id": "thaumaturge:cultist_knight",
+   "id": "cave_stuff:zombieangler",
    "required": false
   },
   {
-   "id": "thaumaturge:cultist_cleric",
+   "id": "dungeonsmobs:sunken_skeleton",
    "required": false
   },
   {
-   "id": "thaumaturgicconcilium:crimson_paladin",
+   "id": "dungeonsmobs:armored_sunken_skeleton",
    "required": false
   },
   {
-   "id": "thaumaturgicconcilium:crimson_archer",
+   "id": "earthmobsmod:lobber_drowned",
    "required": false
   },
   {
-   "id": "thaumaturgicconcilium:crimson_ranger",
+   "id": "earthmobsmod:bouldering_drowned",
    "required": false
   },
   {
-   "id": "ars_nouveau:wilden_hunter",
+   "id": "block_factorys_bosses:crossbow_pirate",
    "required": false
   },
   {
-   "id": "ars_elemental:fire_mage",
-   "required": false
-  },
-  {
-   "id": "ars_elemental:water_mage",
-   "required": false
-  },
-  {
-   "id": "ars_elemental:air_mage",
-   "required": false
-  },
-  {
-   "id": "ars_elemental:earth_mage",
-   "required": false
-  },
-  {
-   "id": "friendsandfoes:illusioner",
-   "required": false
-  },
-  {
-   "id": "conjurer_illager:conjurer",
-   "required": false
-  },
-  {
-   "id": "thaumaturgicconcilium:cultist_archer",
-   "required": false
-  },
-  {
-   "id": "sanguinerevelations:cultist_archer",
-   "required": false
-  },
-  {
-   "id": "crimsonrevelations:cultist_archer",
-   "required": false
-  },
-  {
-   "id": "irons_artifice:illificer",
-   "required": false
-  },
-  {
-   "id": "wind_spellbooks:aeromancer",
-   "required": false
-  },
-  {
-   "id": "illagerinvasion:necromancer",
-   "required": false
-  },
-  {
-   "id": "difficultraids:necromancer_illager",
-   "required": false
-  },
-  {
-   "id": "dungeonsmobs:necromancer",
+   "id": "block_factorys_bosses:pirate_rook",
    "required": false
   },
   {
@@ -384,7 +337,7 @@
    "required": false
   },
   {
-   "id": "arcananaturae:revenant",
+   "id": "magianaturalis:revenant",
    "required": false
   },
   {
@@ -525,6 +478,130 @@
   },
   {
    "id": "threateningly_mobs:skeleton_predator",
+   "required": false
+  },
+  {
+   "id": "specialmobs:dominationwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:shadowswitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:undeadwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:windwitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:wildswitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:icewitch",
+   "required": false
+  },
+  {
+   "id": "specialmobs:witch",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cultist",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:pyromancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:cryomancer",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:apothecarist",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:magehunter_vindicator",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_knight",
+   "required": false
+  },
+  {
+   "id": "thaumaturge:cultist_cleric",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_archer",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_ranger",
+   "required": false
+  },
+  {
+   "id": "ars_nouveau:wilden_hunter",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:fire_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:water_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:air_mage",
+   "required": false
+  },
+  {
+   "id": "ars_elemental:earth_mage",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "conjurer_illager:conjurer",
+   "required": false
+  },
+  {
+   "id": "crimsonrevelations:cultist_archer",
+   "required": false
+  },
+  {
+   "id": "irons_artifice:illificer",
+   "required": false
+  },
+  {
+   "id": "wind_spellbooks:aeromancer",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
+   "required": false
+  },
+  {
+   "id": "difficultraids:necromancer_illager",
+   "required": false
+  },
+  {
+   "id": "dungeonsmobs:necromancer",
    "required": false
   },
   {

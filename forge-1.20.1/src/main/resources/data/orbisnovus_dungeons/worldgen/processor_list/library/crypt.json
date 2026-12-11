@@ -1103,356 +1103,356 @@
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:polished_tuff",
-      "minecraft:polished_tuff_slab": "quark:polished_tuff_slab",
-      "minecraft:polished_tuff_stairs": "quark:polished_tuff_stairs"
+      "minecraft:polished_andesite": "quark:polished_tuff",
+      "minecraft:polished_andesite_slab": "quark:polished_tuff_slab",
+      "minecraft:polished_andesite_stairs": "quark:polished_tuff_stairs"
      },
      "weight": 1.0
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:tuff_bricks",
-      "minecraft:polished_tuff_slab": "quark:tuff_bricks_slab",
-      "minecraft:polished_tuff_stairs": "quark:tuff_bricks_stairs",
-      "minecraft:polished_tuff_wall": "quark:tuff_bricks_wall"
+      "minecraft:polished_andesite": "quark:tuff_bricks",
+      "minecraft:polished_andesite_slab": "quark:tuff_bricks_slab",
+      "minecraft:polished_andesite_stairs": "quark:tuff_bricks_stairs",
+      "minecraft:andesite_wall": "quark:tuff_bricks_wall"
      },
      "weight": 0.823
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:cobblestone_bricks",
-      "minecraft:polished_tuff_slab": "quark:cobblestone_bricks_slab",
-      "minecraft:polished_tuff_stairs": "quark:cobblestone_bricks_stairs",
-      "minecraft:polished_tuff_wall": "quark:cobblestone_bricks_wall"
+      "minecraft:polished_andesite": "quark:cobblestone_bricks",
+      "minecraft:polished_andesite_slab": "quark:cobblestone_bricks_slab",
+      "minecraft:polished_andesite_stairs": "quark:cobblestone_bricks_stairs",
+      "minecraft:andesite_wall": "quark:cobblestone_bricks_wall"
      },
      "weight": 0.814
     },
     {
      "requires": "arsmoriendi",
      "swap": {
-      "minecraft:polished_tuff": "arsmoriendi:tomb_ashlar",
-      "minecraft:polished_tuff_slab": "arsmoriendi:tomb_ashlar_slab",
-      "minecraft:polished_tuff_stairs": "arsmoriendi:tomb_ashlar_stairs",
-      "minecraft:polished_tuff_wall": "arsmoriendi:tomb_ashlar_wall"
+      "minecraft:polished_andesite": "arsmoriendi:tomb_ashlar",
+      "minecraft:polished_andesite_slab": "arsmoriendi:tomb_ashlar_slab",
+      "minecraft:polished_andesite_stairs": "arsmoriendi:tomb_ashlar_stairs",
+      "minecraft:andesite_wall": "arsmoriendi:tomb_ashlar_wall"
      },
      "weight": 0.8
     },
     {
      "requires": "aether_ii",
      "swap": {
-      "minecraft:polished_tuff": "aether_ii:undershale_bricks",
-      "minecraft:polished_tuff_slab": "aether_ii:undershale_brick_slab",
-      "minecraft:polished_tuff_stairs": "aether_ii:undershale_brick_stairs",
-      "minecraft:polished_tuff_wall": "aether_ii:undershale_brick_wall"
+      "minecraft:polished_andesite": "aether_ii:undershale_bricks",
+      "minecraft:polished_andesite_slab": "aether_ii:undershale_brick_slab",
+      "minecraft:polished_andesite_stairs": "aether_ii:undershale_brick_stairs",
+      "minecraft:andesite_wall": "aether_ii:undershale_brick_wall"
      },
      "weight": 0.701
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:polished_shale",
-      "minecraft:polished_tuff_slab": "quark:polished_shale_slab",
-      "minecraft:polished_tuff_stairs": "quark:polished_shale_stairs"
+      "minecraft:polished_andesite": "quark:polished_shale",
+      "minecraft:polished_andesite_slab": "quark:polished_shale_slab",
+      "minecraft:polished_andesite_stairs": "quark:polished_shale_stairs"
      },
      "weight": 0.674
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:shale_bricks",
-      "minecraft:polished_tuff_slab": "quark:shale_bricks_slab",
-      "minecraft:polished_tuff_stairs": "quark:shale_bricks_stairs",
-      "minecraft:polished_tuff_wall": "quark:shale_bricks_wall"
+      "minecraft:polished_andesite": "quark:shale_bricks",
+      "minecraft:polished_andesite_slab": "quark:shale_bricks_slab",
+      "minecraft:polished_andesite_stairs": "quark:shale_bricks_stairs",
+      "minecraft:andesite_wall": "quark:shale_bricks_wall"
      },
      "weight": 0.661
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:small_tuff_bricks",
-      "minecraft:polished_tuff_slab": "create:small_tuff_brick_slab",
-      "minecraft:polished_tuff_stairs": "create:small_tuff_brick_stairs",
-      "minecraft:polished_tuff_wall": "create:small_tuff_brick_wall"
+      "minecraft:polished_andesite": "create:small_tuff_bricks",
+      "minecraft:polished_andesite_slab": "create:small_tuff_brick_slab",
+      "minecraft:polished_andesite_stairs": "create:small_tuff_brick_stairs",
+      "minecraft:andesite_wall": "create:small_tuff_brick_wall"
      },
      "weight": 0.643
     },
     {
      "requires": "arsmoriendi",
      "swap": {
-      "minecraft:polished_tuff": "arsmoriendi:ossuary_bricks",
-      "minecraft:polished_tuff_slab": "arsmoriendi:ossuary_brick_slab",
-      "minecraft:polished_tuff_stairs": "arsmoriendi:ossuary_brick_stairs"
+      "minecraft:polished_andesite": "arsmoriendi:ossuary_bricks",
+      "minecraft:polished_andesite_slab": "arsmoriendi:ossuary_brick_slab",
+      "minecraft:polished_andesite_stairs": "arsmoriendi:ossuary_brick_stairs"
      },
      "weight": 0.603
     },
     {
      "requires": "neovitae",
      "swap": {
-      "minecraft:polished_tuff": "neovitae:dungeon_polished",
-      "minecraft:polished_tuff_slab": "neovitae:dungeon_polished_slab",
-      "minecraft:polished_tuff_stairs": "neovitae:dungeon_polished_stairs",
-      "minecraft:polished_tuff_wall": "neovitae:dungeon_polished_wall"
+      "minecraft:polished_andesite": "neovitae:dungeon_polished",
+      "minecraft:polished_andesite_slab": "neovitae:dungeon_polished_slab",
+      "minecraft:polished_andesite_stairs": "neovitae:dungeon_polished_stairs",
+      "minecraft:andesite_wall": "neovitae:dungeon_polished_wall"
      },
      "weight": 0.573
     },
     {
      "requires": "cinchcraft",
      "swap": {
-      "minecraft:polished_tuff": "cinchcraft:polished_tuff",
-      "minecraft:polished_tuff_slab": "cinchcraft:polished_tuff_slab",
-      "minecraft:polished_tuff_stairs": "cinchcraft:polished_tuff_stairs",
-      "minecraft:polished_tuff_wall": "cinchcraft:polished_tuff_wall"
+      "minecraft:polished_andesite": "cinchcraft:polished_tuff",
+      "minecraft:polished_andesite_slab": "cinchcraft:polished_tuff_slab",
+      "minecraft:polished_andesite_stairs": "cinchcraft:polished_tuff_stairs",
+      "minecraft:andesite_wall": "cinchcraft:polished_tuff_wall"
      },
      "weight": 0.545
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:cut_tuff_bricks",
-      "minecraft:polished_tuff_slab": "create:cut_tuff_brick_slab",
-      "minecraft:polished_tuff_stairs": "create:cut_tuff_brick_stairs",
-      "minecraft:polished_tuff_wall": "create:cut_tuff_brick_wall"
+      "minecraft:polished_andesite": "create:cut_tuff_bricks",
+      "minecraft:polished_andesite_slab": "create:cut_tuff_brick_slab",
+      "minecraft:polished_andesite_stairs": "create:cut_tuff_brick_stairs",
+      "minecraft:andesite_wall": "create:cut_tuff_brick_wall"
      },
      "weight": 0.474
     },
     {
      "requires": "createdeco",
      "swap": {
-      "minecraft:polished_tuff": "createdeco:short_verdant_bricks",
-      "minecraft:polished_tuff_slab": "createdeco:short_verdant_brick_slab",
-      "minecraft:polished_tuff_stairs": "createdeco:short_verdant_brick_stairs",
-      "minecraft:polished_tuff_wall": "createdeco:short_verdant_brick_wall"
+      "minecraft:polished_andesite": "createdeco:short_verdant_bricks",
+      "minecraft:polished_andesite_slab": "createdeco:short_verdant_brick_slab",
+      "minecraft:polished_andesite_stairs": "createdeco:short_verdant_brick_stairs",
+      "minecraft:andesite_wall": "createdeco:short_verdant_brick_wall"
      },
      "weight": 0.47
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:small_stone_bricks",
-      "minecraft:polished_tuff_slab": "dndecor:small_stone_brick_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:small_stone_brick_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:small_stone_brick_wall"
+      "minecraft:polished_andesite": "dndecor:small_stone_bricks",
+      "minecraft:polished_andesite_slab": "dndecor:small_stone_brick_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:small_stone_brick_stairs",
+      "minecraft:andesite_wall": "dndecor:small_stone_brick_wall"
      },
      "weight": 0.468
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:polished_cut_tuff",
-      "minecraft:polished_tuff_slab": "create:polished_cut_tuff_slab",
-      "minecraft:polished_tuff_stairs": "create:polished_cut_tuff_stairs",
-      "minecraft:polished_tuff_wall": "create:polished_cut_tuff_wall"
+      "minecraft:polished_andesite": "create:polished_cut_tuff",
+      "minecraft:polished_andesite_slab": "create:polished_cut_tuff_slab",
+      "minecraft:polished_andesite_stairs": "create:polished_cut_tuff_stairs",
+      "minecraft:andesite_wall": "create:polished_cut_tuff_wall"
      },
      "weight": 0.464
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:andesite_bricks",
-      "minecraft:polished_tuff_slab": "quark:andesite_bricks_slab",
-      "minecraft:polished_tuff_stairs": "quark:andesite_bricks_stairs",
-      "minecraft:polished_tuff_wall": "quark:andesite_bricks_wall"
+      "minecraft:polished_andesite": "quark:andesite_bricks",
+      "minecraft:polished_andesite_slab": "quark:andesite_bricks_slab",
+      "minecraft:polished_andesite_stairs": "quark:andesite_bricks_stairs",
+      "minecraft:andesite_wall": "quark:andesite_bricks_wall"
      },
      "weight": 0.449
     },
     {
      "requires": "rechiseled",
      "swap": {
-      "minecraft:polished_tuff": "rechiseled:stone_rotated_bricks",
-      "minecraft:polished_tuff_slab": "rechiseled:stone_rotated_bricks_slab",
-      "minecraft:polished_tuff_stairs": "rechiseled:stone_rotated_bricks_stairs"
+      "minecraft:polished_andesite": "rechiseled:stone_rotated_bricks",
+      "minecraft:polished_andesite_slab": "rechiseled:stone_rotated_bricks_slab",
+      "minecraft:polished_andesite_stairs": "rechiseled:stone_rotated_bricks_stairs"
      },
      "weight": 0.442
     },
     {
      "requires": "quark",
      "swap": {
-      "minecraft:polished_tuff": "quark:shale",
-      "minecraft:polished_tuff_slab": "quark:shale_slab",
-      "minecraft:polished_tuff_stairs": "quark:shale_stairs",
-      "minecraft:polished_tuff_wall": "quark:shale_wall"
+      "minecraft:polished_andesite": "quark:shale",
+      "minecraft:polished_andesite_slab": "quark:shale_slab",
+      "minecraft:polished_andesite_stairs": "quark:shale_stairs",
+      "minecraft:andesite_wall": "quark:shale_wall"
      },
      "weight": 0.441
     },
     {
      "requires": "createdeco",
      "swap": {
-      "minecraft:polished_tuff": "createdeco:short_blue_bricks",
-      "minecraft:polished_tuff_slab": "createdeco:short_blue_brick_slab",
-      "minecraft:polished_tuff_stairs": "createdeco:short_blue_brick_stairs",
-      "minecraft:polished_tuff_wall": "createdeco:short_blue_brick_wall"
+      "minecraft:polished_andesite": "createdeco:short_blue_bricks",
+      "minecraft:polished_andesite_slab": "createdeco:short_blue_brick_slab",
+      "minecraft:polished_andesite_stairs": "createdeco:short_blue_brick_stairs",
+      "minecraft:andesite_wall": "createdeco:short_blue_brick_wall"
      },
      "weight": 0.424
     },
     {
      "requires": "neovitae",
      "swap": {
-      "minecraft:polished_tuff": "neovitae:dungeon_stone",
-      "minecraft:polished_tuff_slab": "neovitae:dungeon_stone_slab",
-      "minecraft:polished_tuff_stairs": "neovitae:dungeon_stone_stairs",
-      "minecraft:polished_tuff_wall": "neovitae:dungeon_stone_wall"
+      "minecraft:polished_andesite": "neovitae:dungeon_stone",
+      "minecraft:polished_andesite_slab": "neovitae:dungeon_stone_slab",
+      "minecraft:polished_andesite_stairs": "neovitae:dungeon_stone_stairs",
+      "minecraft:andesite_wall": "neovitae:dungeon_stone_wall"
      },
      "weight": 0.378
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:cut_stone_bricks",
-      "minecraft:polished_tuff_slab": "dndecor:cut_stone_brick_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:cut_stone_brick_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:cut_stone_brick_wall"
+      "minecraft:polished_andesite": "dndecor:cut_stone_bricks",
+      "minecraft:polished_andesite_slab": "dndecor:cut_stone_brick_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:cut_stone_brick_stairs",
+      "minecraft:andesite_wall": "dndecor:cut_stone_brick_wall"
      },
      "weight": 0.346
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:polished_cut_stone",
-      "minecraft:polished_tuff_slab": "dndecor:polished_cut_stone_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:polished_cut_stone_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:polished_cut_stone_wall"
+      "minecraft:polished_andesite": "dndecor:polished_cut_stone",
+      "minecraft:polished_andesite_slab": "dndecor:polished_cut_stone_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:polished_cut_stone_stairs",
+      "minecraft:andesite_wall": "dndecor:polished_cut_stone_wall"
      },
      "weight": 0.342
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:small_andesite_bricks",
-      "minecraft:polished_tuff_slab": "create:small_andesite_brick_slab",
-      "minecraft:polished_tuff_stairs": "create:small_andesite_brick_stairs",
-      "minecraft:polished_tuff_wall": "create:small_andesite_brick_wall"
+      "minecraft:polished_andesite": "create:small_andesite_bricks",
+      "minecraft:polished_andesite_slab": "create:small_andesite_brick_slab",
+      "minecraft:polished_andesite_stairs": "create:small_andesite_brick_stairs",
+      "minecraft:andesite_wall": "create:small_andesite_brick_wall"
      },
      "weight": 0.332
     },
     {
      "requires": "aether",
      "swap": {
-      "minecraft:polished_tuff": "aether:holystone_bricks",
-      "minecraft:polished_tuff_slab": "aether:holystone_brick_slab",
-      "minecraft:polished_tuff_stairs": "aether:holystone_brick_stairs",
-      "minecraft:polished_tuff_wall": "aether:holystone_brick_wall"
+      "minecraft:polished_andesite": "aether:holystone_bricks",
+      "minecraft:polished_andesite_slab": "aether:holystone_brick_slab",
+      "minecraft:polished_andesite_stairs": "aether:holystone_brick_stairs",
+      "minecraft:andesite_wall": "aether:holystone_brick_wall"
      },
      "weight": 0.252
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:cut_tuff",
-      "minecraft:polished_tuff_slab": "create:cut_tuff_slab",
-      "minecraft:polished_tuff_stairs": "create:cut_tuff_stairs",
-      "minecraft:polished_tuff_wall": "create:cut_tuff_wall"
+      "minecraft:polished_andesite": "create:cut_tuff",
+      "minecraft:polished_andesite_slab": "create:cut_tuff_slab",
+      "minecraft:polished_andesite_stairs": "create:cut_tuff_stairs",
+      "minecraft:andesite_wall": "create:cut_tuff_wall"
      },
      "weight": 0.242
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:cut_andesite_bricks",
-      "minecraft:polished_tuff_slab": "create:cut_andesite_brick_slab",
-      "minecraft:polished_tuff_stairs": "create:cut_andesite_brick_stairs",
-      "minecraft:polished_tuff_wall": "create:cut_andesite_brick_wall"
+      "minecraft:polished_andesite": "create:cut_andesite_bricks",
+      "minecraft:polished_andesite_slab": "create:cut_andesite_brick_slab",
+      "minecraft:polished_andesite_stairs": "create:cut_andesite_brick_stairs",
+      "minecraft:andesite_wall": "create:cut_andesite_brick_wall"
      },
      "weight": 0.224
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:cut_stone",
-      "minecraft:polished_tuff_slab": "dndecor:cut_stone_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:cut_stone_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:cut_stone_wall"
+      "minecraft:polished_andesite": "dndecor:cut_stone",
+      "minecraft:polished_andesite_slab": "dndecor:cut_stone_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:cut_stone_stairs",
+      "minecraft:andesite_wall": "dndecor:cut_stone_wall"
      },
      "weight": 0.214
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:polished_cut_andesite",
-      "minecraft:polished_tuff_slab": "create:polished_cut_andesite_slab",
-      "minecraft:polished_tuff_stairs": "create:polished_cut_andesite_stairs",
-      "minecraft:polished_tuff_wall": "create:polished_cut_andesite_wall"
+      "minecraft:polished_andesite": "create:polished_cut_andesite",
+      "minecraft:polished_andesite_slab": "create:polished_cut_andesite_slab",
+      "minecraft:polished_andesite_stairs": "create:polished_cut_andesite_stairs",
+      "minecraft:andesite_wall": "create:polished_cut_andesite_wall"
      },
      "weight": 0.211
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:small_weathered_limestone_bricks",
-      "minecraft:polished_tuff_slab": "dndecor:small_weathered_limestone_brick_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:small_weathered_limestone_brick_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:small_weathered_limestone_brick_wall"
+      "minecraft:polished_andesite": "dndecor:small_weathered_limestone_bricks",
+      "minecraft:polished_andesite_slab": "dndecor:small_weathered_limestone_brick_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:small_weathered_limestone_brick_stairs",
+      "minecraft:andesite_wall": "dndecor:small_weathered_limestone_brick_wall"
      },
      "weight": 0.189
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:cut_weathered_limestone_bricks",
-      "minecraft:polished_tuff_slab": "dndecor:cut_weathered_limestone_brick_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:cut_weathered_limestone_brick_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:cut_weathered_limestone_brick_wall"
+      "minecraft:polished_andesite": "dndecor:cut_weathered_limestone_bricks",
+      "minecraft:polished_andesite_slab": "dndecor:cut_weathered_limestone_brick_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:cut_weathered_limestone_brick_stairs",
+      "minecraft:andesite_wall": "dndecor:cut_weathered_limestone_brick_wall"
      },
      "weight": 0.175
     },
     {
      "requires": "createdeco",
      "swap": {
-      "minecraft:polished_tuff": "createdeco:short_pearl_bricks",
-      "minecraft:polished_tuff_slab": "createdeco:short_pearl_brick_slab",
-      "minecraft:polished_tuff_stairs": "createdeco:short_pearl_brick_stairs",
-      "minecraft:polished_tuff_wall": "createdeco:short_pearl_brick_wall"
+      "minecraft:polished_andesite": "createdeco:short_pearl_bricks",
+      "minecraft:polished_andesite_slab": "createdeco:short_pearl_brick_slab",
+      "minecraft:polished_andesite_stairs": "createdeco:short_pearl_brick_stairs",
+      "minecraft:andesite_wall": "createdeco:short_pearl_brick_wall"
      },
      "weight": 0.173
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:polished_cut_weathered_limestone",
-      "minecraft:polished_tuff_slab": "dndecor:polished_cut_weathered_limestone_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:polished_cut_weathered_limestone_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:polished_cut_weathered_limestone_wall"
+      "minecraft:polished_andesite": "dndecor:polished_cut_weathered_limestone",
+      "minecraft:polished_andesite_slab": "dndecor:polished_cut_weathered_limestone_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:polished_cut_weathered_limestone_stairs",
+      "minecraft:andesite_wall": "dndecor:polished_cut_weathered_limestone_wall"
      },
      "weight": 0.17
     },
     {
      "requires": "createdeco",
      "swap": {
-      "minecraft:polished_tuff": "createdeco:tiled_pearl_bricks",
-      "minecraft:polished_tuff_slab": "createdeco:tiled_pearl_brick_slab",
-      "minecraft:polished_tuff_stairs": "createdeco:tiled_pearl_brick_stairs",
-      "minecraft:polished_tuff_wall": "createdeco:tiled_pearl_brick_wall"
+      "minecraft:polished_andesite": "createdeco:tiled_pearl_bricks",
+      "minecraft:polished_andesite_slab": "createdeco:tiled_pearl_brick_slab",
+      "minecraft:polished_andesite_stairs": "createdeco:tiled_pearl_brick_stairs",
+      "minecraft:andesite_wall": "createdeco:tiled_pearl_brick_wall"
      },
      "weight": 0.167
     },
     {
      "requires": "create",
      "swap": {
-      "minecraft:polished_tuff": "create:cut_andesite",
-      "minecraft:polished_tuff_slab": "create:cut_andesite_slab",
-      "minecraft:polished_tuff_stairs": "create:cut_andesite_stairs",
-      "minecraft:polished_tuff_wall": "create:cut_andesite_wall"
+      "minecraft:polished_andesite": "create:cut_andesite",
+      "minecraft:polished_andesite_slab": "create:cut_andesite_slab",
+      "minecraft:polished_andesite_stairs": "create:cut_andesite_stairs",
+      "minecraft:andesite_wall": "create:cut_andesite_wall"
      },
      "weight": 0.147
     },
     {
      "requires": "createdeco",
      "swap": {
-      "minecraft:polished_tuff": "createdeco:cracked_pearl_bricks",
-      "minecraft:polished_tuff_slab": "createdeco:cracked_pearl_brick_slab",
-      "minecraft:polished_tuff_stairs": "createdeco:cracked_pearl_brick_stairs",
-      "minecraft:polished_tuff_wall": "createdeco:cracked_pearl_brick_wall"
+      "minecraft:polished_andesite": "createdeco:cracked_pearl_bricks",
+      "minecraft:polished_andesite_slab": "createdeco:cracked_pearl_brick_slab",
+      "minecraft:polished_andesite_stairs": "createdeco:cracked_pearl_brick_stairs",
+      "minecraft:andesite_wall": "createdeco:cracked_pearl_brick_wall"
      },
      "weight": 0.116
     },
     {
      "requires": "dndecor",
      "swap": {
-      "minecraft:polished_tuff": "dndecor:cut_weathered_limestone",
-      "minecraft:polished_tuff_slab": "dndecor:cut_weathered_limestone_slab",
-      "minecraft:polished_tuff_stairs": "dndecor:cut_weathered_limestone_stairs",
-      "minecraft:polished_tuff_wall": "dndecor:cut_weathered_limestone_wall"
+      "minecraft:polished_andesite": "dndecor:cut_weathered_limestone",
+      "minecraft:polished_andesite_slab": "dndecor:cut_weathered_limestone_slab",
+      "minecraft:polished_andesite_stairs": "dndecor:cut_weathered_limestone_stairs",
+      "minecraft:andesite_wall": "dndecor:cut_weathered_limestone_wall"
      },
      "weight": 0.088
     },

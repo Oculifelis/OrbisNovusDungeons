@@ -1,18 +1,22 @@
 package com.orbisnovus.dungeons;
 
-import java.util.HashSet;
+import java.util.Arrays;
+import java.util.Collections;
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
-import java.util.Set;
+import java.util.WeakHashMap;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.SectionPos;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LiquidBlock;
+import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.levelgen.Heightmap;
@@ -20,6 +24,7 @@ import net.minecraft.world.level.levelgen.structure.BoundingBox;
 import net.minecraft.world.level.levelgen.structure.PoolElementStructurePiece;
 import net.minecraft.world.level.levelgen.structure.Structure;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
+import net.minecraft.world.level.levelgen.structure.pools.StructurePoolElement;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplateManager;
@@ -35,10 +40,11 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemp
  *     but the start) lies open to the sky. Dark caves that cut in stay open. Flooded rooms, cisterns, gardens, forges and lava traps keep their own fluid.</li>
  * <li>{@link #drain}: the same draining and sealing for structures that stand where they are ({@code "drain"} on the
  *     structure): no sinking and no sealing against the sky, only the jigsaw pieces (the shafts, wells and entrances
- *     seal themselves), and only below the ground or sea floor, so lakes, rivers and the sea beside them stay.
+ *     seal themselves), and only below the ground or sea floor, so lakes, rivers and the sea beside them stay; a
+ *     piece wholly under the ground at its middle is drained top to bottom, though a cave or ravine dips below it.
  *     {@code "below"} does this for the dungeon under a castle alone.</li>
  * </ul>
- * Water and lava that a piece's own template places stay in every mode.
+ * Water and lava that a piece's own template places, and blocks it places waterlogged, stay in every mode.
  */
 final class Bury {
     private Bury() {}
@@ -94,22 +100,23 @@ final class Bury {
             BoundingBox b = piece.getBoundingBox();
             if (below && (i == 0 || b.maxY() >= base)) continue;
             if (b.maxX() + 1 < chunkBox.minX() || b.minX() - 1 > chunkBox.maxX() || b.maxZ() + 1 < chunkBox.minZ() || b.minZ() - 1 > chunkBox.maxZ()) continue;
-            boolean keepWater = cover && piece instanceof PoolElementStructurePiece pe && keeps(pe.getElement().toString());
+            boolean keepWater = cover && piece instanceof PoolElementStructurePiece pe && keeps(pe.getElement());
             boolean sky = cover && i > 0;
-            Set<BlockPos> own = null;
             int x0 = Math.max(chunkBox.minX(), b.minX() - 1), x1 = Math.min(chunkBox.maxX(), b.maxX() + 1);
             int z0 = Math.max(chunkBox.minZ(), b.minZ() - 1), z1 = Math.min(chunkBox.maxZ(), b.maxZ() + 1);
+            // a piece under the ground at its middle (clamped into this chunk) drains whole, though a cave dips below it
+            boolean buried = !cover && level.getHeight(Heightmap.Types.OCEAN_FLOOR,
+                    Math.max(x0, Math.min(x1, (b.minX() + b.maxX()) / 2)), Math.max(z0, Math.min(z1, (b.minZ() + b.maxZ()) / 2))) > b.maxY();
             for (int x = x0; x <= x1; x++) {
                 for (int z = z0; z <= z1; z++) {
                     int top = sky ? level.getHeight(Heightmap.Types.WORLD_SURFACE, x, z) : Integer.MAX_VALUE;
-                    int ground = cover ? Integer.MAX_VALUE : level.getHeight(Heightmap.Types.OCEAN_FLOOR, x, z);
+                    int ground = cover || buried ? Integer.MAX_VALUE : level.getHeight(Heightmap.Types.OCEAN_FLOOR, x, z);
                     for (int y = b.minY() - 1; y <= Math.min(b.maxY() + 1, ground - 1); y++) {
                         p.set(x, y, z);
                         BlockState s = level.getBlockState(p);
                         if (b.isInside(p)) {
                             if (keepWater || s.getFluidState().isEmpty()) continue;
-                            if (own == null) own = designed(mgr, piece);
-                            if (!own.contains(p)) drain(level, p, s);
+                            if (!designed(mgr, piece, p, s)) drain(level, p, s);
                             continue;
                         }
                         if (inside(pieces, p) || other.test(p)) continue;   // a huge site's pieces sit in other starts
@@ -125,32 +132,67 @@ final class Bury {
     }
 
     /** rooms whose own water or lava is part of the build: flooded rooms, cisterns, gardens, forges, lava traps */
-    private static boolean keeps(String element) {
-        for (String k : KEEP) if (element.contains(k)) return true;
-        return false;
+    private static boolean keeps(StructurePoolElement element) {
+        return info(element).keeps();
     }
 
     private static final String[] KEEP = {"room_flooded", "room_cistern", "room_garden", "room_forge", "trap_lava"};
 
     private static final Pattern TEMPLATE = Pattern.compile("Left\\[([^\\]]+)\\]");
 
-    /** where the piece's own template places water or lava (puddles, wells, lava lakes): those cells are not drained */
-    private static Set<BlockPos> designed(StructureTemplateManager mgr, StructurePiece piece) {
-        Set<BlockPos> out = new HashSet<>();
-        if (mgr == null || !(piece instanceof PoolElementStructurePiece pe)) return out;
-        Matcher m = TEMPLATE.matcher(pe.getElement().toString());
-        if (!m.find()) return out;
-        ResourceLocation id = ResourceLocation.tryParse(m.group(1));
-        if (id == null) return out;
+    /** an element's template id (null for none) and whether its room keeps its fluid, read once per element */
+    private record ElementInfo(ResourceLocation id, boolean keeps) {
+    }
+
+    private static final Map<StructurePoolElement, ElementInfo> ELEMENTS = Collections.synchronizedMap(new WeakHashMap<>());
+    /** per template: the sorted packed positions (relative to the piece, per rotation and block, null for water and
+     *  lava) where the template places that fluid or that block waterlogged */
+    private static final Map<StructureTemplate, Map<Object, long[]>> SHAPES = Collections.synchronizedMap(new WeakHashMap<>());
+
+    private static ElementInfo info(StructurePoolElement element) {
+        ElementInfo e = ELEMENTS.get(element);
+        if (e != null) return e;
+        String text = element.toString();
+        Matcher m = TEMPLATE.matcher(text);
+        boolean keep = false;
+        for (String k : KEEP) keep |= text.contains(k);
+        e = new ElementInfo(m.find() ? ResourceLocation.tryParse(m.group(1)) : null, keep);
+        ELEMENTS.put(element, e);
+        return e;
+    }
+
+    /** whether the piece's own template places this fluid (puddles, wells, lava lakes) or this block waterlogged */
+    private static boolean designed(StructureTemplateManager mgr, StructurePiece piece, BlockPos p, BlockState s) {
+        if (mgr == null || !(piece instanceof PoolElementStructurePiece pe)) return false;
+        ResourceLocation id = info(pe.getElement()).id();
+        if (id == null) return false;
         Optional<StructureTemplate> t = mgr.get(id);
-        if (t.isEmpty()) return out;
-        StructurePlaceSettings settings = new StructurePlaceSettings().setRotation(pe.getRotation());
-        for (Block fluid : new Block[]{Blocks.WATER, Blocks.LAVA}) {
-            for (StructureTemplate.StructureBlockInfo info : t.get().filterBlocks(pe.getPosition(), settings, fluid, true)) {
-                out.add(info.pos().immutable());
+        if (t.isEmpty()) return false;
+        boolean fluid = s.getBlock() instanceof LiquidBlock;
+        Rotation rot = pe.getRotation();
+        Object key = fluid ? rot : List.of(rot, s.getBlock());
+        Map<Object, long[]> shapes;
+        synchronized (SHAPES) {
+            shapes = SHAPES.computeIfAbsent(t.get(), k -> new java.util.concurrent.ConcurrentHashMap<>());
+        }
+        long[] cells = shapes.computeIfAbsent(key, k -> cells(t.get(), rot, fluid ? null : s.getBlock()));
+        return Arrays.binarySearch(cells, p.subtract(pe.getPosition()).asLong()) >= 0;
+    }
+
+    private static long[] cells(StructureTemplate t, Rotation rot, Block block) {
+        StructurePlaceSettings settings = new StructurePlaceSettings().setRotation(rot);
+        java.util.ArrayList<Long> out = new java.util.ArrayList<>();
+        for (Block b : block == null ? new Block[]{Blocks.WATER, Blocks.LAVA} : new Block[]{block}) {
+            for (StructureTemplate.StructureBlockInfo info : t.filterBlocks(BlockPos.ZERO, settings, b, true)) {
+                if (block == null || info.state().hasProperty(BlockStateProperties.WATERLOGGED)
+                        && info.state().getValue(BlockStateProperties.WATERLOGGED)) {
+                    out.add(info.pos().asLong());
+                }
             }
         }
-        return out;
+        long[] a = out.stream().mapToLong(Long::longValue).toArray();
+        Arrays.sort(a);
+        return a;
     }
 
     private static void drain(WorldGenLevel level, BlockPos p, BlockState s) {
@@ -175,7 +217,9 @@ final class Bury {
         BlockPos.MutableBlockPos q = new BlockPos.MutableBlockPos();
         for (Direction d : Direction.values()) {
             q.setWithOffset(p, d);
-            if (chunkBox.isInside(q) && !level.getBlockState(q).getFluidState().isEmpty()) return true;
+            // across a chunk border too, where the neighbour is readable, so a border lake or aquifer is sealed out
+            if ((chunkBox.isInside(q) || level.hasChunk(SectionPos.blockToSectionCoord(q.getX()), SectionPos.blockToSectionCoord(q.getZ())))
+                    && !level.getBlockState(q).getFluidState().isEmpty()) return true;
         }
         return false;
     }

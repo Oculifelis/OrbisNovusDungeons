@@ -9,6 +9,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.StructureManager;
 import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LadderBlock;
 import net.minecraft.world.level.block.state.BlockState;
@@ -161,7 +162,7 @@ public class MegaPiece extends StructurePiece implements LargeSites.Anchored {
                 }
                 if (across == 0 && Math.floorMod(alongX ? x : z, 9) == 0) {
                     // a lantern hung from the roof now and then, down the middle
-                    set(level, p.set(x, y + 4, z), Blocks.LANTERN.defaultBlockState()
+                    set(level, p.set(x, y + 4, z), lantern().defaultBlockState()
                             .setValue(net.minecraft.world.level.block.LanternBlock.HANGING, true));
                 }
             }
@@ -189,10 +190,10 @@ public class MegaPiece extends StructurePiece implements LargeSites.Anchored {
                 Direction up = null;
                 if (y > floorAt(levels, c - 1)) up = alongX ? Direction.EAST : Direction.SOUTH;
                 else if (y > floorAt(levels, c + 1)) up = alongX ? Direction.WEST : Direction.NORTH;
-                if (up != null) set(level, p.set(x, y, z), Blocks.STONE_BRICK_STAIRS.defaultBlockState()
+                if (up != null) set(level, p.set(x, y, z), stairs()
                         .setValue(net.minecraft.world.level.block.StairBlock.FACING, up));
                 if (across == 0 && Math.floorMod(c, 9) == 0) {
-                    set(level, p.set(x, y + 4, z), Blocks.LANTERN.defaultBlockState()
+                    set(level, p.set(x, y + 4, z), lantern().defaultBlockState()
                             .setValue(net.minecraft.world.level.block.LanternBlock.HANGING, true));
                 }
             }
@@ -250,8 +251,8 @@ public class MegaPiece extends StructurePiece implements LargeSites.Anchored {
         if (!chunkBB.isInside(new BlockPos(cx, b.minY(), cz))) return;
         BlockState ladder = Blocks.LADDER.defaultBlockState().setValue(LadderBlock.FACING, Direction.SOUTH);
         for (int y = b.minY() + 1; y <= b.maxY(); y++) {
-            BlockState north = level.getBlockState(p.set(cx, y, cz - 1));
-            if (y < shellTop && !north.isFaceSturdy(level, p, Direction.SOUTH)) set(level, p, wall);   // a pillar to hold it
+            if (y < shellTop && chunkBB.isInside(p.set(cx, y, cz - 1))   // the pillar's chunk builds it
+                    && !level.getBlockState(p).isFaceSturdy(level, p, Direction.SOUTH)) set(level, p, wall);   // a pillar to hold it
             boolean wet = y >= b.maxY() - 1;
             set(level, p.set(cx, y, cz), ladder.setValue(LadderBlock.WATERLOGGED, wet));
         }
@@ -269,7 +270,12 @@ public class MegaPiece extends StructurePiece implements LargeSites.Anchored {
         int solid = 0;
         for (int l = -1; l <= 1; l++) {
             for (int dy = 0; dy <= 2; dy++) {
-                BlockState s = level.getBlockState(p.set(cx + ax * l + out.getStepX(), y + dy, cz + az * l + out.getStepZ()));
+                p.set(cx + ax * l + out.getStepX(), y + dy, cz + az * l + out.getStepZ());
+                if (!chunkBB.isInside(p) && !level.hasChunk(p.getX() >> 4, p.getZ() >> 4)) {
+                    solid++;   // a chunk this one can't read: taken as ground, so the opening is walled up
+                    continue;
+                }
+                BlockState s = level.getBlockState(p);
                 if (s.isSolid() && s.getFluidState().isEmpty()) solid++;
             }
         }
@@ -312,6 +318,29 @@ public class MegaPiece extends StructurePiece implements LargeSites.Anchored {
         return s.is(net.minecraft.tags.BlockTags.BASE_STONE_OVERWORLD) || s.is(net.minecraft.tags.BlockTags.BASE_STONE_NETHER)
                 || s.is(net.minecraft.tags.BlockTags.DIRT) || s.is(net.minecraft.tags.BlockTags.SAND) || s.is(Blocks.GRAVEL)
                 || BuiltInRegistries.BLOCK.getKey(s.getBlock()).getPath().endsWith("_ore");
+    }
+
+    /** the stair of the floor block (stone_bricks: stone_brick_stairs, tiles: tile_stairs), else stone brick stairs */
+    private BlockState stairs() {
+        var key = BuiltInRegistries.BLOCK.getKey(floor.getBlock());
+        String path = key.getPath();
+        for (String stem : new String[]{path, path.endsWith("s") ? path.substring(0, path.length() - 1) : path,
+                path.replace("_block", "")}) {
+            var b = BuiltInRegistries.BLOCK.getOptional(Identifier.fromNamespaceAndPath(key.getNamespace(), stem + "_stairs"));
+            if (b.isPresent() && b.get().defaultBlockState().hasProperty(net.minecraft.world.level.block.StairBlock.FACING)) {
+                return b.get().defaultBlockState();
+            }
+        }
+        return Blocks.STONE_BRICK_STAIRS.defaultBlockState();
+    }
+
+    /** a soul lantern in nether stone (blackstone, basalt, nether bricks, soul blocks), else a lantern */
+    private Block lantern() {
+        String w = BuiltInRegistries.BLOCK.getKey(wall.getBlock()).getPath();
+        for (String k : new String[]{"blackstone", "basalt", "nether", "soul", "crimson", "warped"}) {
+            if (w.contains(k)) return Blocks.SOUL_LANTERN;
+        }
+        return Blocks.LANTERN;
     }
 
     private boolean isLanding(int y) {

@@ -3,6 +3,6 @@
   "minVersion": "0.8",
   "package": "com.orbisnovus.dungeons.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": ["StructureCheckMixin"],
+  "mixins": ["IOWorkerAccess", "RegionFileStorageAccess", "StructureCheckMixin"],
   "injectors": {"defaultRequire": 1}
 }

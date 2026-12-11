@@ -1,7 +1,8 @@
 package com.orbisnovus.dungeons;
 
 import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
+import java.util.Collections;
+import java.util.WeakHashMap;
 import java.util.function.Predicate;
 import net.minecraft.core.Holder;
 import net.minecraft.core.QuartPos;
@@ -34,7 +35,8 @@ import net.minecraft.world.level.levelgen.structure.pools.StructureTemplatePool;
  * structure searches (/locate) stay quick.
  */
 public final class SiteCheck {
-    private static final Map<StructureTemplatePool, Integer> FOOTPRINT = new ConcurrentHashMap<>();
+    // weak keys: a closed world's pools (and the templates they hold) are let go
+    private static final Map<StructureTemplatePool, Integer> FOOTPRINT = Collections.synchronizedMap(new WeakHashMap<>());
     private static final int[] ORDER = {4, 0, 8, 2, 6, 1, 7, 3, 5};   // middle, corners, edge middles
 
     private SiteCheck() {
@@ -51,18 +53,24 @@ public final class SiteCheck {
 
     /** The widest footprint (x or z) of any start piece the pool can draw, at least 8. */
     public static int footprint(Structure.GenerationContext c, StructureTemplatePool pool) {
-        return FOOTPRINT.computeIfAbsent(pool, p -> {
-            int w = 8;
-            for (StructurePoolElement e : p.getShuffledTemplates(RandomSource.create(0))) {
-                try {
-                    var s = e.getSize(c.structureTemplateManager(), Rotation.NONE);
-                    w = Math.max(w, Math.max(s.getX(), s.getZ()));
-                } catch (RuntimeException ignored) {
-                    // an element with no template (empty, feature): no footprint of its own
-                }
+        Integer known = FOOTPRINT.get(pool);
+        if (known != null) return known;
+        int w = 8;
+        for (StructurePoolElement e : pool.getShuffledTemplates(RandomSource.create(0))) {
+            try {
+                var s = e.getSize(c.structureTemplateManager(), Rotation.NONE);
+                w = Math.max(w, Math.max(s.getX(), s.getZ()));
+            } catch (RuntimeException ignored) {
+                // an element with no template (empty, feature): no footprint of its own
             }
-            return w;
-        });
+        }
+        FOOTPRINT.put(pool, w);
+        return w;
+    }
+
+    /** Forgets every footprint, when a server stops. */
+    static void clear() {
+        FOOTPRINT.clear();
     }
 
     /** True when the ground round (cx, cz), half-width h, suits a surface structure. */

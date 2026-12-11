@@ -1,7 +1,7 @@
 {
  "values": [
   "minecraft:vindicator",
-  "minecraft:zombie",
+  "minecraft:witch",
   {
    "id": "specialmobs:giantspider",
    "required": false
@@ -20,6 +20,18 @@
   },
   {
    "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap_sapper",
+   "required": false
+  },
+  {
+   "id": "mocreatures:caveogre",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
    "required": false
   },
   {
@@ -79,11 +91,27 @@
    "required": false
   },
   {
-   "id": "mocreatures:caveogre",
+   "id": "graveyard:revenant",
    "required": false
   },
   {
-   "id": "graveyard:revenant",
+   "id": "irons_spellbooks:archevoker",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
    "required": false
   },
   {

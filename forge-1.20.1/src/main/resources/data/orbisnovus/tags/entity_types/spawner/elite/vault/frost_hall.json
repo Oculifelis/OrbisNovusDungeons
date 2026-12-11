@@ -1,7 +1,39 @@
 {
  "values": [
   "minecraft:vindicator",
-  "minecraft:skeleton",
+  "minecraft:stray",
+  {
+   "id": "specialmobs:giantspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:motherspider",
+   "required": false
+  },
+  {
+   "id": "specialmobs:mothercavespider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:king_spider",
+   "required": false
+  },
+  {
+   "id": "born_in_chaos_v1:mother_spider",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap_sapper",
+   "required": false
+  },
+  {
+   "id": "mocreatures:caveogre",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
+   "required": false
+  },
   {
    "id": "specialmobs:giantzombie",
    "required": false
@@ -59,10 +91,6 @@
    "required": false
   },
   {
-   "id": "mocreatures:caveogre",
-   "required": false
-  },
-  {
    "id": "graveyard:revenant",
    "required": false
   },
@@ -84,6 +112,26 @@
   },
   {
    "id": "specialmobs:giantdrowned",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:archevoker",
+   "required": false
+  },
+  {
+   "id": "irons_spellbooks:necromancer",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:illusioner",
+   "required": false
+  },
+  {
+   "id": "thaumicconcilium:crimson_paladin",
+   "required": false
+  },
+  {
+   "id": "illagerinvasion:necromancer",
    "required": false
   }
  ]

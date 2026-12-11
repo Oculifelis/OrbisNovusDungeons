@@ -47,9 +47,21 @@ public class OrbisNovusDungeons {
         PIECES.register(modBus);
         PROCESSORS.register(modBus);
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, DungeonsConfig.SPEC);
+        modBus.addListener((net.minecraftforge.fml.event.config.ModConfigEvent.Reloading e) -> DungeonsConfig.reloaded());
         MinecraftForge.EVENT_BUS.addListener(VillageAdditions::onServerAboutToStart);
         MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.HIGHEST, SpawnerLimits::onFinalizeSpawn);
         MinecraftForge.EVENT_BUS.addListener(SpawnerLimits::onServerStarted);
+        SpawnerLimits.hookChampions(MinecraftForge.EVENT_BUS);
+        // optional spawner mob weights, from data/<namespace>/spawner_weights/
+        MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.AddReloadListenerEvent e) -> e.addListener(SpawnerWeights.INSTANCE));
         MinecraftForge.EVENT_BUS.addListener(ArenaBell::onRing);
+        MinecraftForge.EVENT_BUS.addListener(ArenaBell::onDeath);
+        MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.server.ServerStoppedEvent e) -> {
+            LargeSites.clear();
+            SiteCheck.clear();
+        });
+        MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.level.LevelEvent.Unload e) -> {
+            if (!e.getLevel().isClientSide()) LargeSites.clear();
+        });
     }
 }

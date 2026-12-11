@@ -60,12 +60,21 @@ public final class DungeonsConfig {
                         "Applies to every spawner_mobs setting, in new chunks only.")
                 .defineInRange("spawner_max_health", 40, 0, 1024);
         SPAWNER_MAX_DAMAGE = b.comment("Highest attack damage a structure spawner mob may have. Stronger mobs are not picked. 0 turns the limit off.",
-                        "A zombie deals 3, a vindicator 5. Applies to every spawner_mobs setting, in new chunks only.")
+                        "A zombie deals 3, a vindicator 5. Applies to every spawner_mobs setting, in new chunks only.",
+                        "A spawner whose mob is a boss, a mini-boss or over these limits is taken out, and the log names the mob, why and where.",
+                        "With \"fixed\" that includes mobs another mod (such as Just Enough Structures) puts in a spawner.")
                 .defineInRange("spawner_max_damage", 10.0, 0.0, 1024.0);
         SPEC = b.build();
     }
 
     private DungeonsConfig() {
+    }
+
+    /** bumped when the config file is reloaded, so cached reads (block swap sets) are worked out again */
+    static volatile int generation;
+
+    static void reloaded() {
+        generation++;
     }
 
     static String villageHouses() {

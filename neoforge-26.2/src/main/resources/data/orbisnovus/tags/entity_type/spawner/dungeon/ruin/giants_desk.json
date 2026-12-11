@@ -1,6 +1,9 @@
 {
  "values": [
   "minecraft:cave_spider",
+  "minecraft:silverfish",
+  "minecraft:skeleton",
+  "minecraft:slime",
   "minecraft:spider",
   "minecraft:zombie",
   {
@@ -152,6 +155,102 @@
    "required": false
   },
   {
+   "id": "specialmobs:toughsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:blindingsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:firesilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:poisonsilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:puffersilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:albinosilverfish",
+   "required": false
+  },
+  {
+   "id": "specialmobs:silverfish",
+   "required": false
+  },
+  {
+   "id": "twilightforest:redcap",
+   "required": false
+  },
+  {
+   "id": "twilightforest:kobold",
+   "required": false
+  },
+  {
+   "id": "rottencreatures:undead_miner",
+   "required": false
+  },
+  {
+   "id": "ancient_elements:undead_miner",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:cave_zombie",
+   "required": false
+  },
+  {
+   "id": "zombie_variants:dripstone_zombie",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_skeleton",
+   "required": false
+  },
+  {
+   "id": "kobolds:kobold_zombie",
+   "required": false
+  },
+  {
+   "id": "enemyexpansion:goblin",
+   "required": false
+  },
+  {
+   "id": "zeldamod:bokoblin",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_warrior",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_archer",
+   "required": false
+  },
+  {
+   "id": "confluence:goblin_peon",
+   "required": false
+  },
+  {
+   "id": "fangs_n_claws:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:goblin",
+   "required": false
+  },
+  {
+   "id": "primitivemobs:skeleton_warrior",
+   "required": false
+  },
+  {
+   "id": "mocreatures:rat",
+   "required": false
+  },
+  {
    "id": "specialmobs:brutezombie",
    "required": false
   },
@@ -252,7 +351,7 @@
    "required": false
   },
   {
-   "id": "arcananaturae:revenant",
+   "id": "magianaturalis:revenant",
    "required": false
   },
   {

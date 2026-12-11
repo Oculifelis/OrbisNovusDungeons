@@ -1,0 +1,47 @@
+{
+ "parent": "orbisnovus_dungeons:dungeons/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:spyglass"
+  },
+  "title": {
+   "text": "A Wonder of the World"
+  },
+  "description": {
+   "text": "Discover one of the wonders"
+  },
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "wonder": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "type": "minecraft:entity_properties",
+     "entity": "this",
+     "predicate": {
+      "minecraft:location": {
+       "structures": [
+        "orbisnovus_wonders:bottled_ship",
+        "orbisnovus_wonders:clockwork_labyrinth",
+        "orbisnovus_wonders:giants_desk",
+        "orbisnovus_wonders:hall_of_echoes",
+        "orbisnovus_wonders:inverted_spire",
+        "orbisnovus_wonders:living_barrow",
+        "orbisnovus_wonders:upside_down_village"
+       ]
+      }
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "wonder"
+  ]
+ ]
+}

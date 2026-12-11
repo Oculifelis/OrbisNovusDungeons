@@ -383,7 +383,7 @@ public class VariantStructure extends Structure {
         List<StructurePiece> all = new ArrayList<>(top);
         all.addAll(under);
         all.add(MegaPiece.well(mark.getX(), mark.getZ(), floorY, mark.getY() + 1, castleMin, b.wall(), b.floor()));
-        LOGGER.info("Below {} at {} {}: {} pieces", b.startPool().unwrapKey().map(k -> k.identifier().toString()).orElse("?"),
+        LOGGER.debug("Below {} at {} {}: {} pieces", b.startPool().unwrapKey().map(k -> k.identifier().toString()).orElse("?"),
                 mark.getX(), mark.getZ(), under.size());
         return new GenerationStub(stub.position(), pb -> all.forEach(pb::addPiece));
     }
@@ -611,6 +611,8 @@ public class VariantStructure extends Structure {
                     continue;
                 }
                 int surf = Heights.placed(level, Heightmap.Types.OCEAN_FLOOR_WG, x, z) - 1;
+                // a tree's trunk or leaves are no ground: the apron reads the ground under them
+                while (surf > minY && isTree(level.getBlockState(p.set(x, surf, z)))) surf--;
                 BlockState top = level.getBlockState(p.set(x, surf, z));
                 BlockState fill = top.is(BlockTags.DIRT) ? Blocks.DIRT.defaultBlockState()
                         : top.is(BlockTags.SAND) || top.is(BlockTags.TERRACOTTA) || top.is(BlockTags.BASE_STONE_OVERWORLD) ? top
@@ -649,5 +651,9 @@ public class VariantStructure extends Structure {
     @Override
     public StructureType<?> type() {
         return OrbisNovusDungeons.VARIANTS.get();
+    }
+
+    private static boolean isTree(BlockState s) {
+        return s.is(BlockTags.LOGS) || s.is(BlockTags.LEAVES);
     }
 }

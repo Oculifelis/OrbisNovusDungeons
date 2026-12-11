@@ -1,0 +1,636 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:mossy_stone_bricks"
+  },
+  "title": {
+   "text": "Orbis Novus Dungeons"
+  },
+  "description": {
+   "text": "Discover a dungeon"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false,
+  "background": "minecraft:textures/block/mossy_stone_bricks.png"
+ },
+ "criteria": {
+  "amethyst_grotto": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:amethyst_grotto"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "arcane_vault": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:arcane_vault"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "badlands_tomb": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:badlands_tomb"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "basalt_bastion": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:basalt_bastion"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "calcite_cloister": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:calcite_cloister"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "copper_works": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:copper_works"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "crypt": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:crypt"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "deep_mine": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:deep_mine"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "desert_tomb": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:desert_tomb"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "dwarven_forge": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:dwarven_forge"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "flooded_cistern": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:flooded_cistern"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "frost_hall": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:frost_hall"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "frozen_depths": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:frozen_depths"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "frozen_tomb": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:frozen_tomb"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "infernal_keep": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:infernal_keep"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "mud_ziggurat": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:mud_ziggurat"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "old_vanilla": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:old_vanilla"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "overgrown": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:overgrown"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "rootdeep": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:rootdeep"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "sand_deeps": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:sand_deeps"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "sculk_sanctum": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:sculk_sanctum"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "soul_crypt": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:soul_crypt"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "spider_den": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:spider_den"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "sunken_ruin": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:sunken_ruin"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "the_abyss": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:the_abyss"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "the_descent": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:the_descent"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "tuff_barrow": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:tuff_barrow"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "witch_hollow": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:witch_hollow"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "witch_warren": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_dungeons:witch_warren"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "bottled_ship": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:bottled_ship"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "clockwork_labyrinth": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:clockwork_labyrinth"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "giants_desk": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:giants_desk"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "hall_of_echoes": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:hall_of_echoes"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "inverted_spire": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:inverted_spire"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "living_barrow": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:living_barrow"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "upside_down_village": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_wonders:upside_down_village"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "amethyst_grotto",
+   "arcane_vault",
+   "badlands_tomb",
+   "basalt_bastion",
+   "calcite_cloister",
+   "copper_works",
+   "crypt",
+   "deep_mine",
+   "desert_tomb",
+   "dwarven_forge",
+   "flooded_cistern",
+   "frost_hall",
+   "frozen_depths",
+   "frozen_tomb",
+   "infernal_keep",
+   "mud_ziggurat",
+   "old_vanilla",
+   "overgrown",
+   "rootdeep",
+   "sand_deeps",
+   "sculk_sanctum",
+   "soul_crypt",
+   "spider_den",
+   "sunken_ruin",
+   "the_abyss",
+   "the_descent",
+   "tuff_barrow",
+   "witch_hollow",
+   "witch_warren",
+   "bottled_ship",
+   "clockwork_labyrinth",
+   "giants_desk",
+   "hall_of_echoes",
+   "inverted_spire",
+   "living_barrow",
+   "upside_down_village"
+  ]
+ ]
+}

@@ -6,6 +6,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.List;
 import java.util.Optional;
+import net.minecraft.core.QuartPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.levelgen.FlatLevelSource;
@@ -64,6 +65,7 @@ final class TrialChamberSites {
             for (int x = minX; x <= maxX; x++) {
                 for (int z = minZ; z <= maxZ; z++) {
                     var chunk = spread.getPotentialStructureChunk(ctx.seed(), x * spacing, z * spacing);
+                    if (!maybeBiome(ctx, trial, chunk)) continue;   // the cheap biome look before laying out a whole chamber
                     var at = new GenerationContext(ctx.registryAccess(), ctx.chunkGenerator(), ctx.biomeSource(),
                             ctx.climateSampler(), ctx.randomState(), ctx.structureTemplateManager(), ctx.seed(), chunk, ctx.heightAccessor(),
                             trial.biomes()::contains);
@@ -79,6 +81,16 @@ final class TrialChamberSites {
             }
         }
         return Optional.of(new GenerationStub(stub.position(), builder -> pieces.forEach(builder::addPiece)));
+    }
+
+    /** whether the chamber's biomes are anywhere down its start column (-40 to -20, its start heights) */
+    private static boolean maybeBiome(GenerationContext ctx, JigsawStructure trial, net.minecraft.world.level.ChunkPos chunk) {
+        int qx = QuartPos.fromBlock(chunk.getMiddleBlockX()), qz = QuartPos.fromBlock(chunk.getMiddleBlockZ());
+        var biomes = ctx.biomeSource().createResolver(ctx.climateSampler());
+        for (int y = -40; y <= -20; y += 4) {
+            if (trial.biomes().contains(biomes.getNoiseBiome(qx, QuartPos.fromBlock(y), qz))) return true;
+        }
+        return false;
     }
 
     private TrialChamberSites() {}

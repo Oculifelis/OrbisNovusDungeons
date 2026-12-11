@@ -98,6 +98,8 @@ public class CitadelPiece extends TemplateStructurePiece {
                     }
                     continue;
                 }
+                // a tree's trunk or leaves are no ground: the apron reads the ground under them
+                while (surf > minY && isTree(level.getBlockState(p.set(x, surf, z)))) surf--;
                 BlockState topState = level.getBlockState(p.set(x, surf, z));
                 BlockState under = topState.is(BlockTags.DIRT) ? Blocks.DIRT.defaultBlockState()
                         : topState.is(BlockTags.SAND) || topState.is(BlockTags.TERRACOTTA) || topState.is(BlockTags.BASE_STONE_OVERWORLD) ? topState
@@ -125,5 +127,9 @@ public class CitadelPiece extends TemplateStructurePiece {
 
     private static boolean open(BlockState s) {
         return s.isAir() || s.canBeReplaced() || !s.getFluidState().isEmpty();
+    }
+
+    private static boolean isTree(BlockState s) {
+        return s.is(BlockTags.LOGS) || s.is(BlockTags.LEAVES);
     }
 }

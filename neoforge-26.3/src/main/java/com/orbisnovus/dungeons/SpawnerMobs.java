@@ -25,9 +25,13 @@ import org.jspecify.annotations.Nullable;
 
 /**
  * {@code orbisnovus_dungeons:spawner_mobs}: picks each spawner's mob from entity type tags, so packs can change them
- * with data. A template's spawner lists its tags in {@code wf_mobs}, most specific first (structure, family, type:
- * {@code orbisnovus:spawner/dungeon/tomb/crypt}, {@code .../dungeon/tomb}, {@code .../dungeon}); the first tag that
- * exists is used, a mob picked from it per spawner. A tag that exists but is empty takes the spawner out. No tag at
+ * with data. A template's spawner lists its tags in {@code wf_mobs}, most specific first: the room
+ * ({@code orbisnovus:spawner/room/crypt/room_ambush_0}), the guard room's elite tags where it has them, the theme
+ * ({@code orbisnovus:spawner/theme/dungeon/tomb}), then structure, family and type
+ * ({@code orbisnovus:spawner/dungeon/tomb/crypt}, {@code .../dungeon/tomb}, {@code .../dungeon}). The room and theme
+ * tags have no file in the mod, so they are skipped until a pack adds them; an empty room or theme tag is skipped
+ * too. The first other tag that exists is used, a mob picked from it per spawner, weighted by
+ * {@link SpawnerWeights}. A structure, family or type tag that exists but is empty takes the spawner out. No tag at
  * all keeps the mob the template has.
  *
  * <p>Config {@code spawner_mobs}: "regular" (the default) picks only a tag's minecraft: mobs, except in guard rooms
@@ -58,9 +62,15 @@ public class SpawnerMobs implements StructureProcessor {
                 if (id == null) continue;
                 Optional<HolderSet.Named<EntityType<?>>> set = BuiltInRegistries.ENTITY_TYPE.get(TagKey.create(Registries.ENTITY_TYPE, id));
                 if (set.isEmpty()) continue;
-                boolean guard = id.getPath().startsWith("spawner/elite/") && DungeonsConfig.guardRoomElites();
+                boolean optional = id.getPath().startsWith("spawner/room/") || id.getPath().startsWith("spawner/theme/");
+                if (set.get().size() == 0) {
+                    if (optional) continue;
+                    return new StructureTemplate.StructureBlockInfo(current.pos(), Blocks.AIR.defaultBlockState(), null);
+                }
+                boolean guard = (id.getPath().startsWith("spawner/elite/")
+                        || (id.getPath().startsWith("spawner/room/") && current.nbt().getBooleanOr("wf_elite", false)))
+                        && DungeonsConfig.guardRoomElites();
                 boolean vanillaOnly = "vanilla".equals(mode) || ("regular".equals(mode) && !guard);
-                if (set.get().size() == 0) return new StructureTemplate.StructureBlockInfo(current.pos(), Blocks.AIR.defaultBlockState(), null);
                 List<Holder<EntityType<?>>> pool = new ArrayList<>();
                 for (Holder<EntityType<?>> h : set.get()) {
                     if ((!vanillaOnly || "minecraft".equals(BuiltInRegistries.ENTITY_TYPE.getKey(h.value()).getNamespace()))
@@ -68,9 +78,16 @@ public class SpawnerMobs implements StructureProcessor {
                         pool.add(h);
                     }
                 }
-                if (pool.isEmpty()) break;            // vanilla only and a tag of mod mobs only, or all over the limits: the template's own mob
+                if (pool.isEmpty()) {
+                    if (optional) continue;
+                    break;                            // vanilla only and a tag of mod mobs only, or all over the limits: the template's own mob
+                }
                 RandomSource r = settings.getRandom(current.pos());
-                Holder<EntityType<?>> mob = pool.get(r.nextInt(pool.size()));
+                Holder<EntityType<?>> mob = pick(pool, id, r);
+                if (mob == null) {
+                    if (optional) continue;
+                    break;                            // every mob weighed 0
+                }
                 CompoundTag nbt = current.nbt().copy();
                 CompoundTag entity = new CompoundTag();
                 entity.putString("id", BuiltInRegistries.ENTITY_TYPE.getKey(mob.value()).toString());
@@ -94,9 +111,27 @@ public class SpawnerMobs implements StructureProcessor {
         // a guard room's own mob may go over the limits too, except in fixed mode, where the limits stay as they were
         boolean guardRoom = !"fixed".equals(mode) && nbt.getBooleanOr("wf_elite", false) && DungeonsConfig.guardRoomElites();
         if (own != null && !SpawnerLimits.allowed(own, guardRoom)) {
+            SpawnerLimits.logRemoved(own, guardRoom, current.pos());
             return new StructureTemplate.StructureBlockInfo(current.pos(), Blocks.AIR.defaultBlockState(), null);
         }
         return "fixed".equals(mode) ? current : markTemplateSpawner(current);
+    }
+
+    /** a mob from the pool, weighted by the tag's weights file; every mob weighs 1 without one, null if all weigh 0 */
+    private static @Nullable Holder<EntityType<?>> pick(List<Holder<EntityType<?>>> pool, Identifier tag, RandomSource r) {
+        int[] w = new int[pool.size()];
+        int total = 0;
+        for (int i = 0; i < w.length; i++) {
+            w[i] = SpawnerWeights.weight(tag, BuiltInRegistries.ENTITY_TYPE.getKey(pool.get(i).value()));
+            total += w[i];
+        }
+        if (total <= 0) return null;
+        int n = r.nextInt(total);
+        for (int i = 0; i < w.length; i++) {
+            n -= w[i];
+            if (n < 0) return pool.get(i);
+        }
+        return pool.get(w.length - 1);
     }
 
     // JES tracks any per-block processor NBT change as a mob replacement. In fixed mode the

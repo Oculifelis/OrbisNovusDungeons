@@ -1,0 +1,75 @@
+{
+ "parent": "orbisnovus_dungeons:dungeons/root",
+ "display": {
+  "icon": {
+   "item": "minecraft:chiseled_stone_bricks"
+  },
+  "title": {
+   "text": "Walls Upon Walls"
+  },
+  "description": {
+   "text": "Find a citadel"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "citadel_dark": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_citadels:citadel_dark"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "citadel_sand": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_citadels:citadel_sand"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "citadel_stone": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "location": {
+        "structure": "orbisnovus_citadels:citadel_stone"
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "citadel_dark",
+   "citadel_sand",
+   "citadel_stone"
+  ]
+ ]
+}

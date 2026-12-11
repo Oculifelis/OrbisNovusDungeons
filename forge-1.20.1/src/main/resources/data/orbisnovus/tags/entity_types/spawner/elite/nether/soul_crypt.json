@@ -3,6 +3,30 @@
   "minecraft:wither_skeleton",
   "minecraft:piglin_brute",
   {
+   "id": "specialmobs:giantwitherskeleton",
+   "required": false
+  },
+  {
+   "id": "specialmobs:giantzombifiedpiglin",
+   "required": false
+  },
+  {
+   "id": "mutantmore:mutant_wither_skeleton",
+   "required": false
+  },
+  {
+   "id": "cataclysm:ignited_revenant",
+   "required": false
+  },
+  {
+   "id": "mocreatures:fireogre",
+   "required": false
+  },
+  {
+   "id": "bygonenether:wither_skeleton_knight",
+   "required": false
+  },
+  {
    "id": "specialmobs:giantzombie",
    "required": false
   },
@@ -64,30 +88,6 @@
   },
   {
    "id": "graveyard:revenant",
-   "required": false
-  },
-  {
-   "id": "specialmobs:giantwitherskeleton",
-   "required": false
-  },
-  {
-   "id": "specialmobs:giantzombifiedpiglin",
-   "required": false
-  },
-  {
-   "id": "mutantmore:mutant_wither_skeleton",
-   "required": false
-  },
-  {
-   "id": "cataclysm:ignited_revenant",
-   "required": false
-  },
-  {
-   "id": "mocreatures:fireogre",
-   "required": false
-  },
-  {
-   "id": "bygonenether:wither_skeleton_knight",
    "required": false
   }
  ]

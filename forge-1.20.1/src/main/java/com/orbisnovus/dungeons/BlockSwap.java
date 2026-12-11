@@ -11,6 +11,7 @@ import java.util.Random;
 import java.util.TreeSet;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.WorldGenLevel;
@@ -70,10 +71,15 @@ public class BlockSwap extends StructureProcessor {
     private static final Active NONE = new Active(null, List.of(), 0f);
     /** The usable sets, in order; worked out once, on first use (the config and mods are loaded by then). */
     private volatile @Nullable List<Active> usable;
-    /** Seed by chunk, so the structure start lookup runs once per chunk and processor. */
-    private final Map<Long, Long> seeds = new LinkedHashMap<>(64, 0.75f, true) {
+    /** the config generation {@link #usable} was worked out for; a config reload works it out again */
+    private volatile int usableGen = -1;
+    /** world, dimension, the block's chunk and the piece's chunk: the structure start lookup runs once for each */
+    private record SeedKey(long world, @Nullable Object dimension, long chunk, long piece) {
+    }
+
+    private final Map<SeedKey, Long> seeds = new LinkedHashMap<>(64, 0.75f, true) {
         @Override
-        protected boolean removeEldestEntry(Map.Entry<Long, Long> e) {
+        protected boolean removeEldestEntry(Map.Entry<SeedKey, Long> e) {
             return size() > 256;
         }
     };
@@ -91,7 +97,8 @@ public class BlockSwap extends StructureProcessor {
 
     private List<Active> usable() {
         List<Active> u = usable;
-        if (u == null) {
+        int gen = DungeonsConfig.generation;
+        if (u == null || usableGen != gen) {
             u = new ArrayList<>();
             if ("mod_sets".equals(config) || DungeonsConfig.castleBlockSwaps()) {
                 for (Set s : sets) {
@@ -105,6 +112,7 @@ public class BlockSwap extends StructureProcessor {
                 }
             }
             usable = u;
+            usableGen = gen;
         }
         return u;
     }
@@ -133,24 +141,35 @@ public class BlockSwap extends StructureProcessor {
         return u.get(u.size() - 1);
     }
 
-    /** The world seed mixed with the start chunk of the structure this block belongs to (of the structures referenced
-     * in the block's chunk, the one starting nearest the piece). */
+    /** The world seed mixed with the start chunk of the structure this block belongs to (of the Orbis structures
+     * referenced in the block's chunk, the one starting nearest the piece, so a mineshaft or another mod's structure
+     * crossing the chunk can't change a dungeon's palette). */
     private long seed(LevelReader level, BlockPos offset, BlockPos pos) {
         long chunk = ((long) (pos.getZ() >> 4) << 32) | ((pos.getX() >> 4) & 0xffffffffL);
-        Long known;
-        synchronized (seeds) {
-            known = seeds.get(chunk);
-        }
-        if (known != null) return known;
         long world = level instanceof WorldGenLevel w ? w.getSeed() : 0L;
         int ox = offset.getX() >> 4, oz = offset.getZ() >> 4;
         long start = ((long) oz << 32) | (ox & 0xffffffffL);
+        Object dim = null;
+        try {
+            if (level instanceof WorldGenLevel w) dim = w.getLevel().dimension();
+        } catch (RuntimeException ignored) {
+            // a level with no server level behind it: seed and chunks alone
+        }
+        SeedKey key = new SeedKey(world, dim, chunk, start);
+        Long known;
+        synchronized (seeds) {
+            known = seeds.get(key);
+        }
+        if (known != null) return known;
         try {
             ChunkAccess c = level.getChunk(pos.getX() >> 4, pos.getZ() >> 4, ChunkStatus.STRUCTURE_REFERENCES, false);
             if (c != null) {
+                var structures = level.registryAccess().registryOrThrow(Registries.STRUCTURE);
                 long best = Long.MAX_VALUE;
-                for (var refs : c.getAllReferences().values()) {
-                    for (long ref : refs) {   // ChunkPos.asLong: x low, z high
+                for (var e : c.getAllReferences().entrySet()) {
+                    ResourceLocation id = structures.getKey(e.getKey());
+                    if (id == null || !id.getNamespace().startsWith("orbisnovus")) continue;
+                    for (long ref : e.getValue()) {   // ChunkPos.asLong: x low, z high
                         long dx = (int) ref - ox, dz = (int) (ref >> 32) - oz;
                         if (dx * dx + dz * dz < best) {
                             best = dx * dx + dz * dz;
@@ -164,7 +183,7 @@ public class BlockSwap extends StructureProcessor {
         }
         long s = mix(world ^ mix(start));
         synchronized (seeds) {
-            seeds.put(chunk, s);
+            seeds.put(key, s);
         }
         return s;
     }
