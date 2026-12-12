@@ -51,11 +51,18 @@ public class OrbisNovusDungeons {
         MinecraftForge.EVENT_BUS.addListener(VillageAdditions::onServerAboutToStart);
         MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.HIGHEST, SpawnerLimits::onFinalizeSpawn);
         MinecraftForge.EVENT_BUS.addListener(SpawnerLimits::onServerStarted);
-        SpawnerLimits.hookChampions(MinecraftForge.EVENT_BUS);
+        modBus.addListener((net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent e) -> {
+            if (DungeonsConfig.champions()) SpawnerLimits.hookChampions(MinecraftForge.EVENT_BUS);
+        });
         // optional spawner mob weights, from data/<namespace>/spawner_weights/
         MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.AddReloadListenerEvent e) -> e.addListener(SpawnerWeights.INSTANCE));
-        MinecraftForge.EVENT_BUS.addListener(ArenaBell::onRing);
-        MinecraftForge.EVENT_BUS.addListener(ArenaBell::onDeath);
+        // arena bells and Champions support load only when on in the config
+        MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.VanillaGameEvent e) -> {
+            if (DungeonsConfig.arenaBells()) ArenaBell.onRing(e);
+        });
+        MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.entity.living.LivingDeathEvent e) -> {
+            if (DungeonsConfig.arenaBells()) ArenaBell.onDeath(e);
+        });
         MinecraftForge.EVENT_BUS.addListener((net.minecraftforge.event.server.ServerStoppedEvent e) -> {
             LargeSites.clear();
             SiteCheck.clear();

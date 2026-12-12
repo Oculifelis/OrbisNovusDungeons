@@ -17,6 +17,8 @@ public final class DungeonsConfig {
     private static final ModConfigSpec.BooleanValue GUARD_ROOM_ELITES;
     private static final ModConfigSpec.IntValue SPAWNER_MAX_HEALTH;
     private static final ModConfigSpec.DoubleValue SPAWNER_MAX_DAMAGE;
+    private static final ModConfigSpec.BooleanValue ARENA_BELLS;
+    private static final ModConfigSpec.BooleanValue CHAMPIONS;
     /** The spawner_mobs default: "regular", "mods", "vanilla" or "fixed". */
     static final String SPAWNER_MOBS_DEFAULT = "regular";
 
@@ -64,6 +66,16 @@ public final class DungeonsConfig {
                         "A spawner whose mob is a boss, a mini-boss or over these limits is taken out, and the log names the mob, why and where.",
                         "With \"fixed\" that includes mobs another mod (such as Just Enough Structures) puts in a spawner.")
                 .defineInRange("spawner_max_damage", 10.0, 0.0, 1024.0);
+        b.push("features");
+        ARENA_BELLS = b.comment("Arena bells. Ringing the bell in an arena calls its foe, and a win pays the reward.",
+                        "Off: the arena bells are plain bells and this part of the mod never loads.")
+                .define("arena_bells", true);
+        b.pop();
+        b.push("compat");
+        CHAMPIONS = b.comment("Champions support. Mobs from structure spawners never roll as champions.",
+                        "Off, or without Champions installed, this module never loads.")
+                .define("champions", true);
+        b.pop();
         SPEC = b.build();
     }
 
@@ -117,5 +129,13 @@ public final class DungeonsConfig {
         if (!SPEC.isLoaded()) return true;
         if (!"vanilla".equals(set) && !MOD_SETS.get()) return false;
         return !DISABLED.get().contains(set);
+    }
+
+    static boolean arenaBells() {
+        return !SPEC.isLoaded() || ARENA_BELLS.get();
+    }
+
+    static boolean champions() {
+        return !SPEC.isLoaded() || CHAMPIONS.get();
     }
 }

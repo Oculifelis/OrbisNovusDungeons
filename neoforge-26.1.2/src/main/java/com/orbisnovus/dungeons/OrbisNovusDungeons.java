@@ -50,12 +50,19 @@ public class OrbisNovusDungeons {
         NeoForge.EVENT_BUS.addListener(TrialChamberSites::onServerAboutToStart);
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.HIGHEST, SpawnerLimits::onFinalizeSpawn);
         NeoForge.EVENT_BUS.addListener(SpawnerLimits::onServerStarted);
-        SpawnerLimits.hookChampions(NeoForge.EVENT_BUS);
+        modBus.addListener((net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent e) -> {
+            if (DungeonsConfig.champions()) SpawnerLimits.hookChampions(NeoForge.EVENT_BUS);
+        });
         // optional spawner mob weights, from data/<namespace>/spawner_weights/
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.AddServerReloadListenersEvent e) ->
                 e.addListener(net.minecraft.resources.Identifier.fromNamespaceAndPath(MOD_ID, "spawner_weights"), SpawnerWeights.INSTANCE));
-        NeoForge.EVENT_BUS.addListener(ArenaBell::onRing);
-        NeoForge.EVENT_BUS.addListener(ArenaBell::onDeath);
+        // arena bells and Champions support load only when on in the config
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.VanillaGameEvent e) -> {
+            if (DungeonsConfig.arenaBells()) ArenaBell.onRing(e);
+        });
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.entity.living.LivingDeathEvent e) -> {
+            if (DungeonsConfig.arenaBells()) ArenaBell.onDeath(e);
+        });
         NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.server.ServerStoppedEvent e) -> {
             LargeSites.clear();
             SiteCheck.clear();
